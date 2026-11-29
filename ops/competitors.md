@@ -2,6 +2,16 @@
 
 One entry per research pass. Look at each creator's Reels tab and note what the top performers have in common. These are views as shown on the public profile, seen logged out.
 
+## 2026-11-29 (daily pass, signed in as @fix_mymoney, read only; outliers = ≥3× the account's median of its last 12 non-pinned reels)
+
+- **@simply.kaasu (5,208 followers, +300 since 28 Nov; median ~61K of 12):** no new reel since 28 Nov. Outliers unchanged and still growing: KVP doubling **1.3M (~21×)** (adapted for 1 Dec), SWP 317K (5×), phone-formatting 310K, bank-auction bike 185K (3×), car on-road price 159K (2.6×, adapted 29 Nov). Bank-auction bike stays the next candidate (after 13 Dec).
+- **@financewithsharan** (median ~312K of 12 non-pinned): only outlier still the property-ownership reel, now **1.2M (3.8×)** (adapted 26 Nov). Newest: 21.4K (MBA podcast clip, 28 Nov).
+- **@ca_rachanaranade** (median ~59K of 12 non-pinned): 2.4M (41×) comedy collab, 444K (7.5×) and 382K (6.5×) personality/collab, 177K (3×) named-company stock: unchanged, none adaptable.
+- **@anushkarathod98** (median ~612K of 12): 2.9M (4.7×) gold/silver dip (buy framing), 2.1M (3.4×) named US chip company, 1.9M (3.1×) US AI-stock sell-off: unchanged, none usable. Newest 505K.
+- **Rotating @labourlawadvisor** (grid shows likes, not views; median ~2.2K likes of 12 non-pinned): **"Telecom companies have new rules — do you know your rights as a customer?" 8,267 likes (~3.8×, 16 Nov)**: a list of new complaint rights (talk to a human, docket number, appeal in 15 days). 5,727 likes (2.6×) a politics story, not usable. **Adapted for 2 Dec as a banking right with a ₹ number** (failed ATM withdrawal → ₹100 a day after T+5).
+- **Insight:** "know your rights" consumer reels travel on a mass account the way "check before you buy" does on simply.kaasu: the viewer learns what someone owes them. It suits a parent-send line.
+- **News (last 48 h, searched):** no new personal-finance rule with a ₹ effect for a mass audience found. Facts used today: the RBI circular on failed-transaction turnaround time and compensation (20 Sep 2019, in force since 15 Oct 2019; ATM: reversal by T+5, ₹100 per day beyond, credited without a claim), from the RBI website; a 2026 right-to-information guide agrees on T+5 and ₹100/day but says working days where RBI says calendar date, so the day-count detail was not used. The same guide says bank complaints moved to an Integrated Ombudsman Scheme 2026 from 1 Jul 2026 (one source; not used).
+
 ## 2026-11-28 (daily pass, signed in as @fix_mymoney, read only; outliers = ≥3× the account's median of its last 12 non-pinned reels)
 
 - **@simply.kaasu (4,909 followers, +300 in a day; median ~59K of 12):** **new giant outlier: "When does ₹1 lakh become ₹2 lakh? | Post Office Kisan Vikas Patra" 1.3M (~22×), 12.6K likes, 2.7K shares** (was 89K on 25 Nov): one money-doubling question answered with one scheme's 115-month maturity; top comments push back on tax and the 9-year wait. Others: SWP 315K (5×), phone-formatting 298K, bank-auction bike 183K (3.1×), car on-road price 153K, 5 post office schemes 80.4K. **KVP doubling adapted for 1 Dec** (adds the tax catch). Bank-auction bike stays the next candidate (after 13 Dec).

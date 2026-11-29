@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02",
+  "reel": {
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "tag": "₹ Fix #9",
+        "text": "No ATM cash?\nBank owes you\n**₹100 a day**",
+        "sub": "if your refund is late · RBI rule",
+        "vo": "Cash नहीं निकला? Bank देगा सौ रुपये रोज़।"
+      },
+      {
+        "type": "list",
+        "dur": 3.4,
+        "title": "Debited, but\nno cash came out",
+        "items": [
+          "Refund due by **T+5**\n(T = transaction day)",
+          "Late? **₹100 per day**\nto your account",
+          "Automatic: **no claim needed**"
+        ],
+        "marks": "num",
+        "vo": "पाँच दिन में refund, वरना हर दिन सौ।"
+      },
+      {
+        "type": "stat",
+        "dur": 2.8,
+        "title": "Refund 10 days\npast the deadline?",
+        "big": "+₹1,000",
+        "color": "mint",
+        "label": "₹100 × 10 days\ncredited to you",
+        "vo": "दस दिन late? हज़ार रुपये।",
+        "mood": "happy"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "text": "Not credited?\n**Complain to bank,**\n**then RBI.**",
+        "cta": [
+          "Send to your parents who use ATMs",
+          "Fix #10 tomorrow · follow"
+        ],
+        "vo": "Papa को भेजो।",
+        "mood": "happy"
+      }
+    ],
+    "caption": "What if the ATM debits you but gives no cash? | Failed ATM Transaction Rule Explained\n\nRBI's rule for failed ATM withdrawals: if your account is debited but no cash comes out, the bank must reverse it within T+5 (T = the day of the transaction).\nIf the refund comes later than that, the bank owes you ₹100 for every day of delay, credited to your account on its own. You don't have to claim it.\nExample: refund lands 10 days after the deadline = ₹1,000 extra (₹100 × 10 days).\nNot credited? Complain to your bank first; if it isn't resolved, you can go to the RBI Ombudsman.\n\nSave this for later.\nSend this to your parents, who still withdraw cash at ATMs.\nHas an ATM ever debited you without giving cash?\n\nSources: RBI circular on turn-around time and customer compensation for failed transactions (20 Sep 2019, in force from 15 Oct 2019, as published on the RBI website); a right-to-information guide on ATM cash disputes (2026). ₹1,000 example calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Failed ATM Transaction, ATM Refund Rule, ₹100 Per Day Compensation, ATM Se Paise Kat Gaye Cash Nahi Nikla, Banking Tips Hindi, Fix My Money]\n#atm #bankingtips #rbi #personalfinanceindia #moneytips"
+  }
+}

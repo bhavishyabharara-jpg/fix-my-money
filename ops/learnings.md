@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-11-29 — Daily review (day 7 of the one-reel-a-day test)
+
+- **Status:** followers **12 (+0)**; profile views yesterday (28 Nov) **2** (reach 126); today so far 0 on 113 reach. Trial reels still blocked by Instagram's follower requirement (27-trial failed, 28–30 Nov parked in held/), so no trial today and none to compare.
+- **Beat the yardstick:** nothing at 2×. 26 Nov house in father's name settles at **125 = 1.0×** (33% hold, 1 save, 3 likes); best settled this week stays 25 Nov 15-15-15 at **1.4×**. Shared with 13 Nov gold (1.9×): a plain question about the viewer's own ₹ on a rule people already talk about.
+- **Missed:** 27 Nov post-office rates **44 views at ~2 days (0.36×, 15% hold)** = the wording, not the idea (the same idea is ~3.9× on its source account): a list of rates as the first line gives no reason to stay. 28 Nov SWP 93 at 1 day, 33% hold, no verdict yet.
+- **One change today:** the 2 Dec reel is the first "you are owed" hook (failed ATM withdrawal → bank owes ₹100 a day after T+5), money the viewer gets back rather than a cost, adapted from a rotating creator's consumer-rights outlier.
+
 ## 2026-11-29 — Weekly review (format level; week 1 of the one-reel-a-day test)
 
 - **Followers 12 (+1 vs 22 Nov; the week before +0).** Account profile views 23–29 Nov: **5** (0, 0, 0, 0, 3, 2, 0); account reach 1,363. Profile views weren't logged before 23 Nov, so no week-on-week compare. Per-reel follows and profile visits are not reported for reels (unknown, not zero). **Followers per 10,000 reel views: ~17 this week (1 on 594 views) vs 0 last week (0 on 1,681)**, against the ~50 a good account gets. One follower is noise. The real problem is volume: at ~100 views a reel, even 50 per 10k means 0.5 followers a reel.
