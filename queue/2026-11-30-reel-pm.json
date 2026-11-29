@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "slot": "reel",
-  "publish_at": "2026-11-30T13:45",
+  "publish_at": "2026-11-30T12:15",
   "topic": "EPF partial withdrawal: the EPFO board (19 Nov 2026) approved cutting the minimum balance from 25% to 10%; illustrative ₹5 lakh eligible PF balance: up to ₹3,75,000 before, up to ₹4,50,000 now, ₹50,000 stays",
   "idea": "pf-withdraw-limit",
   "hook_pattern": "rule-change",

@@ -25,6 +25,15 @@ that adds one real number to the creator's point makes people tap @fix_mymoney.
    nothing more that day and tell the owner. Max 10 comments a day. No likes, follows or DMs
    at scale; nothing designed to look automated or to evade detection.
 
+## Tuned 2026-11-29 (weekly review)
+- **Fresh posts first:** draft comments only on posts under 6 h old (under 2 h best) when the
+  creator has one; an early comment sits near the top, where people read and tap it. Older
+  posts only to fill the batch, and never older than 48 h.
+- **At least 3 of 8 drafts on mid-size creators (20K–300K)**, where a comment isn't buried
+  under thousands; rotate which big creators are skipped so none sees us every day.
+- Log `replies_or_likes` seen on our comments the next day in the summary column of
+  ops/comments.csv (e.g. "... | 4 likes, 1 reply"), so the weekly review can see which style lands.
+
 ## Judging it (weekly review)
 Account profile views and follows on comment days vs non-comment days, and replies/likes on
 our comments. If profile views don't move after 2 weeks, change the creators or the style.
