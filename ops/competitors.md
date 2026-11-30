@@ -2,6 +2,16 @@
 
 One entry per research pass. Look at each creator's Reels tab and note what the top performers have in common. These are views as shown on the public profile, seen logged out.
 
+## 2026-11-30 (daily pass, signed in as @fix_mymoney, read only; outliers = ≥3× the account's median of its last 12 non-pinned reels)
+
+- **@simply.kaasu (5,347 followers, +139 since 29 Nov; median ~63K of 12):** no new reel since 28 Nov. Outliers: KVP doubling **1.4M (~22×)** (adapted 1 Dec), SWP 320K (5×), phone-formatting 317K (5×), bank-auction bike **187K (3.0×)** (next candidate, after 13 Dec).
+- **@financewithsharan** (median ~315K of 12 non-pinned): only outlier still the property-ownership reel **1.2M (3.8×)** (adapted 26 Nov). New: IIM ₹1-crore placements 259K (0.8×, 28 Nov) and an MBA podcast clip 121K (29 Nov).
+- **@ca_rachanaranade** (median ~60K of 12 non-pinned): 2.4M (40×) comedy collab, 453K (7.6×), 387K (6.5×) personality/collab, 179K (3.0×) named-company stock: unchanged, none adaptable. New: creator-summit post 12.9K (30 Nov).
+- **@anushkarathod98** (median ~615K of 12): 2.9M (4.7×) gold/silver dip (buy framing), 2.1M (3.4×) named US chip company, 1.9M (3.1×) US AI-stock sell-off: unchanged, none usable. New: EPF changes explainer 888K (1.4×, 28 Nov; backs our 30 Nov PF reel), a branded dining-card reel 122K (29 Nov).
+- **Rotating @pranjalkamra** (median ~37K of 11 non-pinned): only outlier the 13 Nov "the more it's advertised, the closer you should look" reel **128K (3.4×)** (logged 24 Nov, not yet adapted). No new reel since 26 Nov.
+- **Insight:** no new adaptable outlier anywhere in 3 days; the big accounts' fresh posts are placements, podcasts, events and brand tie-ins. The adaptable pool is still simply.kaasu's explainers plus the ad-skeptic angle; the 3 Dec reel is our own idea (home-loan prepayment) because both previous reels were adaptations.
+- **News (last 48 h, searched):** no new personal-finance rule with a ₹ effect for a mass audience; a markets newsletter (30 Nov) covers record foreign inflows and today's GDP release only. Facts used today: RBI (Pre-payment Charges on Loans) Directions, 2025 (2 Jul 2025; loans sanctioned or renewed from 1 Jan 2026): no pre-payment charges on floating-rate loans to individuals for non-business purposes, from the RBI website; a business news site (4 Jul 2025) agrees. EMI/tenure/interest calculated at an assumed 8.5%.
+
 ## 2026-11-29 (daily pass, signed in as @fix_mymoney, read only; outliers = ≥3× the account's median of its last 12 non-pinned reels)
 
 - **@simply.kaasu (5,208 followers, +300 since 28 Nov; median ~61K of 12):** no new reel since 28 Nov. Outliers unchanged and still growing: KVP doubling **1.3M (~21×)** (adapted for 1 Dec), SWP 317K (5×), phone-formatting 310K, bank-auction bike 185K (3×), car on-road price 159K (2.6×, adapted 29 Nov). Bank-auction bike stays the next candidate (after 13 Dec).

@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-11-30 — Daily review (day 8 of the one-reel-a-day test)
+
+- **Status:** followers **12 (+0)**; profile views yesterday (29 Nov) **0** (reach 113); today so far 0 on 192 reach. Trials still blocked by Instagram's follower requirement (no trial today, none to compare).
+- **Beat the yardstick:** nothing at 2×. Early reads: 29 Nov car on-road price **114 at 1 day (0.93×)**, 28 Nov SWP **106 at 2 days (0.87×)**, both 28–29% hold. Shared with 13 Nov gold (1.9×) and 25 Nov 15-15-15 (1.4×): a purchase or plan the viewer is already making, with one ₹ gap shown.
+- **Missed:** 27 Nov post-office rates settles at **44 = 0.36× (miss, 15% hold)** = the wording (first line was a rate list), not the idea (3.9× on its source account).
+- **One change today:** the 3 Dec reel opens on a statement with a ₹ result ("One extra EMI a year saves ₹10 lakh") after three question hooks in a row (30 Nov–2 Dec); own idea from the mass loan-tricks list, with the tenure bars as on-screen proof.
+
 ## 2026-11-29 — Daily review (day 7 of the one-reel-a-day test)
 
 - **Status:** followers **12 (+0)**; profile views yesterday (28 Nov) **2** (reach 126); today so far 0 on 113 reach. Trial reels still blocked by Instagram's follower requirement (27-trial failed, 28–30 Nov parked in held/), so no trial today and none to compare.

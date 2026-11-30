@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "slot": "reel",
+  "publish_at": "2026-12-03T12:15",
+  "topic": "Home loan prepayment: illustrative ₹50 lakh at 8.5% for 20 years (EMI ₹43,391, ~₹54.1 lakh interest); one extra EMI a year with tenure reduction ends it in ~16 yrs 9 months and cuts interest to ~₹43.8 lakh (~₹10 lakh saved); RBI: no prepayment charge on floating-rate loans to individuals (non-business)",
+  "idea": "home-loan-extra-emi",
+  "hook_pattern": "one-move-saves",
+  "experiment": "OWN IDEA (rule 3c; 1 and 2 Dec were outlier adaptations, so the every-other-reel rule holds). Mass, evergreen loan trick from the owner-reset list, sibling-sendable. New hook shape 'one-move-saves': a statement with the ₹ result ('One extra EMI a year saves ₹10 lakh'), after three question hooks in a row (30 Nov 'Can you…', 1 Dec 'When does…', 2 Dec 'No ATM cash?'); against the leading group-callout pattern. Proof on screen: tenure bars (20 yrs vs 16.8 yrs) + interest note. Numbers: RBI pre-payment directions page opened today; EMI/tenure/interest calculated (8.5% assumed, extra EMI paid at each year end, tenure reduced). 22 spoken words, 11.4 s silent render. Series '₹ Fix #10' + 'Fix #11 tomorrow · follow'. Critic predicted multiple: 1.1×. Judge on 6 Dec at 3 days vs the 122-view yardstick.",
+  "caption": "Can one extra EMI a year really save lakhs? | Home Loan Prepayment Explained\n\nExample (illustrative): ₹50 lakh home loan at 8.5% for 20 years = EMI ₹43,391 and about ₹54.1 lakh of interest.\nPay one extra EMI (₹43,391) once a year and keep the tenure shrinking: the loan ends in about 16 years 9 months, and interest falls to about ₹43.8 lakh. That is roughly ₹10 lakh saved.\nOn a floating-rate home loan taken by an individual (not for business), RBI rules say the lender can't charge a prepayment penalty.\nWhen you prepay, ask the bank to reduce the tenure, not the EMI; that's where the saving comes from.\n\nSave this for later.\nSend this to your brother or sister who's paying a home loan.\nWould you prepay, or invest the extra EMI instead?\n\nSources: RBI (Pre-payment Charges on Loans) Directions, 2025, as published on the RBI website (no pre-payment charges on floating-rate loans to individuals for non-business purposes). EMI, tenure and interest figures calculated at an assumed 8.5% that stays unchanged; actual rates vary and are not guaranteed.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Home Loan Prepayment, Extra EMI, Home Loan Tips Hindi, Prepayment Penalty RBI Rule, Reduce Loan Tenure, Fix My Money]\n#homeloan #emi #personalfinanceindia #moneytips #loantips",
+  "spec": "specs/2026-12-03-reel-pm.json",
+  "media": [
+    "media/2026-12-03/reel-pm/reel.mp4"
+  ],
+  "cover": "media/2026-12-03/reel-pm/reel_cover.png",
+  "sources": [
+    "RBI (Pre-payment Charges on Loans) Directions, 2025, RBI/2025-26/64 (2 Jul 2025; loans sanctioned or renewed on or after 1 Jan 2026), on the RBI website: no pre-payment charges on floating-rate loans to individuals for purposes other than business, without lock-in, whatever the source of funds",
+    "A business news site (4 Jul 2025): RBI removes prepayment charges on floating-rate loans from 2026 (agrees)",
+    "Calculated: ₹50 lakh, 8.5%, 240 months → EMI ₹43,391, interest ₹54.14 lakh; one extra EMI at each year end with tenure reduction → 201 months, interest ₹43.85 lakh, saving ₹10.29 lakh (illustrative)"
+  ]
+}
