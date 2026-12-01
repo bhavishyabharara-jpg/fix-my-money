@@ -1,6 +1,6 @@
-# Scoreboard — 2026-11-30
+# Scoreboard — 2026-12-01
 
-Followers **12** (+0 vs previous day). Reels tracked: 103. Median views per reel: 56. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 104. Median views per reel: 54. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -38,7 +38,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-18-reel-am Paying only the minimum due on a card: minimum ≈ 5% of the b | group-callout | yes | 114 | 0.9× normal | 3.5s (30%) | 0 | 0 | 0 | 0 | 7.5 |
 | 2026-10-30-reel-pm CTC vs in-hand: illustrative ₹12 lakh CTC with ₹50k basic →  | bill-reveal | yes | 15 | 0.1× miss | 3.0s (26%) | 0 | 1 | 0 | 0 | 7.5 |
 | 2026-11-17-reel-pm Breaking an FD to chase a higher rate: interest is paid at t | bill-reveal | yes | 119 | 1.0× normal | 3.6s (29%) | 0 | 0 | 0 | 0 | 7.3 |
-| 2026-11-28-reel-pm SWP explained: illustrative ₹10 lakh, ₹6,000 a month for 10  | can-it-pay-you | yes | 106 | — | 3.4s (29%) | 0 | 0 | 0 | 0 | 7.3 |
+| 2026-11-28-reel-pm SWP explained: illustrative ₹10 lakh, ₹6,000 a month for 10  | can-it-pay-you | yes | 106 | 0.9× normal | 3.4s (29%) | 0 | 0 | 0 | 0 | 7.3 |
 | 2026-10-27-reel-am Stacked festive-sale discounts multiply, they don't add: 50% | contrarian-number | yes | 4 | 0.0× miss | 4.3s (29%) | 0 | 0 | 0 | 0 | 7.3 |
 | 2026-11-09-reel-pm Clubbing: interest on an FD made with money a husband gifted | group-callout | yes | 113 | 0.9× normal | 3.4s (29%) | 0 | 0 | 0 | 0 | 7.2 |
 | 2026-10-31-reel-am Hotel room GST slab: rooms at or below ₹7,500 a night pay 5% | contrarian-number | yes | 43 | 0.3× miss | 3.7s (29%) | 0 | 0 | 0 | 0 | 7.2 |
@@ -49,6 +49,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-14-reel-am One bounced EMI can be charged twice: the lender's bounce ch | bill-reveal | yes | 122 | 1.0× normal | 3.1s (26%) | 0 | 1 | 0 | 0 | 6.8 |
 | 2026-11-15-reel-am Same ₹2 lakh personal loan at an illustrative 12%: 3 years = | bill-reveal | yes | 118 | 1.0× normal | 3.2s (27%) | 0 | 0 | 0 | 0 | 6.8 |
 | 2026-11-20-reel-am Wedding loan cost: illustrative ₹7 lakh personal loan at 12% | group-callout | yes | 70 | 0.6× normal | 3.2s (26%) | 0 | 0 | 0 | 0 | 6.5 |
+| 2026-11-30-reel-pm EPF partial withdrawal: the EPFO board (19 Nov 2026) approve | rule-change | yes | 10 | — | 3.1s (26%) | 0 | 0 | 0 | 0 | 6.5 |
 | 2026-11-02-reel-pm HRA exemption: Bengaluru, Pune, Hyderabad, Ahmedabad moved t | bill-reveal | yes | 169 | 1.4× normal | 3.0s (26%) | 0 | 0 | 0 | 0 | 6.4 |
 | 2026-11-22-reel-am Wedding-guest bill: illustrative ₹2,100 shagun + ₹2,000 outf | group-callout | yes | 142 | 1.2× normal | 2.9s (25%) | 0 | 0 | 0 | 0 | 6.4 |
 | 2026-10-25-reel-am Gold jewellery bill: ₹1 lakh of gold → ₹1,13,500 (3% GST on  | contrarian-number | yes | 117 | 1.0× normal | 3.7s (26%) | 0 | 0 | 0 | 0 | 6.4 |
@@ -122,6 +123,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | can-it-pay-you | 1 | 106 | 29% | 7.3 | keep |
 | group-callout | 10 | 117 | 28% | 7.2 | leading (a hint, not a rule) |
 | bill-reveal | 14 | 120 | 28% | 7.2 | keep |
+| rule-change | 1 | 10 | 26% | 6.5 | test again (low data) |
 | contrarian-number | 29 | 85 | 21% | 5.2 | keep |
 | before-you | 1 | 28 | 20% | 5.0 | test again (low data) |
 | guess-the-number | 7 | 28 | 19% | 4.8 | test again |
@@ -139,7 +141,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 
 Left out of pattern stats (0 views, not distributed — check the post): 2026-10-15-reel-am.
 
-Narrated reels: median views 60, watch 21% — silent reels: 22, 13%.
+Narrated reels: median views 59, watch 21% — silent reels: 22, 13%.
 
 ## Rule for the next batch
 
