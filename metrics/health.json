@@ -1,4 +1,6 @@
 {
-  "since": "2026-12-22T12:36Z",
-  "token_ok": false
+  "since": "2026-12-22T16:39Z",
+  "token_expires": "2027-02-19T16:39Z",
+  "token_ok": true,
+  "token_seen": 1797957556
 }

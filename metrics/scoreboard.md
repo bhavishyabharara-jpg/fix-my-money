@@ -1,6 +1,6 @@
-# Scoreboard — 2026-12-01
+# Scoreboard — 2026-12-22
 
-Followers **12** (+0 vs previous day). Reels tracked: 104. Median views per reel: 54. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 105. Median views per reel: 56. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -22,7 +22,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-01-reel-am Train ticket cancellation under the revised refund rules (fr | contrarian-number | yes | 163 | 1.3× normal | 4.3s (38%) | 0 | 0 | 1 | 0 | 9.5 |
 | 2026-11-16-reel-am Gold loan repayment: illustrative ₹1 lakh at 12% for 12 mont | bill-reveal | yes | 150 | 1.2× normal | 4.4s (38%) | 0 | 0 | 0 | 0 | 9.5 |
 | 2026-11-13-reel-pm Highway tolls without a valid FASTag: since 10 Apr 2026 no c | group-callout | yes | 121 | 1.0× normal | 4.1s (38%) | 0 | 0 | 0 | 0 | 9.5 |
-| 2026-11-26-reel-pm Paying for a house in your father's name: under Hindu succes | you-scenario | yes | 125 | 1.0× normal | 3.9s (33%) | 0 | 1 | 3 | 0 | 8.8 |
+| 2026-11-26-reel-pm Paying for a house in your father's name: under Hindu succes | you-scenario | yes | 125 | 1.0× normal | 4.0s (34%) | 0 | 1 | 3 | 0 | 8.8 |
 | 2026-11-12-reel-pm FD interest after tax: illustrative ₹1 lakh at 7% for a year | contrarian-number | yes | 171 | 1.4× normal | 4.3s (33%) | 0 | 1 | 1 | 0 | 8.6 |
 | 2026-10-29-reel-am No-cost EMI still costs the 18% GST on the interest: illustr | contrarian-number | yes | 125 | 1.0× normal | 4.0s (34%) | 0 | 0 | 1 | 0 | 8.6 |
 | 2026-11-04-reel-pm SIP on a down day: a fixed ₹5,000 buys more units when the N | red-day-relatable | yes | 128 | 1.0× normal | 4.0s (34%) | 0 | 0 | 0 | 0 | 8.5 |
@@ -43,13 +43,13 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-09-reel-pm Clubbing: interest on an FD made with money a husband gifted | group-callout | yes | 113 | 0.9× normal | 3.4s (29%) | 0 | 0 | 0 | 0 | 7.2 |
 | 2026-10-31-reel-am Hotel room GST slab: rooms at or below ₹7,500 a night pay 5% | contrarian-number | yes | 43 | 0.3× miss | 3.7s (29%) | 0 | 0 | 0 | 0 | 7.2 |
 | 2026-11-21-reel-am Wedding cash gifts: receiving ₹2 lakh or more in cash from o | group-callout | yes | 144 | 1.2× normal | 3.4s (28%) | 0 | 0 | 1 | 0 | 7.1 |
-| 2026-11-29-reel-pm On-road price vs ex-showroom: illustrative ₹8 lakh petrol ca | bill-reveal | yes | 114 | — | 3.4s (28%) | 0 | 0 | 0 | 0 | 7.0 |
+| 2026-11-30-reel-pm EPF partial withdrawal: the EPFO board (19 Nov 2026) approve | rule-change | yes | 16 | 0.1× miss | 3.3s (28%) | 0 | 0 | 0 | 0 | 7.0 |
+| 2026-11-29-reel-pm On-road price vs ex-showroom: illustrative ₹8 lakh petrol ca | bill-reveal | yes | 114 | 0.9× normal | 3.3s (28%) | 0 | 0 | 0 | 0 | 6.9 |
 | 2026-11-18-reel-pm PPF interest is calculated monthly on the lowest balance bet | contrarian-number | yes | 56 | 0.5× miss | 3.3s (28%) | 0 | 0 | 0 | 0 | 6.9 |
 | 2026-10-26-reel-pm Driving without valid motor insurance: ₹2,000 fine and up to | guess-the-number | yes | 11 | 0.1× miss | 4.0s (28%) | 0 | 0 | 0 | 0 | 6.9 |
 | 2026-11-14-reel-am One bounced EMI can be charged twice: the lender's bounce ch | bill-reveal | yes | 122 | 1.0× normal | 3.1s (26%) | 0 | 1 | 0 | 0 | 6.8 |
 | 2026-11-15-reel-am Same ₹2 lakh personal loan at an illustrative 12%: 3 years = | bill-reveal | yes | 118 | 1.0× normal | 3.2s (27%) | 0 | 0 | 0 | 0 | 6.8 |
 | 2026-11-20-reel-am Wedding loan cost: illustrative ₹7 lakh personal loan at 12% | group-callout | yes | 70 | 0.6× normal | 3.2s (26%) | 0 | 0 | 0 | 0 | 6.5 |
-| 2026-11-30-reel-pm EPF partial withdrawal: the EPFO board (19 Nov 2026) approve | rule-change | yes | 10 | — | 3.1s (26%) | 0 | 0 | 0 | 0 | 6.5 |
 | 2026-11-02-reel-pm HRA exemption: Bengaluru, Pune, Hyderabad, Ahmedabad moved t | bill-reveal | yes | 169 | 1.4× normal | 3.0s (26%) | 0 | 0 | 0 | 0 | 6.4 |
 | 2026-11-22-reel-am Wedding-guest bill: illustrative ₹2,100 shagun + ₹2,000 outf | group-callout | yes | 142 | 1.2× normal | 2.9s (25%) | 0 | 0 | 0 | 0 | 6.4 |
 | 2026-10-25-reel-am Gold jewellery bill: ₹1 lakh of gold → ₹1,13,500 (3% GST on  | contrarian-number | yes | 117 | 1.0× normal | 3.7s (26%) | 0 | 0 | 0 | 0 | 6.4 |
@@ -62,10 +62,11 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-17-reel-am Belated ITR for FY 2025-26: can be filed until 31 Dec 2026 w | group-callout | yes | 68 | 0.6× normal | 2.4s (21%) | 0 | 0 | 0 | 0 | 5.2 |
 | 2026-10-30-reel-am Paying only the minimum due on a festive card bill: illustra | contrarian-number | yes | 122 | 1.0× normal | 2.3s (20%) | 0 | 0 | 0 | 0 | 5.1 |
 | 2026-11-11-reel-pm Car insurance no-claim bonus: 20% after one claim-free year  | before-you | yes | 28 | 0.2× miss | 2.5s (20%) | 0 | 0 | 0 | 0 | 5.0 |
+| 2026-11-24-reel-pm ELSS in the new tax regime: the ₹1.5 lakh deduction (old 80C | contrarian-number | yes | 77 | 0.6× normal | 2.2s (18%) | 0 | 0 | 1 | 0 | 4.8 |
 | 2026-11-02-reel-am Overseas tour package TCS: flat 2% from the first rupee from | guess-the-number | yes | 25 | 0.2× miss | 2.2s (19%) | 0 | 0 | 0 | 0 | 4.8 |
 | 2026-11-23-reel-pm Mutual fund payout (IDCW) option: NAV falls by exactly the p | contrarian-number | yes | 85 | 0.7× normal | 2.1s (17%) | 0 | 0 | 3 | 0 | 4.7 |
 | 2026-10-09-reel-pm ₹2 lakh holiday: save first or take a loan? | big-question | yes | 141 | 1.2× normal | 3.5s (17%) | 0 | 1 | 2 | 0 | 4.6 |
-| 2026-11-24-reel-pm ELSS in the new tax regime: the ₹1.5 lakh deduction (old 80C | contrarian-number | yes | 77 | 0.6× normal | 2.1s (18%) | 0 | 0 | 1 | 0 | 4.6 |
+| 2026-12-01-reel-pm Money doubling: Kisan Vikas Patra at 7.5% (Oct–Dec 2026) dou | big-question | yes | 98 | 0.8× normal | 2.2s (18%) | 0 | 0 | 0 | 0 | 4.6 |
 | 2026-10-04-reel Thinking of stopping your SIP? 8 weeks of red | untagged | no | 13 | 0.1× miss | 3.0s (15%) | 0 | 0 | 1 | 0 | 4.5 |
 | 2026-10-19-reel-mid Locker robbed? The bank pays at most 100× the annual rent, a | contrarian-number | yes | 47 | 0.4× miss | 2.6s (17%) | 0 | 0 | 0 | 0 | 4.3 |
 | 2026-10-15-reel-pm Job switch: PF withdrawn before 5 years isn't tax-free; tran | contrarian-number | yes | 39 | 0.3× miss | 2.6s (17%) | 0 | 0 | 0 | 0 | 4.3 |
@@ -117,20 +118,20 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 
 | Pattern | Reels | Median views | Median watch % | Median score | Call |
 |---|---|---|---|---|---|
-| you-scenario | 1 | 125 | 33% | 8.8 | keep |
+| you-scenario | 1 | 125 | 34% | 8.8 | keep |
 | red-day-relatable | 1 | 128 | 34% | 8.5 | keep |
 | future-bill | 1 | 132 | 32% | 8.0 | keep |
 | can-it-pay-you | 1 | 106 | 29% | 7.3 | keep |
 | group-callout | 10 | 117 | 28% | 7.2 | leading (a hint, not a rule) |
-| bill-reveal | 14 | 120 | 28% | 7.2 | keep |
-| rule-change | 1 | 10 | 26% | 6.5 | test again (low data) |
+| bill-reveal | 14 | 120 | 28% | 7.1 | keep |
+| rule-change | 1 | 16 | 28% | 7.0 | test again (low data) |
 | contrarian-number | 29 | 85 | 21% | 5.2 | keep |
 | before-you | 1 | 28 | 20% | 5.0 | test again (low data) |
 | guess-the-number | 7 | 28 | 19% | 4.8 | test again |
 | untagged | 1 | 13 | 15% | 4.5 | test again (low data) |
 | rate-list | 1 | 44 | 15% | 3.7 | test again (low data) |
 | news-stakes | 5 | 26 | 13% | 3.5 | drop |
-| big-question | 16 | 20 | 13% | 3.2 | drop |
+| big-question | 17 | 20 | 13% | 3.3 | drop |
 | myth-buster | 1 | 10 | 12% | 3.0 | test again (low data) |
 | hinglish-hook | 1 | 21 | 11% | 2.7 | test again (low data) |
 | audit | 1 | 14 | 11% | 2.7 | test again (low data) |
@@ -141,7 +142,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 
 Left out of pattern stats (0 views, not distributed — check the post): 2026-10-15-reel-am.
 
-Narrated reels: median views 59, watch 21% — silent reels: 22, 13%.
+Narrated reels: median views 60, watch 21% — silent reels: 22, 13%.
 
 ## Rule for the next batch
 
