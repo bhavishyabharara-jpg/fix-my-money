@@ -6,7 +6,7 @@
   "idea": "atm-failed-refund-100-a-day",
   "hook_pattern": "you-are-owed",
   "experiment": "Rebuild of the never-published 2 Dec 12 s reel in the long format. Source idea ~3.8x on @labourlawadvisor. Predicted 1.5x.",
-  "caption": "What if the ATM debits you but gives no cash? | Failed ATM Transaction Rule Explained\n\nRBI's rule for failed ATM withdrawals: if your account is debited but no cash comes out, the bank must reverse it within T+5 (T = the day of the transaction).\nIf the refund comes later than that, the bank owes you ₹100 for every day of delay, credited to your account on its own. You don't have to claim it.\nExample: refund lands 10 days after the deadline = ₹1,000 extra (₹100 × 10 days).\nNot credited? Complain to your bank first; if it isn't resolved, you can go to the RBI Ombudsman.\n\nSave this for later.\nSend this to your parents, who still withdraw cash at ATMs.\nHas an ATM ever debited you without giving cash?\n\nSources: RBI circular on turn-around time and customer compensation for failed transactions (20 Sep 2019, in force from 15 Oct 2019, as published on the RBI website); a right-to-information guide on ATM cash disputes (2026). ₹1,000 example calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Failed ATM Transaction, ATM Refund Rule, ₹100 Per Day Compensation, ATM Se Paise Kat Gaye Cash Nahi Nikla, Banking Tips Hindi, Fix My Money]\n#atm #bankingtips #rbi #personalfinanceindia #moneytips",
+  "caption": "What if the ATM debits you but gives no cash? | Failed ATM Transaction Rule Explained\n\nRBI's rule for failed ATM withdrawals: if your account is debited but no cash comes out, the bank must reverse it within T+5 (T = the day of the transaction).\nIf the refund comes later than that, the bank owes you ₹100 for every day of delay, credited to your account on its own. You don't have to claim it.\nExample: refund lands 10 days after the deadline = ₹1,000 extra (₹100 × 10 days).\nNot credited? Complain to your bank first; if it isn't resolved, you can go to the RBI Ombudsman.\n\nSave this for later.\nSend this to your parents, who still withdraw cash at ATMs.\nHas an ATM ever debited you without giving cash?\n\nSources: RBI circular on turn-around time and customer compensation for failed transactions (20 Sep 2019, in force from 15 Oct 2019, as published on the RBI website); a right-to-information guide on ATM cash disputes (2026). ₹1,000 example calculated.\n\nFor education only. Not investment advice.\nPresenter and voiceover are AI-generated.\n\n[Failed ATM Transaction, ATM Refund Rule, ₹100 Per Day Compensation, ATM Se Paise Kat Gaye Cash Nahi Nikla, Banking Tips Hindi, Fix My Money]\n#atm #bankingtips #rbi #personalfinanceindia #moneytips",
   "spec": "specs/2026-12-26-reel-pm.json",
   "media": [
     "media/2026-12-26/reel-pm/reel.mp4"
@@ -17,6 +17,6 @@
     "Right-to-information guide on ATM cash withdrawal disputes (2026): T+5 auto-reversal and ₹100 per calendar day beyond T+5, credited without a separate claim (calls T+5 working days; not used)",
     "Calculated: 10 days past the deadline × ₹100 = ₹1,000 (illustrative)"
   ],
-  "presenter": "pending",
+  "presenter": "human",
   "duration_s": 30.3
 }

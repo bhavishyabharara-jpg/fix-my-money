@@ -6,7 +6,7 @@
   "idea": "itr-31-dec",
   "hook_pattern": "deadline-stakes",
   "experiment": "First reel of the long format (30-40 s story, captions, presenter on the hook only). Timely: 8 days to a hard deadline. Predicted 2x.",
-  "caption": "ITR not filed yet? What happens after 31 December | Belated Return Explained\n\nFor income earned from April 2025 to March 2026, 31 December 2026 is the last date for a belated return.\nLate fee: ₹1,000 if total income is up to ₹5 lakh, ₹5,000 above that, plus 1% a month interest on unpaid tax.\nWaiting for a refund? An updated return filed later can't be used to claim one.\nAlready filed but spotted a mistake? Correcting it is free until 31 December. From 1 January to 31 March 2027 it carries a ₹1,000 or ₹5,000 fee.\n\nSave this, and send it to your family group.\nHave you checked whether your refund has come?\n\nSources: two tax-professional explainers on AY 2026-27 deadlines (December 2026).\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[ITR Last Date 2026, Belated Return, Income Tax Refund, ITR Late Fee, Income Tax Return Hindi, Fix My Money]\n#itr #incometax #taxrefund #personalfinanceindia #moneytips",
+  "caption": "ITR not filed yet? What happens after 31 December | Belated Return Explained\n\nFor income earned from April 2025 to March 2026, 31 December 2026 is the last date for a belated return.\nLate fee: ₹1,000 if total income is up to ₹5 lakh, ₹5,000 above that, plus 1% a month interest on unpaid tax.\nWaiting for a refund? An updated return filed later can't be used to claim one.\nAlready filed but spotted a mistake? Correcting it is free until 31 December. From 1 January to 31 March 2027 it carries a ₹1,000 or ₹5,000 fee.\n\nSave this, and send it to your family group.\nHave you checked whether your refund has come?\n\nSources: two tax-professional explainers on AY 2026-27 deadlines (December 2026).\n\nFor education only. Not investment advice.\nPresenter and voiceover are AI-generated.\n\n[ITR Last Date 2026, Belated Return, Income Tax Refund, ITR Late Fee, Income Tax Return Hindi, Fix My Money]\n#itr #incometax #taxrefund #personalfinanceindia #moneytips",
   "spec": "specs/2026-12-23-reel-pm.json",
   "media": [
     "media/2026-12-23/reel-pm/reel.mp4"
@@ -15,6 +15,6 @@
   "sources": [
     "Tax-professional explainers for AY 2026-27 (Dec 2026): belated return s.139(4) by 31 Dec 2026, s.234F fee ₹1,000/₹5,000; revised return s.139(5) free till 31 Dec, s.234-I fee to 31 Mar 2027; ITR-U cannot claim a refund"
   ],
-  "presenter": "pending",
+  "presenter": "human",
   "duration_s": 34.2
 }
