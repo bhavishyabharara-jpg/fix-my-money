@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-24",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "आठ percent वाला loan या ग्यारह percent वाला? सस्ता कौन सा है?",
+        "cap": "8% wala loan ya 11% wala? Sasta kaun sa hai?",
+        "text": "8% loan or\n11% loan:\nwhich is **cheaper?**"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "Showroom में दो offer मिले। सबने बोला, आठ वाला ले लो। यहीं पैसा जाता है।",
+        "cap": "Showroom mein do offer mile. Sabne bola, 8 wala le lo. Yahin paisa jaata hai.",
+        "text": "8%: [[flat]] rate\n11%: **reducing** rate",
+        "sub": "Two different ways of counting interest"
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "Flat rate में ब्याज पूरे loan पर लगता रहता है, चाहे आधा चुका दिया हो। Reducing में सिर्फ़ बाकी रकम पर।",
+        "cap": "Flat rate mein byaaj poore loan par lagta rehta hai, chahe aadha chuka diya ho. Reducing mein sirf baaki rakam par.",
+        "title": "Interest is\ncharged on…",
+        "items": [
+          "Flat: [[full loan]] till the end",
+          "Reducing: only what is **still unpaid**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "दो लाख, तीन साल। आठ percent flat, अड़तालीस हज़ार ब्याज। ग्यारह percent reducing, करीब छत्तीस हज़ार।",
+        "cap": "2 lakh, 3 saal. 8% flat, 48,000 byaaj. 11% reducing, kareeb 36,000.",
+        "title": "Interest on\n₹2 lakh for 3 years",
+        "bars": [
+          {
+            "label": "8% flat",
+            "value": 48000,
+            "display": "₹48,000",
+            "alert": true
+          },
+          {
+            "label": "11% reducing",
+            "value": 35719,
+            "display": "₹35,719",
+            "highlight": true
+          }
+        ],
+        "note": "Calculated. Fees not included."
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "तो loan sign करने से पहले Key Facts Statement माँगो, और उसमें APR देखो। असली rate वही है।",
+        "cap": "Toh loan sign karne se pehle Key Facts Statement maango, aur usmein APR dekho. Asli rate wahi hai.",
+        "text": "Ask for the\nKey Facts\nStatement.\nCompare **APR**",
+        "sub": "RBI requires it on retail loans"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "जो भी bike या car लेने वाला है, उसे अभी भेजो।",
+        "cap": "Jo bhi bike ya car lene wala hai, use abhi bhejo.",
+        "text": "Lower rate ≠\n**cheaper loan**",
+        "cta": [
+          "Send to someone buying a vehicle",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Is an 8% loan cheaper than an 11% loan? | Flat vs Reducing Rate Explained\n\nExample: ₹2 lakh for 3 years.\n8% flat: ₹48,000 interest, EMI about ₹6,889.\n11% reducing: about ₹35,719 interest, EMI about ₹6,548.\nA flat rate charges interest on the full loan till the end. A reducing rate charges it only on what you still owe. That 8% flat works out to roughly 14.5% on a reducing basis.\nBefore signing, ask for the Key Facts Statement and compare the APR, which includes the charges too.\n\nSave this for your next loan.\nSend it to someone buying a bike or car.\nWhich rate was your last loan on, flat or reducing?\n\nSources: RBI circular on the Key Facts Statement for loans (15 April 2024). Interest and EMI figures are calculated and exclude fees.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Flat vs Reducing Rate, Bike Loan Interest, Car Loan EMI, Loan APR Kya Hota Hai, Loan Tips Hindi, Fix My Money]\n#bikeloan #carloan #emi #personalfinanceindia #loantips"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-23",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "ITR नहीं भरा? तो एकतीस December से पहले ये video देख लो।",
+        "cap": "ITR nahi bhara? Toh 31 December se pehle ye video dekh lo.",
+        "text": "ITR not filed?\n[[31 December]]\nis the last date",
+        "sub": "Income of April 2025 to March 2026"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "Office में TDS कट गया, तो लगा काम हो गया। पर TDS कटना और return भरना, दो अलग चीज़ें हैं।",
+        "cap": "Office mein TDS kat gaya, toh laga kaam ho gaya. Par TDS katna aur return bharna, do alag cheezein hain.",
+        "text": "TDS cut\n≠\n**return filed**"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "अभी भरोगे तो late fee लगेगी। Income पाँच लाख तक है, तो एक हज़ार। उससे ऊपर, पाँच हज़ार।",
+        "cap": "Abhi bharoge toh late fee lagegi. Income 5 lakh tak hai, toh 1,000. Usse upar, 5,000.",
+        "title": "Late fee if you\nfile by 31 Dec",
+        "bars": [
+          {
+            "label": "Income up to ₹5 lakh",
+            "value": 1000,
+            "display": "₹1,000",
+            "highlight": true
+          },
+          {
+            "label": "Income above ₹5 lakh",
+            "value": 5000,
+            "display": "₹5,000",
+            "alert": true
+          }
+        ],
+        "note": "Plus 1% a month interest on any unpaid tax"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "और अगर refund आना था? तारीख़ निकल गई, तो बाद वाली updated return में refund नहीं मिलता।",
+        "cap": "Aur agar refund aana tha? Tareekh nikal gayi, toh baad wali updated return mein refund nahi milta.",
+        "text": "Refund due?\nMiss the date and\nan updated return\n[[can't claim it]]",
+        "mood": "concerned"
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "जिन्होंने भर दिया है, वो भी एक बार check करो। गलती एकतीस December तक free में सुधरेगी। उसके बाद उसकी भी fee है।",
+        "cap": "Jinhone bhar diya hai, wo bhi ek baar check karo. Galti 31 December tak free mein sudhregi. Uske baad uski bhi fee hai.",
+        "title": "Already filed?",
+        "items": [
+          "Fix a mistake by 31 Dec: **free**",
+          "From 1 Jan to 31 Mar: [[₹1,000 or ₹5,000]]"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "Family group में भेज दो। किसी एक का refund ज़रूर अटका होगा।",
+        "cap": "Family group mein bhej do. Kisi ek ka refund zaroor atka hoga.",
+        "text": "File by\n**31 December**",
+        "cta": [
+          "Send this to your family group",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "ITR not filed yet? What happens after 31 December | Belated Return Explained\n\nFor income earned from April 2025 to March 2026, 31 December 2026 is the last date for a belated return.\nLate fee: ₹1,000 if total income is up to ₹5 lakh, ₹5,000 above that, plus 1% a month interest on unpaid tax.\nWaiting for a refund? An updated return filed later can't be used to claim one.\nAlready filed but spotted a mistake? Correcting it is free until 31 December. From 1 January to 31 March 2027 it carries a ₹1,000 or ₹5,000 fee.\n\nSave this, and send it to your family group.\nHave you checked whether your refund has come?\n\nSources: two tax-professional explainers on AY 2026-27 deadlines (December 2026).\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[ITR Last Date 2026, Belated Return, Income Tax Refund, ITR Late Fee, Income Tax Return Hindi, Fix My Money]\n#itr #incometax #taxrefund #personalfinanceindia #moneytips"
+  }
+}

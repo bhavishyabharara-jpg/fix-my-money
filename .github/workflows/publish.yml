@@ -71,6 +71,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
+          python tools/health.py || true
           python tools/metrics.py
           python tools/review.py
           python tools/plan_trials.py

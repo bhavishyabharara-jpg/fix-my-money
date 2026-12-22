@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-26",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "ATM से cash नहीं निकला, पर account से पैसे कट गए। अब?",
+        "cap": "ATM se cash nahi nikla, par account se paise kat gaye. Ab?",
+        "text": "No cash from\nATM, but money\n[[debited?]]",
+        "mood": "concerned"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "सबसे पहले, घबराना नहीं। RBI का एक rule है जो बहुत कम लोग जानते हैं।",
+        "cap": "Sabse pehle, ghabrana nahi. RBI ka ek rule hai jo bahut kam log jaante hain.",
+        "text": "Don't panic.\nThere is an\n**RBI rule**"
+      },
+      {
+        "type": "stat",
+        "dur": 2.6,
+        "vo": "Transaction वाले दिन से पाँच दिन के अंदर, bank को पैसा वापस करना होता है। अपने आप।",
+        "cap": "Transaction wale din se 5 din ke andar, bank ko paisa wapas karna hota hai. Apne aap.",
+        "title": "Bank must reverse it within",
+        "big": "T + 5",
+        "count": false,
+        "color": "mint",
+        "label": "T = day of the transaction"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "उससे late हुआ, तो हर दिन के सौ रुपये आपको मिलेंगे। दस दिन late, मतलब हज़ार रुपये extra।",
+        "cap": "Usse late hua, toh har din ke 100 rupaye aapko milenge. 10 din late, matlab 1,000 rupaye extra.",
+        "title": "Refund late?\nBank pays you",
+        "bars": [
+          {
+            "label": "1 day late",
+            "value": 100,
+            "display": "₹100"
+          },
+          {
+            "label": "5 days late",
+            "value": 500,
+            "display": "₹500"
+          },
+          {
+            "label": "10 days late",
+            "value": 1000,
+            "display": "₹1,000",
+            "highlight": true
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "नहीं आया? ATM की slip और time संभाल के रखो। पहले bank में complaint, फिर RBI Ombudsman।",
+        "cap": "Nahi aaya? ATM ki slip aur time sambhal ke rakho. Pehle bank mein complaint, phir RBI Ombudsman.",
+        "title": "Not credited?",
+        "items": [
+          "Save the slip, date, time",
+          "Complain to **your bank**",
+          "Not solved? **RBI Ombudsman**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "मम्मी पापा अभी भी ATM जाते हैं। उन्हें भेज दो।",
+        "cap": "Mummy papa abhi bhi ATM jaate hain. Unhe bhej do.",
+        "text": "Late refund?\n**₹100 a day**",
+        "cta": [
+          "Send this to your parents",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "What if the ATM debits you but gives no cash? | Failed ATM Transaction Rule Explained\n\nRBI's rule for failed ATM withdrawals: if your account is debited but no cash comes out, the bank must reverse it within T+5 (T = the day of the transaction).\nIf the refund comes later than that, the bank owes you ₹100 for every day of delay, credited to your account on its own. You don't have to claim it.\nExample: refund lands 10 days after the deadline = ₹1,000 extra (₹100 × 10 days).\nNot credited? Complain to your bank first; if it isn't resolved, you can go to the RBI Ombudsman.\n\nSave this for later.\nSend this to your parents, who still withdraw cash at ATMs.\nHas an ATM ever debited you without giving cash?\n\nSources: RBI circular on turn-around time and customer compensation for failed transactions (20 Sep 2019, in force from 15 Oct 2019, as published on the RBI website); a right-to-information guide on ATM cash disputes (2026). ₹1,000 example calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Failed ATM Transaction, ATM Refund Rule, ₹100 Per Day Compensation, ATM Se Paise Kat Gaye Cash Nahi Nikla, Banking Tips Hindi, Fix My Money]\n#atm #bankingtips #rbi #personalfinanceindia #moneytips"
+  }
+}

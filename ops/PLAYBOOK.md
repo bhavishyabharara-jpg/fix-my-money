@@ -179,3 +179,19 @@ These override anything above until the next weekly review (6 Dec). The daily ru
 2. **Comments: fresh posts first** (see ops/ENGAGEMENT.md, tuned 29 Nov). The first non-zero profile views (3 and 2, 5 in total) and the first new follower in a month came in the two days after the 26 Nov batch of 9 comments, after 0 profile views on 23–26 Nov. Small numbers, but the only thing that moved; so make each comment more visible rather than add more.
 
 **Trial reels: blocked by Instagram, not dropped.** The 27 Nov trial failed with "does not meet the trial reel follower requirement" (code 10 / 2207081); 28–30 Nov trials sit in held/ and 27-trial stays in queue/ so plan_trials.py stays stopped. Nothing to tune until the account is eligible; each weekly review re-checks. Do not work around it (no fake trials, no second account).
+
+## Relaunch — 2026-12-22 (wins over everything above where they differ)
+
+**What went wrong.** Posting stopped after 1 Dec: the 60-day Instagram token lapsed on 2 Dec, and the daily run was bound to a Mac that is no longer connected. Before that, 110 posts had earned about 7,400 views, 0 shares and 0 comments. @simply.kaasu went from 5.3K (30 Nov) to 20.4K followers (22 Dec) with 38 posts.
+
+1. **Runs in the cloud.** The daily run clones this repo, commits and pushes to `main`. No Mac, no browser. The rules about never running git apply only to the old Mac folder.
+2. **Read `metrics/health.json` first.** If `token_ok` is false, or `token_expires` is under 10 days away and `renewed_in_place` isn't true, telling the owner is the first line of the day's message.
+3. **Length: 28–40 s, 75–105 spoken words, 6 scenes.** This replaces the 12 s / 24-word cap. Their reels that reached 316K–1.2M views run 29–48 s and earned 13K–52K sends. Ours had no room for a story, so nobody had a reason to send one.
+   Shape: hook question → the moment it happens to someone → the rule → one ₹ example → exactly what to do → who to send it to.
+4. **`cap` on every scene**: the `vo` line in roman Hinglish, digits for numbers. The engine burns it in as timed captions. `voice_speed` 1.15 in the spec's reel. Break on-screen lines yourself with \n: about 14 characters a line on a hook, 18 on text.
+5. **Pick topics people send to someone.** Loans, PF, ATM and UPI problems, tax dates, nominees, post office schemes, buying a vehicle. No fund-category jargon.
+6. **AI labels.** publish.py sends `is_ai_generated=true` on every reel. Never remove it: since 2 Dec 2026 Instagram doesn't recommend unlabelled realistic AI media. The profile also needs the "AI-generated profile" switch, which only the owner can turn on in the app.
+7. **Presenter on the hook only**, then full-screen graphics (GPU cost). avatar.yml does this itself.
+8. **One main reel a day at 12:15 UTC.** publish.py sends at most one post per run, 8 h apart, so an outage never ends in a burst.
+9. **Judging.** Main number: sends per 1,000 reach (so far 0). Then watch time in seconds, then views against the frozen 122. Change one thing at a time, on day-3 numbers.
+10. The "₹ Fix #N" tag is dropped: the numbering broke with the outage and it never moved follows.

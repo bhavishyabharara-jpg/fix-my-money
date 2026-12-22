@@ -2,7 +2,7 @@
 """
 Fix My Money — put the realistic AI presenter into a rendered reel. 2026-11-25.
 
-    compose_presenter.py <base.mp4> <presenter.mp4> <presenter.json> <out.mp4> <cover.png>
+    compose_presenter.py <base.mp4> <presenter.mp4> <presenter.json> <out.mp4> <cover.png> [coin_reel.mp4]
 
 base.mp4        the reel without the coin (engine/render.py writes it when presenter_mode is "human")
 presenter.mp4   the InfiniteTalk clip, lip-synced to the reel's own narration (same timeline)
@@ -82,7 +82,7 @@ FOOT = (1762, 1832)             # original footer strip
 GREEN = (52, 211, 153)
 
 
-def split_main(base: str, pres: str, meta: dict, out: str, cover: str) -> None:
+def split_main(base: str, pres: str, meta: dict, out: str, cover: str, coin: str = "") -> None:
     fps, W, H = meta["fps"], meta["w"], meta["h"]
     bw, bh = int(W * BAND_S), int((BAND[1] - BAND[0]) * BAND_S)
     bx, by = (W - bw) // 2, P_H + 14
@@ -98,7 +98,14 @@ def split_main(base: str, pres: str, meta: dict, out: str, cover: str) -> None:
                             "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     pframes = frames(pres, W, P_H, fps, vf)
     last = None
+    # presenter for the hook, then the full-screen coin reel (same length and timing as the base)
+    n_pres = meta.get("presenter_frames") if coin else None
+    coins = frames(coin, W, H, fps) if n_pres else None
     for i, frame in enumerate(frames(base, W, H, fps)):
+        full = next(coins, None) if coins else None
+        if n_pres and i >= n_pres and full is not None:
+            enc.stdin.write(full.tobytes())
+            continue
         try:
             last = next(pframes)
         except StopIteration:
@@ -124,11 +131,11 @@ def split_main(base: str, pres: str, meta: dict, out: str, cover: str) -> None:
     print(f"composed {out} (split)")
 
 
-def main(base: str, pres: str, meta_path: str, out: str, cover: str) -> None:
+def main(base: str, pres: str, meta_path: str, out: str, cover: str, coin: str = "") -> None:
     meta = json.loads(Path(meta_path).read_text())
     cfg = json.loads((Path(__file__).resolve().parent.parent / "engine" / "config.json").read_text())
     if cfg.get("presenter_layout", "split") == "split":
-        return split_main(base, pres, meta, out, cover)
+        return split_main(base, pres, meta, out, cover, coin)
     fps, W, H = meta["fps"], meta["w"], meta["h"]
     place = meta["placements"]
     pw, ph = probe(pres)
@@ -175,4 +182,4 @@ def main(base: str, pres: str, meta_path: str, out: str, cover: str) -> None:
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:6])
+    main(*sys.argv[1:7])

@@ -108,7 +108,7 @@ def main() -> int:
             cover = ROOT / job["cover"] if job.get("cover") else w / "cover.png"
             tmp = w / "composed.mp4"
             res = subprocess.run([sys.executable, str(ROOT / "tools" / "compose_presenter.py"), str(w / "base.mp4"),
-                                  str(clip), str(w / "presenter.json"), str(tmp), str(cover)],
+                                  str(clip), str(w / "presenter.json"), str(tmp), str(cover), str(target)],
                                  capture_output=True, text=True)
             print(res.stdout[-500:], res.stderr[-500:])
             if res.returncode == 0 and tmp.exists() and tmp.stat().st_size > 100_000:

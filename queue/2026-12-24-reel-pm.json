@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-24",
+  "slot": "reel",
+  "publish_at": "2026-12-24T12:15",
+  "topic": "Flat vs reducing rate: ₹2 lakh for 3 years at 8% flat = ₹48,000 interest, EMI ₹6,889; at 11% reducing = ₹35,719 interest, EMI ₹6,548; 8% flat is about 14.5% reducing",
+  "idea": "flat-vs-reducing-rate",
+  "hook_pattern": "which-is-cheaper",
+  "experiment": "Outlier adaptation: @simply.kaasu bike-loan flat vs reducing reel, ~999K views, 13.8K sends (22 Dec). Own numbers, wording and graphics; adds the KFS/APR check. Predicted 2x.",
+  "caption": "Is an 8% loan cheaper than an 11% loan? | Flat vs Reducing Rate Explained\n\nExample: ₹2 lakh for 3 years.\n8% flat: ₹48,000 interest, EMI about ₹6,889.\n11% reducing: about ₹35,719 interest, EMI about ₹6,548.\nA flat rate charges interest on the full loan till the end. A reducing rate charges it only on what you still owe. That 8% flat works out to roughly 14.5% on a reducing basis.\nBefore signing, ask for the Key Facts Statement and compare the APR, which includes the charges too.\n\nSave this for your next loan.\nSend it to someone buying a bike or car.\nWhich rate was your last loan on, flat or reducing?\n\nSources: RBI circular on the Key Facts Statement for loans (15 April 2024). Interest and EMI figures are calculated and exclude fees.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Flat vs Reducing Rate, Bike Loan Interest, Car Loan EMI, Loan APR Kya Hota Hai, Loan Tips Hindi, Fix My Money]\n#bikeloan #carloan #emi #personalfinanceindia #loantips",
+  "spec": "specs/2026-12-24-reel-pm.json",
+  "media": [
+    "media/2026-12-24/reel-pm/reel.mp4"
+  ],
+  "cover": "media/2026-12-24/reel-pm/reel_cover.png",
+  "sources": [
+    "RBI circular on Key Facts Statement for loans (15 Apr 2024): KFS with APR for all retail term loans sanctioned from 1 Oct 2024; APR includes interest and all charges",
+    "Calculated: EMI formula, ₹2 lakh, 36 months"
+  ]
+}

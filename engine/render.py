@@ -299,6 +299,41 @@ def reel_bg(t):
         d.line((0, gy + off, RW, gy + off), fill=(15, 33, 51))
     return img, d
 
+def caption_chunks(text, max_chars=24):
+    """Split a romanised narration line into short on-screen caption chunks."""
+    out, cur = [], ""
+    for w in text.split():
+        if cur and len(cur) + 1 + len(w) > max_chars:
+            out.append(cur); cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+        if cur and cur[-1] in ".?!" and len(cur) > 8:
+            out.append(cur); cur = ""
+    if cur:
+        out.append(cur)
+    if len(out) > 1 and len(out[-1]) < 8:   # no lone "hai." caption
+        out[-2:] = [f"{out[-2]} {out[-1]}"]
+    return out
+
+def draw_caption(d, scene, st):
+    """2026-12-22: burned-in captions (`cap`, romanised Hinglish) timed to the voice, for sound-off viewers."""
+    chunks = caption_chunks(scene["cap"])
+    if not chunks:
+        return
+    span = scene.get("vo_dur", scene["dur"] - 0.55)
+    total = sum(len(c) + 3 for c in chunks)
+    t, cur = 0.2, chunks[-1]
+    for c in chunks:
+        t += span * (len(c) + 3) / total
+        if st < t:
+            cur = c
+            break
+    f = fit_font(cur, "b", 62, 44, RW - 200, 1)
+    w = f.getlength(cur)
+    x, y = (RW - w) / 2, 1636
+    d.rounded_rectangle((x - 30, y - 8, x + w + 30, y + int(f.size * 1.5)), radius=22, fill=WHITE)
+    d.text((x, y), cur, font=f, fill=NAVY)
+
 def draw_reel_frame(scene, st, t_total, T, idx_total):
     """st = seconds into scene, t_total = seconds into reel."""
     img, d = reel_bg(t_total)
@@ -319,7 +354,10 @@ def draw_reel_frame(scene, st, t_total, T, idx_total):
     if typ in ("hook", "text", "end"):
         weight = "b"
         size_max = 128 if typ == "hook" else 100
-        f = fit_font(scene["text"], weight, size_max, 56, maxw, 7)
+        # keep the author's line breaks: shrink a little rather than orphan a word on its own line
+        f = fit_font(scene["text"], weight, size_max, 84 if typ == "hook" else 72, maxw, scene["text"].count("\n") + 1)
+        if len(wrap_rich(scene["text"], f, maxw)) > scene["text"].count("\n") + 1:
+            f = fit_font(scene["text"], weight, size_max, 56, maxw, 7)
         lines = wrap_rich(scene["text"], f, maxw)
         lh = int(f.size * 1.2)
         total_h = lh * len(lines)
@@ -406,6 +444,8 @@ def draw_reel_frame(scene, st, t_total, T, idx_total):
                 d.text((80, y + int((1 - a) * 20)), str(i + 1), font=F("b", 54), fill=blend(MINT, NAVY, a))
             lines = wrap_rich(it, fi, maxw - 90)
             y = draw_lines(d, lines, fi, 180, y + int((1 - a) * 20), 84, alpha=a) + 50
+    if scene.get("cap"):
+        draw_caption(d, scene, st)
     return img
 
 def make_audio(path, seconds):
@@ -457,6 +497,7 @@ def render_reel(r, out):
                 except Exception as exc:  # a voice outage must never cost us the post
                     print(f"narration failed, scene stays silent: {type(exc).__name__}: {exc}")
             if clip is not None:
+                s["vo_dur"] = len(clip) / A.SR
                 s["dur"] = round(max(s["dur"], len(clip) / A.SR + 0.55), 2)
             lines.append(clip)
     T = sum(s["dur"] for s in scenes)
@@ -529,6 +570,8 @@ def render_reel(r, out):
             pos = ((RW - size) // 2, RH - 470 - size + C.bob(t))
         else:
             pos = (RW - 70 - size, RH - 200 - size + C.bob(t))
+        if s.get("cap") and s.get("type") != "bars":   # keep the coin above the caption line
+            pos = (pos[0], pos[1] - (0 if s.get("type") == "end" else 110))
         img.paste(spr, pos, spr)
         return img
 
@@ -556,11 +599,14 @@ def render_reel(r, out):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", base_video, "-i", final, "-map", "0:v", "-map", "1:a",
                         "-c", "copy", "-movflags", "+faststart", os.path.join(out, "base.mp4")], check=True)
         os.remove(base_video)
-        v = track[: int(T * A.SR)]
+        # 2026-12-22: the presenter speaks the hook only, then the reel cuts to full-screen graphics.
+        # A full 30-40 s talking head would cost ~$2 of GPU a day; a 6 s hook costs ~$0.40.
+        v = track[: int(scenes[0]["dur"] * A.SR)]
         A.write_wav(os.path.join(out, "voice.wav"), v / max(1e-6, float(np.abs(v).max())) * 0.9)
         first = scenes[0]["dur"]
         with open(os.path.join(out, "presenter.json"), "w") as fh:
             json.dump({"fps": FPS, "w": RW, "h": RH, "seconds": T, "cover_frame": max(0, int(first * FPS) - 1),
+                       "presenter_frames": int(round(first * FPS)),
                        "placements": placements}, fh)
     os.remove(tmp_video); os.remove(audio)
     # cover frame (end of first scene) for preview/check

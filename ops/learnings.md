@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-12-22 — Relaunch
+
+- **Status:** 12 followers, dark since 1 Dec (token lapsed 2 Dec, daily run stuck on an absent Mac).
+- **All-time:** 110 posts, about 7,400 views, 11 saves, 0 shares, 0 comments. Median views 19 in October, 122 in November.
+- **Main cause of no growth:** 12 s fact cards give nobody a reason to send. The comparable page's winners are 29–48 s stories with sends at 1–5% of views.
+- **One change:** the long format (PLAYBOOK "Relaunch"). First five: ITR deadline, flat vs reducing rate, PF nominee, failed ATM cash, extra EMI.
+
 ## 2026-11-30 — Daily review (day 8 of the one-reel-a-day test)
 
 - **Status:** followers **12 (+0)**; profile views yesterday (29 Nov) **0** (reach 113); today so far 0 on 192 reach. Trials still blocked by Instagram's follower requirement (no trial today, none to compare).

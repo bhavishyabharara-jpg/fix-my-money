@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-25",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "शादी हो गई? तो आपका पुराना PF nominee अब valid नहीं है।",
+        "cap": "Shaadi ho gayi? Toh aapka purana PF nominee ab valid nahi hai.",
+        "text": "Got married?\nYour old PF\nnominee is\n[[not valid]] now",
+        "mood": "concerned"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "पहली नौकरी में मम्मी या पापा का नाम डाला था। फिर शादी हुई, और किसी ने बताया ही नहीं।",
+        "cap": "Pehli naukri mein mummy ya papa ka naam daala tha. Phir shaadi hui, aur kisi ne bataya hi nahi.",
+        "text": "First job: you\nnamed a parent.\nThen you\n**got married.**"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "PF का rule है। शादी से पहले वाला nomination, शादी होते ही invalid माना जाता है। नया भरना पड़ता है।",
+        "cap": "PF ka rule hai. Shaadi se pehle wala nomination, shaadi hote hi invalid maana jaata hai. Naya bharna padta hai.",
+        "text": "Nominated\n[[before marriage]]\n= **file a new one**",
+        "sub": "EPF Scheme 2026, paragraph 44"
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "EPFO के member portal पर जाओ। Manage में E-Nomination। Family की details, हर एक का हिस्सा, और Aadhaar OTP से sign।",
+        "cap": "EPFO ke member portal par jao. Manage mein E-Nomination. Family ki details, har ek ka hissa, aur Aadhaar OTP se sign.",
+        "title": "Do it online",
+        "items": [
+          "Member portal: **Manage > E-Nomination**",
+          "Add family, set shares to **100%**",
+          "**E-sign** with Aadhaar OTP"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "stat",
+        "dur": 2.6,
+        "vo": "खर्चा? Zero। Company से approval भी नहीं चाहिए।",
+        "cap": "Kharcha? Zero. Company se approval bhi nahi chahiye.",
+        "title": "Cost",
+        "big": "₹0",
+        "count": false,
+        "color": "mint",
+        "label": "No employer approval needed"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "जिस दोस्त की अभी शादी हुई है, उसे ये gift में भेज दो।",
+        "cap": "Jis dost ki abhi shaadi hui hai, use ye gift mein bhej do.",
+        "text": "Married?\n**Update your nominee**",
+        "cta": [
+          "Send to a friend who just got married",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Is your PF nominee still valid after marriage? | EPF E-Nomination Explained\n\nIf you filled in your PF nomination before getting married, it is treated as invalid once you marry. You need to file a fresh one.\nHow: EPFO member portal > Manage > E-Nomination > add family details > set shares to 100% > e-sign with Aadhaar OTP.\nIt is free and doesn't need your employer's approval. You will need your Aadhaar-linked mobile number and a profile photo on the portal.\nWithout a valid nominee, a claim can get stuck on extra legal paperwork.\n\nSave this, and send it to a friend who just got married.\nWho is your PF nominee right now? Have you checked?\n\nSources: EPF Scheme 2026 paragraph 44, as quoted by two news sites (July 2026); a tax-professional guide to e-nomination (December 2026).\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[PF Nominee Change, EPF E-Nomination, PF Nominee After Marriage, EPFO Nomination Online, PF Hindi, Fix My Money]\n#epf #epfo #pfnominee #personalfinanceindia #moneytips"
+  }
+}

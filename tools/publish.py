@@ -59,6 +59,10 @@ PAGES = os.environ.get("PAGES_BASE", "").strip().rstrip("/")
 
 # Instagram gives a container up to 24h, but a 23s reel is normally FINISHED well
 # inside a minute. Back off gently rather than hammering the endpoint.
+# After an outage the queue holds several overdue jobs. Send them out one at a time, spaced like
+# normal posts, instead of dumping the backlog on followers in one go.
+MIN_GAP_H = 8
+
 POLL_DELAYS = [5, 5, 10, 10, 15, 15, 20, 20, 30, 30, 30, 60, 60, 60]
 
 
@@ -144,6 +148,9 @@ def publish_reel(job: dict) -> str:
         "video_url": url_for(media[0]),
         "caption": job["caption"],
         "share_to_feed": "true",
+        # Every reel has an AI voice and usually an AI presenter. Since 2 Dec 2026 Instagram stops
+        # recommending realistic AI media that isn't labelled, so the label is always on.
+        "is_ai_generated": "true",
     }
     if job.get("cover"):
         params["cover_url"] = url_for(job["cover"])
@@ -277,6 +284,13 @@ def main() -> int:
         print("Nothing pending.")
         return 0
 
+    last = max((v.get("at", "") for v in state["published"].values()), default="")
+    if last:
+        since = (time.time() - calendar.timegm(time.strptime(last, "%Y-%m-%dT%H:%M:%SZ"))) / 3600
+        if since < MIN_GAP_H:
+            print(f"Last post went out {since:.1f} h ago; {len(jobs)} due job(s) wait for the {MIN_GAP_H} h gap.")
+            return 0
+
     failures = 0
     for path in jobs:
         job = json.loads(path.read_text())
@@ -298,6 +312,7 @@ def main() -> int:
         }
         save_state(state)
         print(f"PUBLISHED  {label}  -> {media_id}")
+        break  # one post per run; see MIN_GAP_H
 
     return 1 if failures else 0
 

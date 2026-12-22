@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-27",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "साल में सिर्फ़ एक extra EMI, और home loan में दस लाख बच सकते हैं।",
+        "cap": "Saal mein sirf ek extra EMI, aur home loan mein 10 lakh bach sakte hain.",
+        "text": "One extra EMI\na year can save\n**₹10 lakh**",
+        "sub": "Example: ₹50 lakh home loan"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "पचास लाख का loan, साढ़े आठ percent, बीस साल। Loan से ज़्यादा तो ब्याज है, चौवन लाख।",
+        "cap": "50 lakh ka loan, 8.5%, 20 saal. Loan se zyada toh byaaj hai, 54 lakh.",
+        "title": "₹50 lakh at 8.5%\nfor 20 years",
+        "bars": [
+          {
+            "label": "Loan you took",
+            "value": 50,
+            "display": "₹50 lakh"
+          },
+          {
+            "label": "Interest you pay",
+            "value": 54.1,
+            "display": "₹54.1 lakh",
+            "alert": true
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "अब हर साल bonus में से एक EMI extra डाल दो। करीब तैंतालीस हज़ार।",
+        "cap": "Ab har saal bonus mein se ek EMI extra daal do. Kareeb 43,000.",
+        "text": "Once a year, pay\n**1 extra EMI**",
+        "sub": "₹43,391 in this example"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "बीस साल का loan, सत्रह साल से पहले ख़त्म। और ब्याज करीब दस लाख कम।",
+        "cap": "20 saal ka loan, 17 saal se pehle khatam. Aur byaaj kareeb 10 lakh kam.",
+        "title": "When the loan ends",
+        "bars": [
+          {
+            "label": "Normal EMI",
+            "value": 20,
+            "display": "20 yrs",
+            "alert": true
+          },
+          {
+            "label": "1 extra EMI a year",
+            "value": 16.75,
+            "display": "16.8 yrs",
+            "highlight": true
+          }
+        ],
+        "note": "Assumes the rate stays 8.5%. Illustrative."
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "बस दो बातें याद रखना। Bank को बोलो, EMI नहीं, tenure कम करो। और floating rate पर prepayment charge नहीं लगता।",
+        "cap": "Bas do baatein yaad rakhna. Bank ko bolo, EMI nahi, tenure kam karo. Aur floating rate par prepayment charge nahi lagta.",
+        "title": "Two things to know",
+        "items": [
+          "Cut the **tenure** not the EMI",
+          "Floating-rate home loan: **no prepayment charge**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "जिस भाई या बहन का home loan चल रहा है, उसे भेजो।",
+        "cap": "Jis bhai ya behen ka home loan chal raha hai, use bhejo.",
+        "text": "1 extra EMI.\n**3 years less.**",
+        "cta": [
+          "Send to someone with a home loan",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Can one extra EMI a year really save lakhs? | Home Loan Prepayment Explained\n\nExample (illustrative): ₹50 lakh home loan at 8.5% for 20 years = EMI ₹43,391 and about ₹54.1 lakh of interest.\nPay one extra EMI (₹43,391) once a year and keep the tenure shrinking: the loan ends in about 16 years 9 months, and interest falls to about ₹43.8 lakh. That is roughly ₹10 lakh saved.\nOn a floating-rate home loan taken by an individual (not for business), RBI rules say the lender can't charge a prepayment penalty.\nWhen you prepay, ask the bank to reduce the tenure, not the EMI; that's where the saving comes from.\n\nSave this for later.\nSend this to your brother or sister who's paying a home loan.\nWould you prepay, or invest the extra EMI instead?\n\nSources: RBI (Pre-payment Charges on Loans) Directions, 2025, as published on the RBI website (no pre-payment charges on floating-rate loans to individuals for non-business purposes). EMI, tenure and interest figures calculated at an assumed 8.5% that stays unchanged; actual rates vary and are not guaranteed.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Home Loan Prepayment, Extra EMI, Home Loan Tips Hindi, Prepayment Penalty RBI Rule, Reduce Loan Tenure, Fix My Money]\n#homeloan #emi #personalfinanceindia #moneytips #loantips"
+  }
+}
