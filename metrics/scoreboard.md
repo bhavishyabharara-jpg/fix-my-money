@@ -1,4 +1,4 @@
-# Scoreboard — 2026-12-22
+# Scoreboard — 2026-12-23
 
 Followers **12** (+0 vs previous day). Reels tracked: 105. Median views per reel: 56. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
