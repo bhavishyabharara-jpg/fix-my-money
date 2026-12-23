@@ -1,0 +1,41 @@
+name: On-time posting
+# Waits until the next queued reel is due, then starts publish.yml. Never posts anything itself.
+# publish.yml's own cron stays as the backup. See tools/next_due.py for why this exists.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'queue/**'
+      - 'tools/next_due.py'
+      - '.github/workflows/timer.yml'
+  schedule:
+    - cron: '10,40 4-12 * * *'
+  workflow_dispatch:
+# A newer run recomputes the wait, so it replaces the older one.
+concurrency:
+  group: on-time-timer
+  cancel-in-progress: true
+permissions:
+  contents: read
+  actions: write
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the due time, then start the publisher
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          left=$(python3 tools/next_due.py)
+          if [ -z "$left" ]; then echo "Nothing due in the next 8 h."; exit 0; fi
+          max=18000   # a job may run 6 h at most, so a longer wait is handed to a fresh run
+          if [ "$left" -gt "$max" ]; then
+            echo "Due in ${left}s; waiting ${max}s, then handing over."; sleep "$max"; next=timer.yml
+          else
+            echo "Due in ${left}s."; sleep "$left"; next=publish.yml
+          fi
+          gh api -X POST "repos/$REPO/actions/workflows/$next/dispatches" -f ref=main
+          echo "Started $next"

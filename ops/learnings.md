@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-12-23 — Daily review
+
+- **Status:** 12 followers (+0). Posting works again (token good to 19 Feb 2027) but nothing has gone out since 1 Dec; first relaunch reel is due today 12:15 UTC. 4 future days (24–27 Dec) queued, so none written. ITR reel rechecked against a tax explainer today: still correct.
+- **Day-3 numbers:** not measured, no new reel yet. Baseline over 105 old reels: 0 sends and 1.7 saves per 1,000 reach. The last old reel (1 Dec, KVP) has 98 views (0.8× of 122) and 2.2 s average watch.
+- **Fixed:** GitHub runs the 15-minute cron only every ~4 h, so reels could go out hours late. `timer.yml` now waits for the due time and starts publish.yml.
+- **One change to try:** a 28 Dec "you are owed" reel on the RBI digital-fraud compensation rule from 1 Jan 2027 (one news source so far; confirm the figures on the RBI site first), sent to parents.
+
 ## 2026-12-22 — Relaunch
 
 - **Status:** 12 followers, dark since 1 Dec (token lapsed 2 Dec, daily run stuck on an absent Mac).
