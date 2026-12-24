@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-12-24 — Daily review
+
+- **Status:** 12 followers (+0). The first relaunch reel (23 Dec, ITR deadline) went out on time at 12:17 UTC. Token good to 19 Feb 2027. 25–28 Dec queued.
+- **Early read (under 1 day, no verdict before day 3):** 88 views, 80 reach, 2 likes, 0 sends, 0 saves, 2.7 s average watch (8% of the reel). Day-3 numbers: not measured yet. Follows per reel: not reported by Instagram.
+- **Facts:** the RBI fraud-compensation figures (85%, ₹25,000, ₹50,000, 5 days, bank + 1930, from 1 Jan 2027) agree across a business newspaper, a finance magazine and two legal/tech sites. The final RBI text itself could not be opened today.
+- **One change to try:** the 28 Dec hook opens on money the viewer can get back (₹25,000) instead of a deadline; compare average watch seconds with the 23 Dec reel at day 3.
+
 ## 2026-12-23 — Daily review
 
 - **Status:** 12 followers (+0). Posting works again (token good to 19 Feb 2027) but nothing has gone out since 1 Dec; first relaunch reel is due today 12:15 UTC. 4 future days (24–27 Dec) queued, so none written. ITR reel rechecked against a tax explainer today: still correct.

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-28",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "Online fraud हो गया? एक जनवरी से, पच्चीस हज़ार तक वापस मिल सकते हैं।",
+        "cap": "Online fraud ho gaya? 1 January se, 25,000 tak wapas mil sakte hain.",
+        "text": "Online fraud?\nGet up to\n**₹25,000** back",
+        "sub": "New RBI rule from 1 January 2027"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "सोचो, पापा को bank के नाम से call आया। OTP बता दिया, और बीस हज़ार गए।",
+        "cap": "Socho, papa ko bank ke naam se call aaya. OTP bata diya, aur 20,000 gaye.",
+        "text": "One fake call.\nOne OTP.\n[[₹20,000 gone.]]",
+        "mood": "concerned"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "RBI का नया rule कहता है, गलती आपकी हो, तब भी पचास हज़ार तक के fraud पर compensation मिल सकता है।",
+        "cap": "RBI ka naya rule kehta hai, galti aapki ho, tab bhi 50,000 tak ke fraud par compensation mil sakta hai.",
+        "text": "Your mistake?\nLosses up to\n**₹50,000** can\nstill qualify",
+        "sub": "Paid once in a lifetime"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "कितना? नुकसान का पचासी percent, या पच्चीस हज़ार, जो कम हो। बीस हज़ार गए, तो सत्रह हज़ार।",
+        "cap": "Kitna? Nuksaan ka 85%, ya 25,000, jo kam ho. 20,000 gaye, toh 17,000.",
+        "title": "If ₹20,000\nis stolen",
+        "bars": [
+          {
+            "label": "You lost",
+            "value": 20000,
+            "display": "₹20,000",
+            "alert": true
+          },
+          {
+            "label": "You may get",
+            "value": 17000,
+            "display": "₹17,000",
+            "highlight": true
+          }
+        ],
+        "note": "85% of net loss, maximum ₹25,000"
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "शर्त ये है। पाँच दिन के अंदर दो जगह बताओ। अपने bank को, और उन्नीस तीस पर। सिर्फ़ एक काफ़ी नहीं।",
+        "cap": "Shart ye hai. 5 din ke andar do jagah batao. Apne bank ko, aur 1930 par. Sirf ek kaafi nahi.",
+        "title": "Within 5 days,\ntell both",
+        "items": [
+          "**Your bank**",
+          "The **1930** helpline"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "मम्मी पापा को ये भेजो, और उनके phone में उन्नीस तीस अभी save करा दो।",
+        "cap": "Mummy papa ko ye bhejo, aur unke phone mein 1930 abhi save kara do.",
+        "text": "Save **1930**\nin their phone",
+        "cta": [
+          "Send this to your mum or dad",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Lost money to online fraud? You may get up to ₹25,000 back | RBI Fraud Compensation Rule Explained\n\nFor frauds on or after 1 January 2027, RBI's new rule lets a genuine victim get compensation even when their own mistake, like sharing an OTP, led to the loss.\nWho: individuals who lost up to ₹50,000.\nHow much: 85% of the net loss (what is left after any recovery) or ₹25,000, whichever is lower. Example: ₹20,000 lost, nothing recovered = ₹17,000.\nCondition: report it to your bank AND to 1930 or the National Cyber Crime Reporting Portal within 5 calendar days.\nIt is paid once in a lifetime, only after the bank finds the claim genuine, and the scheme runs for one year for now. Frauds before 1 January aren't covered by it.\n\nSave this, and save 1930 in your parents' phones.\nSend it to your mum or dad.\nDid you know about 1930 before this?\n\nSources: RBI directions on customer liability in digital transactions (June 2026), as reported by a business newspaper, a personal finance magazine and a legal news site; RBI press release on the draft rules.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Online Fraud Money Back, 1930 Cyber Helpline, RBI New Rule January 2027, UPI Fraud Complaint, OTP Fraud Hindi, Fix My Money]\n#cyberfraud #1930 #upifraud #rbi #personalfinanceindia"
+  }
+}

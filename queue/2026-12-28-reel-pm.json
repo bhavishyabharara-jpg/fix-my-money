@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-28",
+  "slot": "reel",
+  "publish_at": "2026-12-28T12:15",
+  "topic": "RBI digital-fraud compensation from 1 Jan 2027: individuals who lose up to ₹50,000, even through their own negligence, may get 85% of net loss or ₹25,000, whichever is lower, once in a lifetime, if reported to the bank and 1930/cyber crime portal within 5 calendar days; illustrative ₹20,000 lost = ₹17,000",
+  "idea": "fraud-compensation-1930",
+  "hook_pattern": "you-are-owed",
+  "experiment": "Own idea from a dated rule change (1 Jan 2027). One change: the hook opens on a ₹ amount the viewer can get back, not a deadline (23 Dec deadline hook held 2.7 s at day 1). Judge on sends per 1,000 reach at day 3.",
+  "caption": "Lost money to online fraud? You may get up to ₹25,000 back | RBI Fraud Compensation Rule Explained\n\nFor frauds on or after 1 January 2027, RBI's new rule lets a genuine victim get compensation even when their own mistake, like sharing an OTP, led to the loss.\nWho: individuals who lost up to ₹50,000.\nHow much: 85% of the net loss (what is left after any recovery) or ₹25,000, whichever is lower. Example: ₹20,000 lost, nothing recovered = ₹17,000.\nCondition: report it to your bank AND to 1930 or the National Cyber Crime Reporting Portal within 5 calendar days.\nIt is paid once in a lifetime, only after the bank finds the claim genuine, and the scheme runs for one year for now. Frauds before 1 January aren't covered by it.\n\nSave this, and save 1930 in your parents' phones.\nSend it to your mum or dad.\nDid you know about 1930 before this?\n\nSources: RBI directions on customer liability in digital transactions (June 2026), as reported by a business newspaper, a personal finance magazine and a legal news site; RBI press release on the draft rules.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Online Fraud Money Back, 1930 Cyber Helpline, RBI New Rule January 2027, UPI Fraud Complaint, OTP Fraud Hindi, Fix My Money]\n#cyberfraud #1930 #upifraud #rbi #personalfinanceindia",
+  "spec": "specs/2026-12-28-reel-pm.json",
+  "media": [
+    "media/2026-12-28/reel-pm/reel.mp4"
+  ],
+  "cover": "media/2026-12-28/reel-pm/reel_cover.png",
+  "sources": [
+    "RBI amendment directions on customer liability in digital transactions (24 Jun 2026, effective 1 Jan 2027), as reported by Business Standard (25 Jun 2026), Outlook Money (21 Dec 2026), Medianama and CorpLawUpdates (Jun 2026): all agree on 85%, ₹25,000, ₹50,000, 5 calendar days, bank + 1930",
+    "RBI press release prid=62340 (draft): compensation in force for one year",
+    "Calculated: 85% of ₹20,000 = ₹17,000"
+  ]
+}
