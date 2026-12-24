@@ -73,6 +73,7 @@ jobs:
         run: |
           python tools/health.py || true
           python tools/metrics.py
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python tools/live.py || true; fi
           python tools/review.py
           python tools/plan_trials.py
 
