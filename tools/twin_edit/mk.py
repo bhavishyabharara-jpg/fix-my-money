@@ -28,7 +28,7 @@ def person(i):
     a=np.array(MT[i]); sol=(a>128).astype(np.uint8); n,lab,st,_=cv2.connectedComponentsWithStats(1-sol)
     for k in range(1,n):
         if st[k,4]<9000 and st[k,1]>900: a[cv2.dilate((lab==k).astype(np.uint8),np.ones((15,15),np.uint8))>0]=255   # keep Google's sparkle, it is part of the picture
-    a=np.clip((a.astype(np.int16)-120)*255//110,0,255).astype(np.uint8); n,lab,st,_=cv2.connectedComponentsWithStats((a>0).astype(np.uint8)); a[lab!=1+int(np.argmax(st[1:,4]))]=0
+    a=np.clip((a.astype(np.int32)-120)*255//110,0,255).astype(np.uint8); n,lab,st,_=cv2.connectedComponentsWithStats((a>0).astype(np.uint8)); a[lab!=1+int(np.argmax(st[1:,4]))]=0
     a=cv2.GaussianBlur(cv2.erode(a,K,iterations=2),(0,0),1.2); return np.dstack([SRC[i],a])
 def natural(i,z=1,cx=540,cy=640):
     M=np.float32([[z,0,cx-z*cx],[0,z,cy-z*cy]]); return cv2.warpAffine(SRC[i],M,(Wd,Ht))
@@ -100,7 +100,7 @@ def frame(n):
             v=u-.8; hit=u-1.62
             if 0<=hit<.28: sh=(1-hit/.28)*22
             dx,dy=sh*math.sin(n*2.3),sh*math.cos(n*3.1); s=.88+.02*v; put(fr,FM2,540+dx,440+dy+(1-back(v/.3))*-420,s,-1.2)
-            if hit>-.12: q=np.clip((hit+.12)/.12,0,1); put(fr,ST,690+dx,500+dy,2.4-1.5*q**2,0,float(q))
+            if hit>-.12: q=np.clip((hit+.12)/.12,0,1); put(fr,ST,665+dx,500+dy,2.4-1.5*q**2,0,float(q))
         p=person(i); z=1.0+.05*u; M=np.float32([[z,0,540-z*540+0],[0,z,640-60*(z-1)]]); o=cv2.warpAffine(p,M,(Wd,Ht)); a=cv2.merge([o[...,3]]*3); fr=cv2.add(cv2.multiply(o[...,:3],a,scale=1/255),cv2.multiply(fr,255-a,scale=1/255))
         if sh>12: fr=cv2.add(fr,np.full_like(fr,0)+np.array([10,10,60],np.uint8))
         caps(fr,capD,t,800)
