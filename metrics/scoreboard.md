@@ -1,6 +1,6 @@
-# Scoreboard — 2026-12-23
+# Scoreboard — 2026-12-24
 
-Followers **12** (+0 vs previous day). Reels tracked: 105. Median views per reel: 56. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 106. Median views per reel: 58. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -103,6 +103,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-20-reel-pm Salary gone by the 10th? Pay yourself first: 20% out on sala | pov-relatable | yes | 29 | 0.2× miss | 1.3s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-10-14-reel-pm Salary account? One big bank cut free other-bank ATM uses fr | news-list | yes | 19 | 0.2× miss | 1.4s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-10-10-reel-pm How much term life cover does your family need? The 10–15× i | big-question | yes | 9 | 0.1× miss | 1.7s (9%) | 0 | 0 | 0 | 0 | 2.4 |
+| 2026-12-23-reel-pm Belated ITR for FY 2025-26: last date 31 Dec 2026; late fee  | deadline-stakes | yes | 88 | — | 2.7s (8%) | 0 | 0 | 2 | 0 | 2.2 |
 | 2026-10-22-reel-am Card fraud: zero liability if reported within 3 working days | big-question | yes | 15 | 0.1× miss | 1.0s (8%) | 0 | 0 | 0 | 0 | 2.1 |
 | 2026-10-12-reel-mid Parents on pension? The life certificate is due by 30 Nov, o | news-list | yes | 8 | 0.1× miss | 1.1s (7%) | 0 | 0 | 0 | 0 | 1.9 |
 | 2026-10-11-reel-pm Couples: is splitting bills 50-50 fair? Same-percentage spli | big-question | yes | 46 | 0.4× miss | 1.4s (7%) | 0 | 0 | 0 | 0 | 1.8 |
@@ -127,7 +128,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | rule-change | 1 | 16 | 28% | 7.0 | test again (low data) |
 | contrarian-number | 29 | 85 | 21% | 5.2 | keep |
 | before-you | 1 | 28 | 20% | 5.0 | test again (low data) |
-| guess-the-number | 7 | 28 | 19% | 4.8 | test again |
+| guess-the-number | 7 | 28 | 19% | 4.8 | drop |
 | untagged | 1 | 13 | 15% | 4.5 | test again (low data) |
 | rate-list | 1 | 44 | 15% | 3.7 | test again (low data) |
 | news-stakes | 5 | 26 | 13% | 3.5 | drop |
@@ -137,12 +138,13 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | audit | 1 | 14 | 11% | 2.7 | test again (low data) |
 | news-list | 7 | 9 | 10% | 2.5 | drop |
 | pov-relatable | 1 | 29 | 10% | 2.4 | test again (low data) |
+| deadline-stakes | 1 | 88 | 8% | 2.2 | keep |
 | small-input-big-number | 2 | 29 | 7% | 1.7 | test again |
 | if-you-have | 1 | 5 | 5% | 1.2 | test again (low data) |
 
 Left out of pattern stats (0 views, not distributed — check the post): 2026-10-15-reel-am.
 
-Narrated reels: median views 60, watch 21% — silent reels: 22, 13%.
+Narrated reels: median views 62, watch 21% — silent reels: 22, 13%.
 
 ## Rule for the next batch
 
