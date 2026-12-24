@@ -1,5 +1,7 @@
 # Fix My Money (@fix_mymoney) — Operating Playbook
 
+> **Editing:** every new reel follows `ops/EDITING.md`.
+
 Faceless, education-only Instagram page that helps Indian investors fix their finances. Brand: "Fix My Money", handle @fix_mymoney. Independent brand: never mention any company, app, product, advisor or service. Organic only: no ads, no boosts, no paid collabs. No conversion CTAs.
 
 ## Audience
