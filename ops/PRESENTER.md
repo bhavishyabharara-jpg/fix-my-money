@@ -18,3 +18,9 @@ Face for the hook, each turn and the close; visuals for everything else:
 - **News proof:** a short, real headline on our own card with the publication and date. Never an invented clipping, never a changed headline, never full article text, photos or another creator's video.
 Colours few and calm: ink, off-white, one accent. No stickers, emoji, shaking or cartoon sounds. One soft hit per reel at most.
 Everything else in `ops/EDITING.md` still applies (promise at frame 0, captions, checks, his approval before posting).
+
+## Owner's corrections, 25 Dec 2026 (win over anything above)
+- **He is on screen the whole time.** No full-screen card, no stretch without his voice. Graphics share the frame, below his face.
+- **Fresh footage for each reel, ideally one unbroken take.** Never build a reel by re-cutting clips from an earlier version.
+- **No home-made music.** Voice only by default. If music is used: a licensed, instrumental, calm track about 20 dB under the voice, and a person must listen before it goes out.
+- **One idea a viewer can repeat.** If a line makes them ask "then what was the point?", rewrite the idea, not the line.
