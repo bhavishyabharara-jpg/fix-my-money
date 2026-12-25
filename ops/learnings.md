@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-12-25 — Daily review
+
+- **Status:** 12 followers (+0). The 24 Dec reel (flat vs reducing) went out on time at 12:18 UTC. Token good to 19 Feb 2027. 26–29 Dec queued after today's reel.
+- **Early read (no verdict before day 3):** 24 Dec has 8 views, 7 reach, 1.2 s average watch, against 88 views at the same half-day read for 23 Dec. 23 Dec is at 92 views (0.75× of 122), 84 reach, 2.7 s, 0 sends, 0 saves. Day-3 numbers: not measured yet; follows per reel not reported by Instagram.
+- **Gap:** ops/EDITING.md asks for the owner's twin on the whole reel. No approved twin footage is in the repo, so the 25–29 Dec reels still use the Relaunch engine.
+- **One change to try:** the 29 Dec reel (bank SMS alerts at ₹500 or less) opens on the moment itself, "₹499 gone. No SMS.", not a question; compare average watch seconds with 23 and 24 Dec at day 3.
+
 ## 2026-12-24 — Daily review
 
 - **Status:** 12 followers (+0). The first relaunch reel (23 Dec, ITR deadline) went out on time at 12:17 UTC. Token good to 19 Feb 2027. 25–28 Dec queued.

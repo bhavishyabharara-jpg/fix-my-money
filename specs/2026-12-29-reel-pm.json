@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-29",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "चार सौ निन्यानवे रुपये कट गए, और phone पर कोई SMS नहीं आया।",
+        "cap": "499 rupaye kat gaye, aur phone par koi SMS nahi aaya.",
+        "text": "₹499 gone.\n[[No SMS.]]",
+        "sub": "Possible from 1 January 2027"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "एक जनवरी से ऐसा हो सकता है। ये गड़बड़ी नहीं, नया rule है।",
+        "cap": "1 January se aisa ho sakta hai. Ye gadbadi nahi, naya rule hai.",
+        "text": "Not a glitch.\nA **new rule**\nfrom 1 January",
+        "mood": "concerned"
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "पाँच सौ से ऊपर, SMS भेजना ज़रूरी है। पाँच सौ या उससे कम, तो आपका bank तय करेगा।",
+        "cap": "500 se upar, SMS bhejna zaroori hai. 500 ya usse kam, toh aapka bank tay karega.",
+        "title": "Will you get\nan SMS?",
+        "items": [
+          "Above ₹500: **yes, always**",
+          "₹500 or less: [[bank decides]]"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "सोचो, किसी ने पाँच बार चार सौ निन्यानवे निकाले। करीब ढाई हज़ार गए, और शायद एक भी SMS नहीं।",
+        "cap": "Socho, kisi ne 5 baar 499 nikaale. Kareeb 2,500 gaye, aur shayad ek bhi SMS nahi.",
+        "text": "5 × ₹499 =\n[[₹2,495 gone]]",
+        "sub": "And maybe not one SMS. Illustrative.",
+        "mood": "concerned"
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "आज दो काम करो। Bank में अपना email जोड़ो, उस पर हर रकम का alert आता है। और bank app की notification चालू करो।",
+        "cap": "Aaj 2 kaam karo. Bank mein apna email jodo, us par har rakam ka alert aata hai. Aur bank app ki notification chaalu karo.",
+        "title": "Do these\n2 things today",
+        "items": [
+          "Add your **email** at the bank",
+          "Turn on **app alerts**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "मम्मी पापा सिर्फ़ SMS देखते हैं? ये उन्हें भेजो, और उनके phone में आज ही कर दो।",
+        "cap": "Mummy papa sirf SMS dekhte hain? Ye unhe bhejo, aur unke phone mein aaj hi kar do.",
+        "text": "Set it up on\n**their phone**",
+        "cta": [
+          "Send this to your mum or dad",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "₹499 gone from your account, and no SMS? | New Bank SMS Alert Rule Explained\n\nFrom 1 January 2027, banks must send an instant SMS for electronic transactions above ₹500. For ₹500 or less, each bank can decide whether to send one. Some banks have already said they will stop, on slightly different dates and limits, so check your own bank's notice.\nWhy it matters: five payments of ₹499 add up to ₹2,495, and you may not get a single SMS (illustrative).\nWhat still works: email alerts for every amount, if your email is registered with the bank, and app notifications if they are switched on.\nDo this today:\n1. Add or correct your email in your bank's app or net banking.\n2. Turn on notifications for your bank app.\n3. Check your statement once a week for small debits you don't recognise.\nSee one? Tell your bank straight away.\n\nSave this for later.\nSend it to your mum or dad, if they track money by SMS.\nDo you check your bank SMS, or ignore them?\n\nSources: RBI directions on customer liability in digital transactions (June 2026, for transactions from 1 January 2027), as reported by a personal finance magazine, a technology news site and a regulatory tracker. ₹2,495 is calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Bank SMS Alert New Rule, SMS Alert Below ₹500, RBI Rule January 2027, UPI Alert Kaise Milega, Bank Email Alert, Fix My Money]\n#bankingtips #upi #rbi #personalfinanceindia #moneytips"
+  }
+}
