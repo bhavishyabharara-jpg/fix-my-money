@@ -38,7 +38,7 @@
 | Price into years of life | flat vs salary 17.3 |
 
 ## Formats
-**A. Hisaab and Kharcha** (twin plays both brothers, 30-45 s; read ops/TWINS.md first) · **B. Steps on a phone** (35-50 s) · **C. Running rupee story** (90-140 s) · **D. Years-of-salary counter** (30-60 s) · **E. Rule explained same day** (30-60 s) · **F. One quick warning** (10-15 s)
+**A. Chillar and Rocket** (twin plays both brothers, 30-45 s; read ops/TWINS.md first) · **B. Steps on a phone** (35-50 s) · **C. Running rupee story** (90-140 s) · **D. Years-of-salary counter** (30-60 s) · **E. Rule explained same day** (30-60 s) · **F. One quick warning** (10-15 s)
 
 ## Final read
 Would a stranger get it with the sound off? Can they repeat it to one person? Is any word there to sound smart? Does the first line stay true after the last one? Education only: no fund, stock or insurer picks, no promised returns, AI line in the caption.
