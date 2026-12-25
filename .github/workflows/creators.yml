@@ -1,0 +1,30 @@
+name: creator numbers
+# Reads top finance creators' public numbers before the 9:34 am IST content engine run.
+# Several tries because GitHub often starts timed jobs late; the script skips if today is done.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11 23 * * *'
+    - cron: '23 1 * * *'
+    - cron: '47 2 * * *'
+permissions:
+  contents: write
+concurrency: creators
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 content_engine/creators_api.py
+        env:
+          IG_DISCOVERY_TOKEN: ${{ secrets.IG_DISCOVERY_TOKEN }}
+          IG_DISCOVERY_USER_ID: ${{ secrets.IG_DISCOVERY_USER_ID }}
+      - run: |
+          git config user.name fix-my-money-bot
+          git config user.email noreply@github.com
+          git add content_engine/data 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Creator numbers"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

@@ -9,11 +9,13 @@ Goal: 10 ranked, fact-checked reel ideas every morning, so the best one can be m
 - **Second movers still win.** The same Aadhaar deadline did 262K for one creator and 1.5M for another about 5 days later.
 - **X is early for only some topics** (UPI alerts up to 13 days, plastic notes up to 4). The RBI page is the best early source for rules.
 
-## Daily run (about 40 page loads, at normal reading pace)
+## Daily run (all in the cloud; no laptop needed)
 1. **Rules and news** (WebFetch, together): `https://www.rbi.org.in/Scripts/NotificationUser.aspx`, `https://www.businesstoday.in/personal-finance`, `https://www.outlookmoney.com/news`, `https://www.outlookmoney.com/banking`, `https://www.moneylife.in/`. Plus one rotating search (EPFO / IRDAI health insurance / new rules from the 1st). Check the newest item's date: stored copies can be old. Mondays add SEBI RSS, Income Tax news, TRAI, PIB.
-2. **Creators** (signed-in Chrome, read only): today's names in `watchlist.md`, using block 1 of `ig_read.js`. Keep reels from the last 10 days at 2x the creator's typical views.
-3. **Open up to 8 of those reels** with block 2: shares per 1,000 views, paid label, topic. Shares hidden = write "hidden". Drop paid reels and anything under 5 per 1,000.
-4. **X** (signed-in Chrome, read only, new tab): the four searches in `research/sources.md` section 5B with today's dates. 300-500 likes is the useful band. A viral post is a lead, never a source.
+2. **Creators**: read `data/creators.json` (written before this run by `.github/workflows/creators.yml`, through Meta's official API). Use it if `date` is today or yesterday. `breakouts` are reels under 10 days old at 2x that creator's typical views. If the file is missing or older, Instagram was not read today: say so, and lean on X and news.
+3. **Judge the breakouts** by views against typical, then comments and reposts. The API never gives other people's share counts, so write "shares not checked". For topic types with known share rates, use the table in `ops/COPYWRITING.md`.
+4. **X** (cloud browser, no login, read only): open the profile pages of the accounts below. Each shows recent posts with likes and views. X search needs a login, so do not use it. If a page shows only old or no posts, use WebSearch limited to x.com. 300+ likes is useful. A viral post is a lead, never a source.
+   **X every day (10):** IndianTechGuide, Indian_Analyzer, CaVivekkhatri, PushkarRThakur, Ravisutanjani, DealsDhamaka, StoxPlexShubham, LiveLawIndia, thekaipullai, PIBFactCheck
+   **X rotating (5 a day):** SanjayYada7n, drprashantmish6, NIKHILLJHA, pattufreefincal, Abhishekkar_, IndiaTaxTalk, Harshith740, R_N_Vaghani, refsrc, monikahalan, gurjota, __my__opinions, CCardClarity, officialepfo, NPCI_NPCI
 5. **Questions people type:** WebFetch Google autocomplete for 2 phrases tied to the top ideas.
 6. **Merge** into one list. Same topic from two places = one idea, stronger score.
 7. **Fact-check the top 10.** One official page, or two news reports that agree. Run every sum. If it can't be checked, it can't be in the list.
@@ -22,7 +24,7 @@ Goal: 10 ranked, fact-checked reel ideas every morning, so the best one can be m
 ## Score (100)
 | Points | For |
 |---|---|
-| 30 | Proof people forward it: shares per 1,000 on a close reel (20+ = 30, 10-20 = 20, 5-10 = 10), or 500+ likes on X = 12 |
+| 30 | Proof people forward it: measured shares per 1,000 on a close reel (20+ = 30, 10-20 = 20, 5-10 = 10). Shares not checked: a breakout at 5x typical = 20, 2-5x = 12, or 500+ likes on X = 12 |
 | 20 | Money at stake for the viewer, with something to do about it |
 | 15 | One named receiver ("send to the friend buying a bike") |
 | 15 | Timing: a date within 2 weeks or news under 3 days old |
@@ -36,5 +38,5 @@ A first line in Hinglish a stranger understands; who sends it to whom; **our fre
 ## Never
 Stock, fund or insurance picks; politics; proposals presented as rules; copied scripts, footage or titles; real politicians or film stars; naming a company as a villain; claims from another reel that were not checked. Never like, follow, comment, save, message or post while researching. If Instagram or X shows a login wall or challenge: stop that site for the day and say so.
 
-## If Chrome is offline
-Do steps 1, 5, 7, 8 and one search "<bank> down OR fraud today". Mark crowding "not checked" and say at the top that no creator pages were read.
+## If something can't be read
+Carry on with the rest, mark it "not checked", and name it in the message. Never sign in to anything, and never try to get past a login page. `ig_read.js` is only for hand checks of share counts.
