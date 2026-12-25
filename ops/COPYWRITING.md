@@ -1,6 +1,9 @@
 # Copywriting standard (evidence: 49 finance and explainer reels studied frame by frame, 25 Dec 2026)
 
-## Before writing: three gates
+**Language: English** (see `content_engine/AUDIENCE.md`). Hindi examples below show the pattern only.
+
+## Before writing: four gates
+0. **Audience:** it passes `content_engine/AUDIENCE.md`.
 1. **Receiver:** finish the sentence "___ sends this to ___ because ___". No name, no reel.
 2. **Money or a date:** what does the viewer get, lose or have to do, in rupees or days?
 3. **True in the first line:** if the condition changes who it applies to, it goes in the first 10 seconds.
@@ -18,7 +21,7 @@
 ## Rules
 1. One example, one amount, start to finish. In a comparison only the last row changes.
 2. Action first, name second: "bank ko udhaar diya... ise FD kehte hain".
-3. 8-12 words a sentence, one fact each. Hindi grammar, English money words. "Aap" always.
+3. 8-12 words a sentence, one fact each. Simple Indian English; explain a tax or loan term in the same breath.
 4. Turn big numbers into something felt: years of salary, a growing bill, 1 in 5 people.
 5. Every number is on the source page or calculated and checked in code. Label examples as examples.
 6. Name the rule, its date and its exceptions. In the reels studied, the top comment often attacked a missing one.

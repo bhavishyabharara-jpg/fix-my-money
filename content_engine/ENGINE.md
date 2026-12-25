@@ -2,6 +2,8 @@
 
 Goal: 10 ranked, fact-checked reel ideas every morning, so the best one can be made that day. Written from the 25 Dec 2026 study (`research/`).
 
+**First gate: `AUDIENCE.md`.** Only ideas a mass affluent professional relates to. Everything is written in English. This wins over any older note.
+
 ## What the evidence says
 - **Shares per 1,000 views is the signal, not views.** Real hits sit at 14-43. Ordinary finance reels 2-6. Paid ones under 1.
 - **Topics that get forwarded:** money you or your parents are owed; paying too much without knowing; free or cheaper until a date; a trick with a rupee loss; a rule change at work; paperwork for a life stage; awkward money talk between two people.
@@ -24,7 +26,7 @@ Goal: 10 ranked, fact-checked reel ideas every morning, so the best one can be m
    **X every day (10):** IndianTechGuide, Indian_Analyzer, CaVivekkhatri, PushkarRThakur, Ravisutanjani, DealsDhamaka, StoxPlexShubham, LiveLawIndia, thekaipullai, PIBFactCheck
    **X rotating (5 a day):** SanjayYada7n, drprashantmish6, NIKHILLJHA, pattufreefincal, Abhishekkar_, IndiaTaxTalk, Harshith740, R_N_Vaghani, refsrc, monikahalan, gurjota, __my__opinions, CCardClarity, officialepfo, NPCI_NPCI
 5. **Questions people type:** WebFetch Google autocomplete for 2 phrases tied to the top ideas.
-6. **Merge** into one list. Same topic from two places = one idea, stronger score.
+6. **Merge** into one list. Same topic from two places = one idea, stronger score. **Then run the five questions in `AUDIENCE.md`; drop what fails before scoring.** Also look for ideas from this viewer's own calendar: RSU vesting, advance tax, home loan resets, return deadlines, appraisal and job-switch months. Fewer than 10 good ideas is fine; never fill the list with ones that fail.
 7. **Fact-check the top 10.** One official page, or two news reports that agree. Run every sum. If it can't be checked, it can't be in the list.
 8. **Score, rank, write** the top 10 into the Sheet's "Daily ideas" tab (new rows directly under the header, newest first) and `ideas/<date>.md`.
 
@@ -49,7 +51,7 @@ Making and posting are separate steps: no reel with his face goes to `queue/` be
 Take off 20 if the honest version needs so many conditions that the first line stops being true.
 
 ## Each idea must have
-A first line in Hinglish a stranger understands; who sends it to whom; **our fresh angle** (what earlier reels missed: the condition, the worked sum, what to do if refused, the correction); sources; format (from COPYWRITING.md); best-before date.
+The audience answer (which part of their life); a first line in plain English a stranger understands; who sends it to whom; **our fresh angle** (what earlier reels missed: the condition, the worked sum, what to do if refused, the correction); sources; format (from COPYWRITING.md); best-before date.
 
 ## Never
 Stock, fund or insurance picks; politics; proposals presented as rules; copied scripts, footage or titles; real politicians or film stars; naming a company as a villain; claims from another reel that were not checked. Never like, follow, comment, save, message or post while researching. If Instagram or X shows a login wall or challenge: stop that site for the day and say so.
