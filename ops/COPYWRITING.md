@@ -1,0 +1,44 @@
+# Copywriting standard (evidence: 49 finance and explainer reels studied frame by frame, 25 Dec 2026)
+
+## Before writing: three gates
+1. **Receiver:** finish the sentence "___ sends this to ___ because ___". No name, no reel.
+2. **Money or a date:** what does the viewer get, lose or have to do, in rupees or days?
+3. **True in the first line:** if the condition changes who it applies to, it goes in the first 10 seconds.
+
+## Shape
+| Seconds | Job |
+|---|---|
+| 0-3 | A life moment or a number, not a finance term: new bike, dada's account, ₹1 lakh, "free till 31 Dec" |
+| 3-7 | What it costs you to do nothing, in rupees or hassle. No fear words |
+| 7-12 | "This may be you": age, salary, a purchase, a relative. The finance term may appear now, after the action |
+| 12-40 | One worked example with one round amount, or steps that each say where, how much, which form |
+| turn | Say the viewer's doubt aloud and answer it |
+| last 5-8 | One new fact or the catch, then one ask: "send this to anyone buying a bike" |
+
+## Rules
+1. One example, one amount, start to finish. In a comparison only the last row changes.
+2. Action first, name second: "bank ko udhaar diya... ise FD kehte hain".
+3. 8-12 words a sentence, one fact each. Hindi grammar, English money words. "Aap" for rules, "tum" for stories; never mix.
+4. Turn big numbers into something felt: years of salary, a growing bill, 1 in 5 people.
+5. Every number is on the source page or calculated and checked in code. Label examples as examples.
+6. Name the rule, its date and its exceptions. In the reels studied, the top comment often attacked a missing one.
+7. End with one ask. "Comment WORD" brings comments, not reach: use it only when there is a real document to send, and only where the page allows it.
+8. No sales line in a reach reel.
+9. Length follows the idea: 12-20 s for one warning, 35-60 s for steps or a two-person scene, 90-140 s only for a running story. Short was not proven better.
+
+## Openings that worked (pattern, not lines to copy)
+| Pattern | Evidence: shares per 1,000 views |
+|---|---|
+| You are owed money | car tax refund 43, unclaimed deposits 18.6-19.2 |
+| List for a life stage | documents at 18: 22.5; 7 ways money grows: 29.3 |
+| Free until a date | Aadhaar email 17.6-19.5 |
+| Trick with a rupee loss | gold sale 19.2, bike billing 14 |
+| Yes/no self-check | "PF over ₹50,000?" 19.2 |
+| Awkward talk | couples and money 29.8 |
+| Price into years of life | flat vs salary 17.3 |
+
+## Formats
+**A. Customer and insider** (twin plays both, 45-60 s) · **B. Steps on a phone** (35-50 s) · **C. Running rupee story** (90-140 s) · **D. Years-of-salary counter** (30-60 s) · **E. Rule explained same day** (30-60 s) · **F. One quick warning** (10-15 s)
+
+## Final read
+Would a stranger get it with the sound off? Can they repeat it to one person? Is any word there to sound smart? Does the first line stay true after the last one? Education only: no fund, stock or insurer picks, no promised returns, AI line in the caption.
