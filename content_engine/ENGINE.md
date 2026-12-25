@@ -27,7 +27,7 @@ Goal: 10 ranked, fact-checked reel ideas every morning, so the best one can be m
    **X rotating (5 a day):** SanjayYada7n, drprashantmish6, NIKHILLJHA, pattufreefincal, Abhishekkar_, IndiaTaxTalk, Harshith740, R_N_Vaghani, refsrc, monikahalan, gurjota, __my__opinions, CCardClarity, officialepfo, NPCI_NPCI
 5. **Questions people type:** WebFetch Google autocomplete for 2 phrases tied to the top ideas.
 6. **Merge** into one list. Same topic from two places = one idea, stronger score. **Then run the five questions in `AUDIENCE.md`; drop what fails before scoring.** Also look for ideas from this viewer's own calendar: RSU vesting, advance tax, home loan resets, return deadlines, appraisal and job-switch months. Fewer than 10 good ideas is fine; never fill the list with ones that fail.
-7. **Fact-check the top 10.** One official page, or two news reports that agree. Run every sum. If it can't be checked, it can't be in the list.
+7. **Fact-check the top 10** (and before any reel is made, check every spoken line, card, sample screen and footnote against the law, circular, agreement or official guide itself, with a table in the plan file. Sample screens must show only what the real screen shows). One official page, or two news reports that agree. Run every sum. If it can't be checked, it can't be in the list.
 8. **Score, rank, write** the top 10 into the Sheet's "Daily ideas" tab (new rows directly under the header, newest first) and `ideas/<date>.md`.
 
 ## Stay three days ahead
