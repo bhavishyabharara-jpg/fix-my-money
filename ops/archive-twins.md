@@ -1,3 +1,5 @@
+> **Not in use.** On 25 Dec 2026 the owner dropped the two-character skit idea. Do not write skits. The Google Vids clip steps below are still correct.
+
 # Chillar and Rocket: characters and how an episode is made
 Fictional identical twins, born 4 minutes apart, both played by the owner's own AI twin. The AI label stays on every reel. No reel goes to `queue/` before the owner has approved that exact video.
 

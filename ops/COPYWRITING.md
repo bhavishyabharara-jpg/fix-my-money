@@ -18,13 +18,13 @@
 ## Rules
 1. One example, one amount, start to finish. In a comparison only the last row changes.
 2. Action first, name second: "bank ko udhaar diya... ise FD kehte hain".
-3. 8-12 words a sentence, one fact each. Hindi grammar, English money words. "Aap" for rules, "tum" for stories; never mix.
+3. 8-12 words a sentence, one fact each. Hindi grammar, English money words. "Aap" always.
 4. Turn big numbers into something felt: years of salary, a growing bill, 1 in 5 people.
 5. Every number is on the source page or calculated and checked in code. Label examples as examples.
 6. Name the rule, its date and its exceptions. In the reels studied, the top comment often attacked a missing one.
 7. End with one ask. "Comment WORD" brings comments, not reach: use it only when there is a real document to send, and only where the page allows it.
 8. No sales line in a reach reel.
-9. Length follows the idea: 12-20 s for one warning, 35-60 s for steps or a two-person scene, 90-140 s only for a running story. Short was not proven better.
+9. Length follows the idea: 12-20 s for one warning, 35-60 s for steps, 90-140 s only for a running story. Short was not proven better.
 
 ## Openings that worked (pattern, not lines to copy)
 | Pattern | Evidence: shares per 1,000 views |
@@ -38,7 +38,7 @@
 | Price into years of life | flat vs salary 17.3 |
 
 ## Formats
-**A. Chillar and Rocket** (twin plays both brothers, 30-45 s; read ops/TWINS.md first) · **B. Steps on a phone** (35-50 s) · **C. Running rupee story** (90-140 s) · **D. Years-of-salary counter** (30-60 s) · **E. Rule explained same day** (30-60 s) · **F. One quick warning** (10-15 s)
+**A. Presenter explains** (default, 30-50 s; read ops/PRESENTER.md first) · **B. Steps on a phone** (35-50 s) · **C. Running rupee story** (90-140 s) · **D. Years-of-salary counter** (30-60 s) · **E. Rule explained same day** (30-60 s) · **F. One quick warning** (10-15 s)
 
 ## Final read
 Would a stranger get it with the sound off? Can they repeat it to one person? Is any word there to sound smart? Does the first line stay true after the last one? Education only: no fund, stock or insurer picks, no promised returns, AI line in the caption.

@@ -1,3 +1,5 @@
+> Read `ops/PRESENTER.md` first: one presenter, professional tone. Where they differ, it wins.
+
 # Editing standard for every new reel (set by the owner 24 Dec 2026; evidence added 25 Dec)
 
 Studied frame by frame: about 55 reels from 16 creators, mostly finance. Details in `content_engine/research/`.
@@ -20,7 +22,7 @@ Whole reel is his digital twin. No old presenter, no old AI voice, no page name 
 9. **One pointer at a time:** arrow, circle or highlighted row.
 10. **Captions:** 2-5 words, white, one key word coloured, on the seam or at 65-75% height, never over the mouth, hidden while the promise tag is up. Every reel has them: both weak reels with a fair run had none.
 11. **One hit moment** with sound and a small shake. No empty white flash frames.
-12. **Two roles, one face:** change clothes, side and background; hard cut on each line. Test the twin on this first.
+12. **One presenter only.** No second role or skit.
 13. **Lists:** whole menu in frame 0, fly back to it between items.
 14. **Sources are shown:** our own headline card with name and date. No press clips, politicians or film stars.
 15. **Sound:** quiet bed, whoosh on cuts, pop on text, one thud on the hit, voice on top.

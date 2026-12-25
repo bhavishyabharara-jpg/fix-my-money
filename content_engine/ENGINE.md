@@ -32,7 +32,7 @@ Goal: 10 ranked, fact-checked reel ideas every morning, so the best one can be m
 After the ideas, fill the plan for **tomorrow, the day after, and the day after that**, so two missed days cost nothing.
 1. Read the Sheet's "3-day plan" tab. Keep every row that is still true. Never change a row whose Status is Approved, Made or Posted.
 2. For each empty day choose, in this order: an idea he marked in "Your pick" that has no plan row yet; then the highest score whose best-before date is on or after that day. No topic twice in 21 days. Do not put a news-of-the-day idea on days 2 or 3.
-3. Write the full script to `plan/<date>.md` with `ops/COPYWRITING.md`: three first lines with the pick marked, a table (seconds, spoken words, what is on screen), who sends it to whom, sources with dates, caption. Recheck each fact and sum on the day it is written.
+3. Write the full script to `plan/<date>.md` with `ops/PRESENTER.md` and `ops/COPYWRITING.md` (one presenter, no skits or dialogue): three first lines with the pick marked, a table (seconds, spoken words, what is on screen), who sends it to whom, sources with dates, caption. Recheck each fact and sum on the day it is written.
 4. Status starts as "Script ready". Statuses: Script ready, Made, Approved, Posted, Dropped.
 5. If a planned script has gone out of date, mark it Dropped, say why, and fill the day again.
 Making and posting are separate steps: no reel with his face goes to `queue/` before he approves that reel.
