@@ -5,8 +5,8 @@ FPS=30;Wd,Ht=1080,1920
 S=[('h1',21.68,22.62,1.0,1.02,540,700),('h1x',22.62,23.74,1.12,1.15,540,700),('k1',12.70,15.65,1.02,1.05,560,700),('k1b',16.80,19.00,1.13,1.15,560,640),('h1b',24.85,26.45,1.04,1.04,540,800),
 ('h2',29.70,33.20,1.0,1.03,540,600),('h2b',34.30,35.10,1.10,1.10,540,600),('h5',65.00,66.65,1.0,1.02,600,600),('h5b',67.15,68.30,1.10,1.12,600,600),
 ('k2',39.20,40.70,1.0,1.03,540,640),('k2b',40.90,42.80,1.10,1.12,540,640),('h3',44.95,45.62,1.12,1.12,540,640),('h3b',45.70,47.70,1.0,1.02,540,640),('h3c',48.20,49.98,1.05,1.06,540,640),('h3d',50.38,52.10,1.0,1.02,540,640),
-('end',62.28,64.15,1.0,1.10,540,700)]
-HOLD=.25
+('end',70.68,72.18,1.0,1.03,540,640),('end2',72.42,73.95,1.10,1.13,540,640)]
+HOLD=.1
 T=[0]
 for s in S:T.append(T[-1]+s[2]-s[1])
 at={s[0]:T[i] for i,s in enumerate(S)};END=T[-1]+HOLD;N=int(round(END*FPS))
@@ -26,7 +26,7 @@ NH=bgra(tagbox([('CHILLAR','Black',62,W),('ek-ek rupaya ginta hai','Medium',34,(
 PF=bgra(perfume(False));PF2=bgra(perfume(True));SIRF=bgra(tagbox([('"sirf"','H',64,INK),('₹15,00,000','Black',104,RED)],PAPER+(250,)));B0=bgra(bill(0));B1=bgra(bill(1));TO=bgra(toast());RK=bgra(tagbox([('RUK!','Black',170,W)],RED+(250,),60,34))
 SUM0=bgra(tagbox([('₹15,00,000 × 1%','Bold',70,INK)],PAPER+(250,)));SUMS=[bgra(tagbox([(f'= ₹{v:,}','Black',120,RED)],PAPER+(250,))) for v in (3000,7500,12000,15000)]
 ST=[bgra(step('1','Pehle tax mein','adjust',OR)),bgra(step('2','Jo bacha, woh','wapas',GRN)),bgra(step('3','ITR mein','TCS claim karo',INK))]
-LG=bgra(ledger());CTA=bgra(tagbox([('Jisne nayi gaadi li hai,','Bold',50,W),('usko bhej do','Black',76,MG)],INK+(244,)))
+LG=bgra(ledger());CT1=bgra(tagbox([('Jisne nayi gaadi li hai,','Bold',56,W)],INK+(244,)));CTA=bgra(tagbox([('Jisne nayi gaadi li hai,','Bold',50,W),('usko bhej do','Black',76,MG)],INK+(244,)))
 C=lambda *p:bgra(line(list(p),'ExtraBold',74))
 a=at
 # captions: (start,end,sprite)
@@ -39,8 +39,6 @@ def draw(fr,t):
     if t<a['k1']:
         put(fr,HOOK,540,1270,1 if t<.03 else .97+.03*back(t/.25))
         if t>1.0:pass
-    if .45<t<a['k1']:put(fr,NH,215,300,pop(t,.45)*.74)
-    if a['k1']+.2<t<a['k1b']:put(fr,NK,215,300,pop(t,a['k1']+.2)*.70)
     if a['k1']+1.0<t<a['k1b']:put(fr,PF,850,1130,pop(t,a['k1']+1.0)*.92,4*math.sin(t*5))
     if a['k1b']+.45<t<a['h1b']:put(fr,SIRF,540,1180,pop(t,a['k1b']+.45)*.95,-3)
     if a['h2']+.25<t<a['h5']:
@@ -52,8 +50,9 @@ def draw(fr,t):
     if a['h3']<t<a['h3b']+.12:put(fr,RK,540,1230,1.9-.9*ease((t-a['h3'])/.14),-6)
     for i,k in enumerate(('h3b','h3c','h3d')):
         t0=a[k]+.12
-        if t0<t<a['end']+.45:put(fr,ST[i],540+700*(1-ease((t-t0)/.25)),1040+i*142,1)
-    if t>a['end']+.5:put(fr,CTA,540,1240,pop(t,a['end']+.5))
+        if t0<t<a['end']:put(fr,ST[i],540+700*(1-ease((t-t0)/.25)),1040+i*142,1)
+    if a['end']+.05<t<a['end2']:put(fr,CT1,540,1240,pop(t,a['end']+.05))
+    if t>=a['end2']:put(fr,CTA,540,1240,1.06-.06*ease((t-a['end2'])/.2))
     for c in CAP:
         if c[0]<=t<c[1]:
             for j,sp in enumerate(c[2:]):put(fr,sp,540,1490+j*92-(46 if len(c)>3 else 0),min(1,1010/sp.shape[1])*(.9+.1*back((t-c[0])/.12)))
