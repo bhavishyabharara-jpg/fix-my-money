@@ -1,21 +1,8 @@
 {
- "read_at": "2026-12-24T14:20Z",
+ "read_at": "2026-12-25T12:17Z",
  "followers": 12,
- "posts": 112,
+ "posts": 113,
  "reels": [
-  {
-   "key": "2026-11-28-reel-pm",
-   "posted_at": "2026-11-28T17:45:44+0000",
-   "permalink": "https://www.instagram.com/reel/DgS0me_BQma/",
-   "likes": 0,
-   "comments": 0,
-   "views": 106,
-   "reach": 87,
-   "saved": 0,
-   "shares": 0,
-   "ig_reels_avg_watch_time": 3372,
-   "ig_reels_video_view_total_time": 310280
-  },
   {
    "key": "2026-11-29-reel-pm",
    "posted_at": "2026-11-29T12:42:33+0000",
@@ -39,8 +26,8 @@
    "reach": 12,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 3336,
-   "ig_reels_video_view_total_time": 53380
+   "ig_reels_avg_watch_time": 3170,
+   "ig_reels_video_view_total_time": 53890
   },
   {
    "key": "2026-12-01-reel-pm",
@@ -52,8 +39,8 @@
    "reach": 83,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 2151,
-   "ig_reels_video_view_total_time": 187162
+   "ig_reels_avg_watch_time": 2148,
+   "ig_reels_video_view_total_time": 189033
   },
   {
    "key": "2026-12-23-reel-pm",
@@ -65,8 +52,8 @@
    "reach": 84,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 2710,
-   "ig_reels_video_view_total_time": 241221
+   "ig_reels_avg_watch_time": 2866,
+   "ig_reels_video_view_total_time": 258005
   },
   {
    "key": "2026-12-24-reel-pm",
@@ -74,12 +61,25 @@
    "permalink": "https://www.instagram.com/reel/DhVLwQHMG4i/",
    "likes": 0,
    "comments": 0,
-   "views": 3,
-   "reach": 2,
+   "views": 20,
+   "reach": 17,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 1353,
-   "ig_reels_video_view_total_time": 4059
+   "ig_reels_avg_watch_time": 2554,
+   "ig_reels_video_view_total_time": 48527
+  },
+  {
+   "key": "2026-12-25-reel-pm",
+   "posted_at": "2026-12-25T12:17:34+0000",
+   "permalink": "https://www.instagram.com/reel/DhXwhRVvhL_/",
+   "likes": 0,
+   "comments": 0,
+   "views": 0,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0
   }
  ]
 }
