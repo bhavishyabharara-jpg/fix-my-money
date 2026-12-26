@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-30",
+  "slot": "reel",
+  "publish_at": "2026-12-30T12:15",
+  "topic": "RBI rule from 1 Jan 2027: banks can't make a third-party product such as insurance a condition for a loan; if cover is needed, the borrower picks the provider; full refund if mis-selling is established; illustrative ₹1 lakh premium added to a loan at 8.5% for 20 years = about ₹2.08 lakh repaid",
+  "idea": "forced-insurance-with-loan",
+  "hook_pattern": "line-you-have-heard",
+  "experiment": "Own idea from a dated rule change (1 Jan 2027); also passes the AUDIENCE.md gate. One change: the hook is a sentence the viewer has heard a bank say, not a question or a deadline (23 Dec deadline hook: 2.9 s average watch at day 3). Judge on average watch seconds and sends per 1,000 reach at day 3.",
+  "caption": "Can a bank force you to buy insurance with a home loan? | New RBI Rule Explained\n\nFrom 1 January 2027, banks can't make you buy someone else's product, like an insurance policy, as a condition for their loan.\nThe catch: a lender can still ask for cover if it is needed to protect against risk. But then you can buy it from any provider you choose, not only the one the bank suggests.\nWhy it matters (illustrative): a ₹1 lakh premium added to a home loan at 8.5% for 20 years adds about ₹868 to the EMI. You repay about ₹2.08 lakh in all.\nBefore you sign:\n1. Ask if any insurance premium is included in the loan amount.\n2. If yes, ask for it in writing, and compare it with a policy you pick yourself.\n3. The bank also needs your clear consent before adding a product's cost to your loan.\nIf mis-selling is established, the bank must refund the full amount you paid for the product and make good the loss under its policy.\nLife cover can still be worth having with a big loan. The point is that you choose it.\n\nSave this for later.\nSend it to a friend who is taking a home loan.\nWere you told insurance was compulsory with your loan?\n\nSources: RBI directions on responsible business conduct (15 June 2026, in force from 1 January 2027), as reported by two business news outlets. EMI and repayment figures are calculated at an assumed 8.5% that stays unchanged; actual rates vary.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Home Loan Insurance Compulsory, RBI New Rule January 2027, Loan Ke Saath Insurance, Home Loan Tips Hindi, Bank Mis-selling, Fix My Money]\n#homeloan #insurance #rbi #personalfinanceindia #loantips",
+  "spec": "specs/2026-12-30-reel-pm.json",
+  "media": [
+    "media/2026-12-30/reel-pm/reel.mp4"
+  ],
+  "cover": "media/2026-12-30/reel-pm/reel_cover.png",
+  "sources": [
+    "RBI Responsible Business Conduct (Second Amendment) Directions, 2026 (15 Jun 2026, effective 1 Jan 2027), as reported by Business Standard and Outlook Business, both opened 26 Dec 2026: no compulsory bundling of third-party products; customer may buy a risk-mitigation product from any provider; no funding through a loan without explicit consent; full refund plus compensation if mis-selling is established. RBI's own text not opened",
+    "Calculated: ₹1 lakh at 8.5% over 240 months = ₹868 a month, about ₹2.08 lakh in all (illustrative)"
+  ]
+}

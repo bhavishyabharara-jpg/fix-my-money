@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-30",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "“Insurance लो, तभी home loan पास होगा।” Bank ने यही कहा?",
+        "cap": "\"Insurance lo, tabhi home loan pass hoga.\" Bank ne yahi kaha?",
+        "text": "No insurance?\n[[No home loan.]]",
+        "sub": "Has your bank said this?"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "एक जनवरी से bank ऐसी शर्त नहीं रख सकता। ये RBI का नया rule है।",
+        "cap": "1 January se bank aisi shart nahi rakh sakta. Ye RBI ka naya rule hai.",
+        "text": "From 1 January,\nbanks **can't**\n**force this**",
+        "sub": "New RBI rule"
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "Loan के साथ bank की बताई policy लेना ज़रूरी नहीं। Cover सच में चाहिए, तो company आप चुनोगे।",
+        "cap": "Loan ke saath bank ki batayi policy lena zaroori nahi. Cover sach mein chahiye, toh company aap chunoge.",
+        "title": "Loan and\ninsurance now",
+        "items": [
+          "Forced policy: [[not allowed]]",
+          "Cover needed?\n**You choose** the insurer"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "मान लो, एक लाख का premium loan में जुड़ गया। साढ़े आठ percent पर, बीस साल में करीब दो लाख आठ हज़ार चुकाओगे।",
+        "cap": "Maan lo, 1 lakh ka premium loan mein jud gaya. 8.5% par, 20 saal mein kareeb 2,08,000 chukaoge.",
+        "title": "₹1 lakh premium\nadded to the loan",
+        "bars": [
+          {
+            "label": "Premium",
+            "value": 100000,
+            "display": "₹1,00,000",
+            "highlight": true
+          },
+          {
+            "label": "You repay",
+            "value": 208278,
+            "display": "₹2.08L",
+            "alert": true
+          }
+        ],
+        "note": "Illustrative: 8.5%, 20 years."
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "Sign करने से पहले पूछो, insurance जुड़ा है क्या? गलत तरीके से बेचा, ये साबित हुआ, तो bank को पूरा पैसा लौटाना होगा।",
+        "cap": "Sign karne se pehle poocho, insurance juda hai kya? Galat tareeke se becha, ye saabit hua, toh bank ko poora paisa lautana hoga.",
+        "title": "Before\nyou sign",
+        "items": [
+          "Ask: is **insurance** in this loan amount?",
+          "Mis-selling proved?\n**Full refund**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "जो दोस्त home loan ले रहा है, उसे sign करने से पहले ये भेजो।",
+        "cap": "Jo dost home loan le raha hai, use sign karne se pehle ye bhejo.",
+        "text": "Your loan,\n**your choice**",
+        "cta": [
+          "Send to a friend taking a home loan",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Can a bank force you to buy insurance with a home loan? | New RBI Rule Explained\n\nFrom 1 January 2027, banks can't make you buy someone else's product, like an insurance policy, as a condition for their loan.\nThe catch: a lender can still ask for cover if it is needed to protect against risk. But then you can buy it from any provider you choose, not only the one the bank suggests.\nWhy it matters (illustrative): a ₹1 lakh premium added to a home loan at 8.5% for 20 years adds about ₹868 to the EMI. You repay about ₹2.08 lakh in all.\nBefore you sign:\n1. Ask if any insurance premium is included in the loan amount.\n2. If yes, ask for it in writing, and compare it with a policy you pick yourself.\n3. The bank also needs your clear consent before adding a product's cost to your loan.\nIf mis-selling is established, the bank must refund the full amount you paid for the product and make good the loss under its policy.\nLife cover can still be worth having with a big loan. The point is that you choose it.\n\nSave this for later.\nSend it to a friend who is taking a home loan.\nWere you told insurance was compulsory with your loan?\n\nSources: RBI directions on responsible business conduct (15 June 2026, in force from 1 January 2027), as reported by two business news outlets. EMI and repayment figures are calculated at an assumed 8.5% that stays unchanged; actual rates vary.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Home Loan Insurance Compulsory, RBI New Rule January 2027, Loan Ke Saath Insurance, Home Loan Tips Hindi, Bank Mis-selling, Fix My Money]\n#homeloan #insurance #rbi #personalfinanceindia #loantips"
+  }
+}

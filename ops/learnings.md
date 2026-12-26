@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-12-26 — Daily review
+
+- **Status:** 12 followers (+0). The 25 Dec reel (PF nominee) went out on time at 12:17 UTC: 47 views, 40 reach, 1 save, 0 sends, 3.2 s at about 15 h. Token good to 19 Feb 2027. 27–30 Dec queued after today's reel.
+- **Day-3 read, 23 Dec ITR reel (taken at 2.6 days):** 92 views (0.75× of 122), 84 reach, 0 sends and 0 saves per 1,000 reach, 2.9 s average watch. 24 Dec is at 20 views, 2.6 s (no verdict yet). Follows per reel: not measured.
+- **Conflict to settle:** this task writes Hinglish reels in the Relaunch format; the 25 Dec notes (AUDIENCE.md, PRESENTER.md) say English and the owner's twin. The 30 Dec reel keeps the Relaunch format on a topic that also passes the audience gate.
+- **One change to try:** the 30 Dec reel (forced insurance with a loan) opens on a line the viewer has heard a bank say; compare average watch seconds with 23 Dec at day 3.
+
 ## 2026-12-25 — Daily review
 
 - **Status:** 12 followers (+0). The 24 Dec reel (flat vs reducing) went out on time at 12:18 UTC. Token good to 19 Feb 2027. 26–29 Dec queued after today's reel.
