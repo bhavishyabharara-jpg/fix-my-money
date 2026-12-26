@@ -1,5 +1,5 @@
 # First reel for the new page: the ULIP (approved script, under 60 s)
-Status: SCRIPT APPROVED 26 Dec; filming with the HeyGen twin · English, one take · Viewer: the Patchwork Investor
+Status: SCRIPT APPROVED 26 Dec; 11 s test filmed; full take ready in HeyGen, blocked by the free plan's 15 s limit · English, one take · Viewer: the Patchwork Investor
 The owner confirmed the man is an F&O trader and asked for under 60 s to fit HeyGen's free limit.
 
 ## Script
@@ -22,3 +22,9 @@ When did you last check yours?
 - 1 lakh / 1.06^10 = 55,839, shown as about 56,000. On screen: "If prices rise 6% a year".
 - Caption and end card: do not cancel in a hurry; check surrender rules first.
 - State the commission as a fact about the product, never about the people selling it.
+
+## Filming notes, 26 Dec
+- HeyGen's free plan stopped anything over 15 s on this account (its pricing page says 1 minute). Do not split the script to get round it. The full take needs the paid Creator plan, which only the owner buys.
+- Look: "Professional in blue shirt". Full take saved in AI Studio, voice speed about 0.9, real length 56 s. HeyGen's own estimate (63 s) was wrong: play the voice to get the true length.
+- Say it as: "F and O", "U-lip", "R.D.", "X.I.R.R."
+- Test used Avatar 6 Pro (40 credits a minute). Standard is about half that. The short test ran fast at normal speed.
