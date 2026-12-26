@@ -53,3 +53,9 @@ Would a stranger get it with the sound off? Can they repeat it to one person? Is
 - Give something to pass on: a path, list or steps. Judge a reel by shares per 1,000, not likes.
 - Credentials come after the hook, in one line, and must be true.
 - Consider a numbered series for one narrow audience, so there is a reason to follow.
+
+## Owner's rule, 26 Dec 2026: open with a surprise, build, end on a high
+1. **Hook:** the most surprising true fact, in the first 3 seconds.
+2. **Promise:** plant one question whose answer comes only at the end.
+3. **Middle:** facts that climb, each more surprising than the last. When adapting one of his posts, keep every insight and cut words, not ideas.
+4. **High:** the promised answer lands in the last line, then one question to the viewer. No sign-off, no send line after it; put that on the end card and in the caption.
