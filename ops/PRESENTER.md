@@ -24,3 +24,11 @@ Everything else in `ops/EDITING.md` still applies (promise at frame 0, captions,
 - **Fresh footage for each reel, ideally one unbroken take.** Never build a reel by re-cutting clips from an earlier version.
 - **No home-made music.** Real licensed instrumental track, 15-20 dB under the voice, or voice only. A person listens before it goes out.
 - **One idea a viewer can repeat.** If a line makes them ask "then what was the point?", rewrite the idea, not the line.
+
+## HeyGen twin: owner rejected the first test (26 Dec 2026)
+He said: the face is not him, it looks AI, pauses are wrong, voice and lips do not match.
+- Do not use an AI-generated look. Use his real video or a real photo in a real setting.
+- Do not judge from stills. A calm frame can hide a wrong face in motion. Only he can approve likeness and voice.
+- Source must be good: phone back camera, 1080p or better, tripod, window light on the face, waist up, 1-2 minutes, lips closed in pauses.
+- Pauses: write one sentence per line with real pauses, or let him read the script and use his own audio (Mirror Voice).
+- Pay for nothing until a free test passes his eye.
