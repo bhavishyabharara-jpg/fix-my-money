@@ -59,3 +59,5 @@ Would a stranger get it with the sound off? Can they repeat it to one person? Is
 2. **Promise:** plant one question whose answer comes only at the end.
 3. **Middle:** facts that climb, each more surprising than the last. When adapting one of his posts, keep every insight and cut words, not ideas.
 4. **High:** the promised answer lands in the last line, then one question to the viewer. No sign-off, no send line after it; put that on the end card and in the caption.
+5. **The viewer must find himself by about second 10.** For the new page that is the Patchwork Investor: 30-45, about 25 lakh to 1 crore spread over apps, sure he manages it himself. Start with someone else's story, then turn it on his own scattered accounts.
+6. **Make the how-to part of the story:** working out the answer teaches the steps. Do not stop the reel for instructions.

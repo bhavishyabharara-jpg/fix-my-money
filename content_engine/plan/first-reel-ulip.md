@@ -1,16 +1,17 @@
-# First reel for the new page: the ULIP that made 600 rupees (script 2)
-Status: SCRIPT 2 WAITING FOR THE OWNER'S YES. No video yet. · English · about 73 s · Send to: someone paying for a ULIP
-Owner's note on script 1: too much of the post was cut. Keep all the insight, stay crisp, open with a surprise, build with facts, **end on a high**: the answer promised at the start lands last.
+# First reel for the new page: the ULIP (script 3)
+Status: SCRIPT 3 WAITING FOR THE OWNER'S YES. No video yet. · English · about 74 s · Viewer: the Patchwork Investor
+One idea: **you track your funds and stocks, but not the old policy.** The trader is the proof, the viewer is the subject. The hook says "not even one percent"; the figure is held back until the end, and working it out doubles as the how-to.
+"Trader" only becomes "F&O trader" if the owner confirms that is true.
 
 ## Script
-This man manages a hundred crore for his client. His own ULIP made him six hundred rupees.
-He told me it was earning double digits. I'll show you his real number. But first, see why he never knew it.
-He paid five thousand a month, for twenty months. One lakh in. One lakh, six hundred today. A plain bank RD would have made five thousand seven hundred.
-To be fair, ULIPs usually charge more early on, and part of it pays for life cover. But he had no idea. Most people I meet don't.
-Because these plans are sold on a big future number. You've heard this one. Pay for ten years, then get one lakh a month. Sounds huge. But at six percent inflation, that one lakh will buy what fifty-six thousand buys today.
-And look at year one. On fixed-payout plans, the regulator's own paper says first-year commission averages twenty-five percent of your premium. It can go up to sixty.
-So ask for one small number instead. Open Excel. Every premium as a minus, with its date. Today's fund value last. Then type XIRR.
-His answer? Not double digits. Zero point seven percent. What's yours?
+A trader manages a hundred crore for his client. I asked what his own ULIP was earning. "Double digits," he said. It wasn't even one percent.
+And this man reads numbers for a living. So think about yours. Funds on one app. Stocks on another. And that policy you bought years ago to save tax. When did you last check what it's earning?
+Most of us remember the pitch, not the return. "Pay for ten years, then get one lakh a month." Sounds like a second salary. But at six percent inflation, that one lakh will buy what fifty-six thousand buys today.
+And year one? On these fixed-payout plans, the regulator's paper says commission averages a quarter of your first year's premium. It can go up to sixty percent.
+So we opened his statement. Five thousand a month. Twenty months. One lakh paid in. We put every date and amount in Excel, and used one formula. XIRR.
+Zero point seven percent. One lakh had made him six hundred rupees. A plain bank RD would have made five thousand seven hundred.
+Now, ULIPs usually charge more early on, and part of it pays for life cover. So a slow start is normal.
+Not knowing isn't. What's yours earning?
 
 ## Check
 - XIRR of 20 payments of ₹5,000 from April 2025 with a ₹1,00,600 value: about 0.7% a year. "Under 1%" is right.
