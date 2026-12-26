@@ -45,3 +45,11 @@
 
 ## Final read
 Would a stranger get it with the sound off? Can they repeat it to one person? Is any word there to sound smart? Does the first line stay true after the last one? Education only: no fund, stock or insurer picks, no promised returns, AI line in the caption.
+
+
+## Added 26 Dec 2026 (from @cagirishaswani, 6 reels)
+- **Name the viewer in the first line** (job, stage or situation), then a gain or loss that viewer could have. Four reels that did this: 22.7K-124K views, 6-7 shares per 1,000. Two personal stories that did not: 8.5K-11K, about 2.
+- Never hide the point behind "this thing" or "this reason" when the payoff is ordinary advice.
+- Give something to pass on: a path, list or steps. Judge a reel by shares per 1,000, not likes.
+- Credentials come after the hook, in one line, and must be true.
+- Consider a numbered series for one narrow audience, so there is a reason to follow.

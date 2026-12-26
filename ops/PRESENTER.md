@@ -20,7 +20,7 @@ Colours few and calm: ink, off-white, one accent. No stickers, emoji, shaking or
 Everything else in `ops/EDITING.md` still applies (promise at frame 0, captions, checks, his approval before posting).
 
 ## Owner's corrections, 25 Dec 2026 (win over anything above)
-- **He is on screen the whole time.** No full-screen card, no stretch without his voice. Graphics share the frame, below his face.
+- **He never drops out.** His voice never stops, he is never off screen for more than 3 s, and he is on screen for at least half the reel. Updated 26 Dec after the owner chose a reference where short object scenes replace the face while the voice runs on.
 - **Fresh footage for each reel, ideally one unbroken take.** Never build a reel by re-cutting clips from an earlier version.
-- **No home-made music.** Voice only by default. If music is used: a licensed, instrumental, calm track about 20 dB under the voice, and a person must listen before it goes out.
+- **No home-made music.** Real licensed instrumental track, 15-20 dB under the voice, or voice only. A person listens before it goes out.
 - **One idea a viewer can repeat.** If a line makes them ask "then what was the point?", rewrite the idea, not the line.
