@@ -1,6 +1,6 @@
-# Scoreboard — 2026-12-25
+# Scoreboard — 2026-12-26
 
-Followers **12** (+0 vs previous day). Reels tracked: 107. Median views per reel: 56. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 108. Median views per reel: 54. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -43,12 +43,12 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-09-reel-pm Clubbing: interest on an FD made with money a husband gifted | group-callout | yes | 113 | 0.9× normal | 3.4s (29%) | 0 | 0 | 0 | 0 | 7.2 |
 | 2026-10-31-reel-am Hotel room GST slab: rooms at or below ₹7,500 a night pay 5% | contrarian-number | yes | 43 | 0.3× miss | 3.7s (29%) | 0 | 0 | 0 | 0 | 7.2 |
 | 2026-11-21-reel-am Wedding cash gifts: receiving ₹2 lakh or more in cash from o | group-callout | yes | 144 | 1.2× normal | 3.4s (28%) | 0 | 0 | 1 | 0 | 7.1 |
-| 2026-11-30-reel-pm EPF partial withdrawal: the EPFO board (19 Nov 2026) approve | rule-change | yes | 16 | 0.1× miss | 3.3s (28%) | 0 | 0 | 0 | 0 | 7.0 |
 | 2026-11-29-reel-pm On-road price vs ex-showroom: illustrative ₹8 lakh petrol ca | bill-reveal | yes | 114 | 0.9× normal | 3.3s (28%) | 0 | 0 | 0 | 0 | 6.9 |
 | 2026-11-18-reel-pm PPF interest is calculated monthly on the lowest balance bet | contrarian-number | yes | 56 | 0.5× miss | 3.3s (28%) | 0 | 0 | 0 | 0 | 6.9 |
 | 2026-10-26-reel-pm Driving without valid motor insurance: ₹2,000 fine and up to | guess-the-number | yes | 11 | 0.1× miss | 4.0s (28%) | 0 | 0 | 0 | 0 | 6.9 |
 | 2026-11-14-reel-am One bounced EMI can be charged twice: the lender's bounce ch | bill-reveal | yes | 122 | 1.0× normal | 3.1s (26%) | 0 | 1 | 0 | 0 | 6.8 |
 | 2026-11-15-reel-am Same ₹2 lakh personal loan at an illustrative 12%: 3 years = | bill-reveal | yes | 118 | 1.0× normal | 3.2s (27%) | 0 | 0 | 0 | 0 | 6.8 |
+| 2026-11-30-reel-pm EPF partial withdrawal: the EPFO board (19 Nov 2026) approve | rule-change | yes | 16 | 0.1× miss | 3.2s (27%) | 0 | 0 | 0 | 0 | 6.7 |
 | 2026-11-20-reel-am Wedding loan cost: illustrative ₹7 lakh personal loan at 12% | group-callout | yes | 70 | 0.6× normal | 3.2s (26%) | 0 | 0 | 0 | 0 | 6.5 |
 | 2026-11-02-reel-pm HRA exemption: Bengaluru, Pune, Hyderabad, Ahmedabad moved t | bill-reveal | yes | 169 | 1.4× normal | 3.0s (26%) | 0 | 0 | 0 | 0 | 6.4 |
 | 2026-11-22-reel-am Wedding-guest bill: illustrative ₹2,100 shagun + ₹2,000 outf | group-callout | yes | 142 | 1.2× normal | 2.9s (25%) | 0 | 0 | 0 | 0 | 6.4 |
@@ -66,7 +66,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-02-reel-am Overseas tour package TCS: flat 2% from the first rupee from | guess-the-number | yes | 25 | 0.2× miss | 2.2s (19%) | 0 | 0 | 0 | 0 | 4.8 |
 | 2026-11-23-reel-pm Mutual fund payout (IDCW) option: NAV falls by exactly the p | contrarian-number | yes | 85 | 0.7× normal | 2.1s (17%) | 0 | 0 | 3 | 0 | 4.7 |
 | 2026-10-09-reel-pm ₹2 lakh holiday: save first or take a loan? | big-question | yes | 141 | 1.2× normal | 3.5s (17%) | 0 | 1 | 2 | 0 | 4.6 |
-| 2026-12-01-reel-pm Money doubling: Kisan Vikas Patra at 7.5% (Oct–Dec 2026) dou | big-question | yes | 98 | 0.8× normal | 2.2s (18%) | 0 | 0 | 0 | 0 | 4.6 |
+| 2026-12-01-reel-pm Money doubling: Kisan Vikas Patra at 7.5% (Oct–Dec 2026) dou | big-question | yes | 98 | 0.8× normal | 2.1s (18%) | 0 | 0 | 0 | 0 | 4.6 |
 | 2026-10-04-reel Thinking of stopping your SIP? 8 weeks of red | untagged | no | 13 | 0.1× miss | 3.0s (15%) | 0 | 0 | 1 | 0 | 4.5 |
 | 2026-10-19-reel-mid Locker robbed? The bank pays at most 100× the annual rent, a | contrarian-number | yes | 47 | 0.4× miss | 2.6s (17%) | 0 | 0 | 0 | 0 | 4.3 |
 | 2026-10-15-reel-pm Job switch: PF withdrawn before 5 years isn't tax-free; tran | contrarian-number | yes | 39 | 0.3× miss | 2.6s (17%) | 0 | 0 | 0 | 0 | 4.3 |
@@ -93,6 +93,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-26-reel-am Health insurance room-rent cap: a room above the cap cuts ro | contrarian-number | yes | 52 | 0.4× miss | 1.8s (12%) | 0 | 0 | 0 | 0 | 2.9 |
 | 2026-10-11-reel-am Festive shopping: why "no-cost EMI" isn't always zero cost | news-stakes | yes | 37 | 0.3× miss | 2.3s (12%) | 0 | 0 | 0 | 0 | 2.9 |
 | 2026-10-20-reel-am Cheque bounced? Fine up to 2× the amount or up to 2 years' j | big-question | yes | 22 | 0.2× miss | 1.6s (11%) | 0 | 0 | 0 | 0 | 2.8 |
+| 2026-12-25-reel-pm EPF nomination made before marriage becomes invalid on marri | you-scenario | yes | 47 | — | 3.2s (9%) | 0 | 1 | 0 | 0 | 2.7 |
 | 2026-10-19-reel-pm Prepaying a floating-rate loan? From 1 Jan 2026, the prepaym | hinglish-hook | yes | 21 | 0.2× miss | 1.5s (11%) | 0 | 0 | 0 | 0 | 2.7 |
 | 2026-10-24-reel-am Credit card cash withdrawal: no interest-free period, typica | contrarian-number | yes | 16 | 0.1× miss | 1.7s (11%) | 0 | 0 | 0 | 0 | 2.7 |
 | 2026-10-08-reel-am Lost your job tomorrow? How big your emergency fund should b | audit | yes | 14 | 0.1× miss | 2.1s (11%) | 0 | 0 | 0 | 0 | 2.7 |
@@ -103,8 +104,9 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-20-reel-pm Salary gone by the 10th? Pay yourself first: 20% out on sala | pov-relatable | yes | 29 | 0.2× miss | 1.3s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-10-14-reel-pm Salary account? One big bank cut free other-bank ATM uses fr | news-list | yes | 19 | 0.2× miss | 1.4s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-10-10-reel-pm How much term life cover does your family need? The 10–15× i | big-question | yes | 9 | 0.1× miss | 1.7s (9%) | 0 | 0 | 0 | 0 | 2.4 |
-| 2026-12-23-reel-pm Belated ITR for FY 2025-26: last date 31 Dec 2026; late fee  | deadline-stakes | yes | 92 | — | 2.7s (8%) | 0 | 0 | 2 | 0 | 2.2 |
+| 2026-12-23-reel-pm Belated ITR for FY 2025-26: last date 31 Dec 2026; late fee  | deadline-stakes | yes | 92 | 0.8× normal | 2.9s (8%) | 0 | 0 | 2 | 0 | 2.3 |
 | 2026-10-22-reel-am Card fraud: zero liability if reported within 3 working days | big-question | yes | 15 | 0.1× miss | 1.0s (8%) | 0 | 0 | 0 | 0 | 2.1 |
+| 2026-12-24-reel-pm Flat vs reducing rate: ₹2 lakh for 3 years at 8% flat = ₹48, | which-is-cheaper | yes | 20 | — | 2.6s (8%) | 0 | 0 | 0 | 0 | 1.9 |
 | 2026-10-12-reel-mid Parents on pension? The life certificate is due by 30 Nov, o | news-list | yes | 8 | 0.1× miss | 1.1s (7%) | 0 | 0 | 0 | 0 | 1.9 |
 | 2026-10-11-reel-pm Couples: is splitting bills 50-50 fair? Same-percentage spli | big-question | yes | 46 | 0.4× miss | 1.4s (7%) | 0 | 0 | 0 | 0 | 1.8 |
 | 2026-10-14-reel-mid Paid your credit card 2 days late? Late fees can only start  | contrarian-number | yes | 5 | 0.0× miss | 1.1s (7%) | 0 | 0 | 0 | 0 | 1.8 |
@@ -114,19 +116,18 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-16-reel-mid ₹98,073 crore unclaimed in old bank accounts: how to find an | if-you-have | yes | 5 | 0.0× miss | 0.7s (5%) | 0 | 0 | 0 | 0 | 1.2 |
 | 2026-10-13-reel-am Loan at "1% a month": why a flat rate is really ~21% a year | contrarian-number | yes | 19 | 0.2× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
 | 2026-10-13-reel-pm One extra EMI a year: how much faster a ₹50 lakh home loan c | small-input-big-number | yes | 12 | 0.1× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
-| 2026-12-24-reel-pm Flat vs reducing rate: ₹2 lakh for 3 years at 8% flat = ₹48, | which-is-cheaper | yes | 8 | — | 1.2s (4%) | 0 | 0 | 0 | 0 | 0.9 |
 
 ## By hook pattern
 
 | Pattern | Reels | Median views | Median watch % | Median score | Call |
 |---|---|---|---|---|---|
-| you-scenario | 1 | 125 | 34% | 8.8 | keep |
 | red-day-relatable | 1 | 128 | 34% | 8.5 | keep |
 | future-bill | 1 | 132 | 32% | 8.0 | keep |
 | can-it-pay-you | 1 | 106 | 29% | 7.3 | keep |
 | group-callout | 10 | 117 | 28% | 7.2 | leading (a hint, not a rule) |
 | bill-reveal | 14 | 120 | 28% | 7.1 | keep |
-| rule-change | 1 | 16 | 28% | 7.0 | test again (low data) |
+| rule-change | 1 | 16 | 27% | 6.7 | test again (low data) |
+| you-scenario | 2 | 86 | 21% | 5.8 | keep |
 | contrarian-number | 29 | 85 | 21% | 5.2 | keep |
 | before-you | 1 | 28 | 20% | 5.0 | test again (low data) |
 | guess-the-number | 7 | 28 | 19% | 4.8 | test again |
@@ -139,14 +140,14 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | audit | 1 | 14 | 11% | 2.7 | test again (low data) |
 | news-list | 7 | 9 | 10% | 2.5 | drop |
 | pov-relatable | 1 | 29 | 10% | 2.4 | test again (low data) |
-| deadline-stakes | 1 | 92 | 8% | 2.2 | keep |
+| deadline-stakes | 1 | 92 | 8% | 2.3 | keep |
+| which-is-cheaper | 1 | 20 | 8% | 1.9 | test again (low data) |
 | small-input-big-number | 2 | 29 | 7% | 1.7 | test again |
 | if-you-have | 1 | 5 | 5% | 1.2 | test again (low data) |
-| which-is-cheaper | 1 | 8 | 4% | 0.9 | test again (low data) |
 
 Left out of pattern stats (0 views, not distributed — check the post): 2026-10-15-reel-am.
 
-Narrated reels: median views 60, watch 21% — silent reels: 22, 13%.
+Narrated reels: median views 59, watch 20% — silent reels: 22, 13%.
 
 ## Rule for the next batch
 
