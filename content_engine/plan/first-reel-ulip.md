@@ -1,17 +1,17 @@
-# First reel for the new page: the ULIP (final script)
-Status: FINAL SCRIPT WAITING FOR THE OWNER'S YES. No video yet. · English · about 64 s · Viewer: the Patchwork Investor
-The owner preferred script 2 for readability; this is script 2, shorter, with one closing line for the viewer. He confirmed on 26 Dec that the man is an F&O trader.
+# First reel for the new page: the ULIP (approved script, under 60 s)
+Status: SCRIPT APPROVED 26 Dec; filming with the HeyGen twin · English, one take · Viewer: the Patchwork Investor
+The owner confirmed the man is an F&O trader and asked for under 60 s to fit HeyGen's free limit.
 
 ## Script
 An F&O trader manages a hundred crore for his client. His own ULIP made him six hundred rupees.
 He told me it was earning double digits. So we opened the statement.
-Five thousand a month, for twenty months. One lakh in. One lakh, six hundred today. A plain bank RD would have made five thousand seven hundred.
-To be fair, ULIPs usually charge more early on, and part of it pays for life cover. But he had no idea.
-Because these plans are sold on a big future number. "Pay for ten years, then get one lakh a month." Sounds huge. But at six percent inflation, that buys what fifty-six thousand buys today.
+Five thousand a month, for twenty months. One lakh in. One lakh, six hundred today. A bank RD would have made five thousand seven hundred.
+To be fair, early charges and life cover pull ULIPs down at the start. But he had no idea.
+Because these plans are sold on a big future number. "Pay for ten years, then get one lakh a month." At six percent inflation, that buys what fifty-six thousand buys today.
 And in year one? On fixed-payout plans, the regulator's paper says commission averages a quarter of your premium. It can touch sixty percent.
-So ask for one small number. Put every premium and its date in Excel, then today's value. Type XIRR.
+So put every premium and its date in Excel, then today's value. Type XIRR.
 His real return? Not double digits. Zero point seven percent.
-You track your stocks and your funds. When did you last check your policy?
+When did you last check yours?
 
 ## Check
 - XIRR of 20 payments of ₹5,000 from April 2025 with a ₹1,00,600 value: about 0.7% a year. "Under 1%" is right.
