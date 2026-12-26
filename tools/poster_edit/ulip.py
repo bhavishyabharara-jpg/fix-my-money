@@ -141,11 +141,11 @@ def s10(fr,t):
         if a>0:cput(fr,box(76,76,ACC,12),128+i*92,680,a)
     lines(fr,t,[[('then get','Light',80,LG,w[10][4])],[('₹1 lakh','Bold',210,WH,w[10][6])],[('a month”','Light',88,LG,w[10][8])]],820);inset(fr,t,540,1470,130)
 def s11(fr,t):
-    a,b=w[11][5],w[11][8]+.5;u=ease((t-a)/(b-a)) if t>a else 0;v=100000-44000*u;hh=int(640*v/100000);y=1330
+    a,b=w[11][5],w[11][8]+.5;u=ease((t-a)/(b-a)) if t>a else 0;v=100000-44000*u;hh=int(640*v/100000);y=1190
     lines(fr,t,[[('At','Light',74,D,w[11][0]),('6% inflation','Bold',96,D,w[11][1])]],330)
     for k in range(0,740,20):rect(fr,170+k,y-640,170+k+10,y-637,(170,166,156))
     rect(fr,170,y-hh,910,y,ACC);vv=int(round(v/1000))*1000;tx='₹1,00,000' if vv>=100000 else f'₹{vv//1000},000';cput(fr,word(tx,'Bold',140,D),540,y-hh/2+10)
-    lines(fr,t,[[('what it buys today','Light',64,D,w[11][9])]],1350);note(fr,'₹1 lakh, 10 years from now, if prices rise 6% a year. Rounded.',y=1580)
+    lines(fr,t,[[('what it buys today','Light',64,D,w[11][9])]],1200);note(fr,'₹1 lakh, 10 years from now, if prices rise 6% a year. Rounded.',y=1330);inset(fr,t,540,1475,115)
     
 def s12(fr,t):cput(fr,disc(410,ACC),540,1350);him(fr,t);lines(fr,t,[[('And in','Light',84,D,w[12][0])],[('year one?','Bold',170,D,w[12][2])]],330)
 def s13(fr,t):
