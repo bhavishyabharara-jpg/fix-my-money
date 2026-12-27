@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-31",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "दादा-दादी का पुराना bank account? वो पैसा आज भी परिवार को मिल सकता है।",
+        "cap": "Dada-dadi ka purana bank account? Wo paisa aaj bhi parivaar ko mil sakta hai.",
+        "text": "Grandpa's old\nbank account?\n**Claim it.**",
+        "sub": "The search is free"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "सोचो, अलमारी में पुरानी passbook मिली। बीस साल से किसी ने छुई नहीं।",
+        "cap": "Socho, almari mein purani passbook mili. 20 saal se kisi ne chhui nahi.",
+        "text": "An old passbook.\n[[20 years]]\n[[untouched.]]",
+        "mood": "concerned"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "दस साल बाद ये पैसा RBI के fund में जाता है। पर डूबता नहीं, और claim की कोई last date नहीं।",
+        "cap": "10 saal baad ye paisa RBI ke fund mein jaata hai. Par doobta nahi, aur claim ki koi last date nahi.",
+        "text": "After 10 years,\nit moves to\nan **RBI fund**",
+        "sub": "Not lost. No last date to claim."
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "RBI के उद्गम portal पर नाम, bank और date of birth से free में ढूँढो। मिला, तो claim उसी bank में।",
+        "cap": "RBI ke UDGAM portal par naam, bank aur date of birth se free mein dhoondho. Mila, toh claim usi bank mein.",
+        "title": "Find it in\n2 steps",
+        "items": [
+          "Search RBI's **UDGAM** portal",
+          "Claim at **that bank**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "मान लो पाँच लाख की FD है, nominee नहीं। पंद्रह लाख तक, आम तौर पर succession certificate नहीं लगता।",
+        "cap": "Maan lo 5 lakh ki FD hai, nominee nahi. 15 lakh tak, aam taur par succession certificate nahi lagta.",
+        "title": "₹5 lakh FD,\nno nominee?",
+        "bars": [
+          {
+            "label": "This claim",
+            "value": 5,
+            "display": "₹5 lakh",
+            "highlight": true
+          },
+          {
+            "label": "Simpler process up to",
+            "value": 15,
+            "display": "₹15 lakh"
+          }
+        ],
+        "note": "Example. Limit is for commercial banks."
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "पापा को ये भेजो, और पूछो, दादा-दादी का account किस bank में था?",
+        "cap": "Papa ko ye bhejo, aur poocho, dada-dadi ka account kis bank mein tha?",
+        "text": "Ask Papa:\n**which bank?**",
+        "cta": [
+          "Send this to your dad",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Did your grandparents leave money in an old bank account? | Unclaimed Deposits and UDGAM Explained\n\nIf a bank account or FD isn't touched for 10 years, the bank moves the money to a fund run by RBI. It isn't lost: the account holder, nominee or legal heirs can still claim it from the same bank, and there is no last date.\nHow to look, free:\n1. Register on RBI's UDGAM portal with your name and mobile number.\n2. Search with the account holder's name, the bank, and one detail such as date of birth, PAN or voter ID.\n3. Found a match? Note the reference number (UDRN) and claim at that bank. The portal only searches, it doesn't pay.\nNo match? The portal showed 30 banks, about 90% of this money by value, at RBI's last count (March 2024). Ask the branch too.\nIf the holder has passed away: carry the death certificate and your ID. With no nominee, claims up to ₹15 lakh at commercial banks (₹5 lakh at co-operative banks) usually don't need a succession certificate, unless there is a dispute. The bank will ask for a few other papers. Once they are complete, it has 15 days to settle.\nThe ₹5 lakh FD in the reel is an example.\n\nSave this for the next family get-together.\nSend it to your dad and ask which bank it was.\nIs there an old passbook in your house?\n\nSources: RBI FAQ on the UDGAM portal; RBI directions on claims of deceased customers (September 2025), as published by a tax and legal website; a bank's explainer on the RBI deposit fund.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Unclaimed Deposits, UDGAM Portal Kaise Use Kare, Old Bank Account Claim, Purani FD Claim, Bank Account After Death, Fix My Money]\n#unclaimeddeposits #udgam #rbi #personalfinanceindia #moneytips"
+  }
+}
