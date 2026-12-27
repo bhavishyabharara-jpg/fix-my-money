@@ -1,10 +1,10 @@
-> Read `ops/PRESENTER.md` first: one presenter, professional tone. Where they differ, it wins.
+> Read `ops/VOICE.md` before making the voice, and `ops/PRESENTER.md` first: one presenter, professional tone. Where they differ, it wins.
 
 # HOUSE STYLE FROM 26 DEC 2026: moving posters (owner's reference: @vibha.in.progress DhYC2LDtxzi)
 This section wins over the older list below. Evidence: `content_engine/research/vibha-and-girish.md`.
 1. **Beat table first.** Split the script into 1-3 s beats. For each: exact words, the one key word, the object that shows it, ground, MOVE or HOLD, how it joins the next.
 2. **Three grounds:** paper (247,244,237), ink (14,23,38), one accent per reel. Neighbours never match.
-3. **Him:** cut out, black and white, in front of an accent circle, or full frame in colour for a personal line. On screen for at least half the reel, never away for more than 3 s, and his voice never stops. If the cut-out edge looks rough, use full frame.
+3. **Him:** cut out, black and white, in front of an accent circle, or full frame in colour for a personal line. On screen for at least half the reel, never away for more than 3 s, and his voice never stops. If the cut-out edge looks rough, use full frame. Always run `tools/poster_edit/defringe.py` on cut-outs and check hair and ears at full size on the darkest and lightest scenes: the owner rejected a white rim (27 Dec 2026). No big empty cream areas beside him.
 4. **Words:** as spoken, blur to sharp in about 0.2 s. Joining words small and light, key word 3-4 times larger and bold. One font family. Key word may repeat huge and faint behind him. Never over his face, never tilted.
 5. **The object acts out the word:** cut slices, missing drops out, penalty stamps, deadline page tears. Money objects use real sums.
 6. **One camera:** scenes joined by a fast blurred slide of about 0.3 s, or the accent circle growing to fill the screen. Dissolve only between dark scenes.
