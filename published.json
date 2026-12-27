@@ -586,6 +586,11 @@
       "at": "2026-12-26T12:17:19Z",
       "media_id": "18161501269552344",
       "topic": "Failed ATM withdrawal (debited, no cash): RBI rule says the bank must reverse it by T+5 and pay \u20b9100 per day of delay after that, credited automatically with no claim; illustrative 10 days late = \u20b91,000; then bank complaint, then RBI Ombudsman"
+    },
+    "2026-12-27-reel-pm": {
+      "at": "2026-12-27T12:17:46Z",
+      "media_id": "18138155386793669",
+      "topic": "Home loan prepayment: illustrative \u20b950 lakh at 8.5% for 20 years (EMI \u20b943,391, ~\u20b954.1 lakh interest); one extra EMI a year with tenure reduction ends it in ~16 yrs 9 months and cuts interest to ~\u20b943.8 lakh (~\u20b910 lakh saved); RBI: no prepayment charge on floating-rate loans to individuals (non-business)"
     }
   }
 }
