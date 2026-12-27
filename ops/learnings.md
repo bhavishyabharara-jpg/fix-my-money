@@ -1,5 +1,19 @@
 # Learnings
 
+## 2026-12-27 — Weekly review (first relaunch week, 23–26 Dec)
+
+- **Followers 12 (+0 since 22 Dec).** 4 reels, 175 views, 156 reach, **0 sends (0 per 1,000 reach)**, 1 save (6.4 per 1,000), 2 likes. Follows per reel: not measured.
+- **Best:** 23 Dec ITR deadline, 92 views (0.75× of 122), 2.9 s. Likely reason: a near deadline that touches many people. **Worst with time to settle:** 24 Dec flat vs reducing rate, 20 views at 2.7 days (0.16×), 2.6 s. Likely reason: it opens on a loan term. 26 Dec has 5 views at 17 h, too early to call. Four reels is a tiny sample.
+- **What the numbers say:** every reel holds only 2.6–3.1 s of about 34 s. People leave during the first sentence, so the story, the example and the send line are almost never seen. The long format hasn't lifted sends or views yet.
+- **Format changes (PLAYBOOK, dated today):** 1) the first spoken line is at most 8 words, so scene 2 starts by about 3.5 s; 2) the first line names a person or a moment, never a finance term.
+
+## 2026-12-27 — Daily review
+
+- **Status:** 12 followers (+0). The 26 Dec reel (failed ATM cash) went out on time at 12:17 UTC: 5 views, 5 reach, 0 sends, 0 saves, 2.9 s at 17 h. Token good to 19 Feb 2027. 28–31 Dec queued after today's reel, all built.
+- **Day-3 read, 24 Dec flat vs reducing (taken at 2.7 days):** 20 views (0.16× of 122), 17 reach, 0 sends and 0 saves per 1,000 reach, 2.6 s. 25 Dec PF nominee is at 58 views, 50 reach, 1 save, 3.1 s (no verdict yet).
+- **Rechecked today:** the 28, 29 and 30 Dec rules still start on 1 Jan 2027 (articles of 16–23 Dec). Unclaimed-deposit totals differ between sources, so the 31 Dec reel leaves them out.
+- **One change to try:** the 31 Dec reel (unclaimed deposits, rebuilt from 16 Oct) names a person in the hook, "dada-dadi"; compare sends per 1,000 reach at day 3.
+
 ## 2026-12-26 — Daily review
 
 - **Status:** 12 followers (+0). The 25 Dec reel (PF nominee) went out on time at 12:17 UTC: 47 views, 40 reach, 1 save, 0 sends, 3.2 s at about 15 h. Token good to 19 Feb 2027. 27–30 Dec queued after today's reel.

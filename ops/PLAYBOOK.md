@@ -197,3 +197,8 @@ These override anything above until the next weekly review (6 Dec). The daily ru
 8. **One main reel a day at 12:15 UTC.** publish.py sends at most one post per run, 8 h apart, so an outage never ends in a burst.
 9. **Judging.** Main number: sends per 1,000 reach (so far 0). Then watch time in seconds, then views against the frozen 122. Change one thing at a time, on day-3 numbers.
 10. The "₹ Fix #N" tag is dropped: the numbering broke with the outage and it never moved follows.
+
+## Weekly decisions — 2026-12-27 (adds to the Relaunch section)
+
+1. **First spoken line: at most 8 words**, so scene 2 starts by about 3.5 s. All four relaunch reels held only 2.6–3.1 s on average, and their first lines run longer than that. Applies to reels written from 28 Dec; the ones already queued stay as they are, for comparison.
+2. **The first line names a person or a moment, never a finance term.** "Flat vs reducing" got 20 views at day 3 against 92 for the deadline reel. Small sample: check again on 3 Jan.
