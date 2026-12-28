@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-12-28 — Daily review
+
+- **Status:** 12 followers (+0). The 27 Dec reel (extra EMI) went out on time at 12:17 UTC: 21 views, 19 reach, 0 sends, 0 saves, 1.2 s at 14 h, the lowest watch of the relaunch. Token good to 19 Feb 2027. 29 Dec to 1 Jan queued after today's reel.
+- **Day-3 read, 25 Dec PF nominee (taken at 2.6 days):** 58 views (0.48× of 122), 50 reach, 0 sends and 20 saves per 1,000 reach (1 save), 3.1 s. 26 Dec is stuck at 5 views (no verdict yet). Follows per reel: not measured.
+- **Rechecked today:** the 28, 29 and 30 Dec rules still start on 1 Jan 2027 (two articles of 21 Dec).
+- **One change to try:** the 1 Jan reel (HR's investment-proof mail) is the first with a short opening line, 7 words against 10 to 15 before; compare average watch seconds at day 3.
+
 ## 2026-12-27 — Weekly review (first relaunch week, 23–26 Dec)
 
 - **Followers 12 (+0 since 22 Dec).** 4 reels, 175 views, 156 reach, **0 sends (0 per 1,000 reach)**, 1 save (6.4 per 1,000), 2 likes. Follows per reel: not measured.

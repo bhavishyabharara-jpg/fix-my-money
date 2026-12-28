@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-01",
+  "slot": "reel",
+  "publish_at": "2027-01-01T12:15",
+  "topic": "Investment proofs to HR (Form 124, old regime): no proof means the employer deducts tax without the claims, usually from Jan-Mar salaries; example ₹1.5 lakh of claims in the 20% slab = ₹31,200 extra tax = ₹10,400 less a month for 3 months; landlord's PAN needed if rent is above ₹1 lakh a year; missed claims can be made in the ITR",
+  "idea": "investment-proof-hr-mail",
+  "hook_pattern": "you-scenario",
+  "experiment": "Own idea from the January proof season. One change: first spoken line is 7 words (27 Dec weekly decision) and names a moment, the ignored HR mail. Compare average watch seconds with 23-27 Dec (1.2-3.1 s) at day 3.",
+  "caption": "Did HR ask for your investment proofs? | Why Your January to March Salary Can Shrink\n\nThis matters if you told your employer you're on the old tax regime. Through the year, tax was cut from your salary assuming your rent, insurance and savings claims were real. Around January or February, HR asks for the proof. No proof, and the employer has to deduct tax without those claims, usually from the few salaries left before 31 March.\nExample: ₹1.5 lakh of claims without proof, all in the 20% slab, is ₹31,200 extra tax with cess. Spread over 3 salaries, that is ₹10,400 less each month.\nKeep ready:\n1. Rent: receipts, rent agreement and payment record. If rent is above ₹1 lakh a year, the landlord's PAN too. If the landlord is a relative, say so.\n2. Insurance premium receipts and proof of tax-saving investments.\n3. Home loan interest certificate, if you have a loan.\nIt goes in Form 124, which replaced Form 12BB. There is no single government date, so check your own HR's cut-off.\nMissed it? You can still claim in your income tax return under the old regime, filed on time, and get the extra tax back as a refund. Keep the proofs.\nOn the new regime? Most of these claims don't apply, so there is usually little to submit.\n\nSave this for proof season.\nSend it to a colleague who leaves everything to the last day.\nWhat is your HR's last date?\n\nSources: Income Tax Department FAQ on Form 124 and its tax rates page; a chartered accountant's guide and two tax explainers on proofs for 2026-27. The example is calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Investment Proof Submission, Form 124, Form 12BB, HRA Rent Receipt, Salary TDS January, Old Tax Regime Hindi, Fix My Money]\n#incometax #salary #hra #tds #personalfinanceindia",
+  "spec": "specs/2027-01-01-reel-pm.json",
+  "media": [
+    "media/2027-01-01/reel-pm/reel.mp4"
+  ],
+  "cover": "media/2027-01-01/reel-pm/reel_cover.png",
+  "sources": [
+    "https://www.incometaxindia.gov.in/documents/d/guest/form-124-faqs (no claims without the form; landlord PAN if annual rent exceeds ₹1,00,000)",
+    "https://www.incometaxindia.gov.in/w/tax-rates%E2%80%8B (old regime 20% on ₹5-10 lakh, 4% cess)",
+    "https://www.kunaldarwani.com/blog/form-124-investment-proofs-salary-tds-2026-27.html (shortfall recovered from January to March salaries; relationship disclosure)",
+    "https://finplann.com/blog/investment-proof-submission-employer-2026-27/ and https://www.simpletaxindia.net/2026/12/form-124-old-form-12bb-investment-proof.html (agree; missed claims go in the ITR); all opened 28 Dec 2026",
+    "Calculated: ₹1,50,000 x 20% x 1.04 = ₹31,200; / 3 = ₹10,400"
+  ]
+}

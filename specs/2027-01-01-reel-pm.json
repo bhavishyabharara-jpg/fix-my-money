@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-01",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "HR का proof वाला mail ignore किया?",
+        "cap": "HR ka proof wala mail ignore kiya?",
+        "text": "Ignored that\n**HR mail?**",
+        "sub": "Your next salary could be smaller"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "सोचो, salary आई, और दस हज़ार चार सौ कम निकली। वजह? Proof जमा ही नहीं किया।",
+        "cap": "Socho, salary aayi, aur 10,400 kam nikli. Wajah? Proof jama hi nahi kiya.",
+        "text": "Salary credited.\n[[₹10,400 short.]]",
+        "mood": "concerned"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "Old tax regime में हो? तो rent और insurance का proof दो। नहीं तो company छूट हटाकर tax काटेगी।",
+        "cap": "Old tax regime mein ho? Toh rent aur insurance ka proof do. Nahi toh company chhoot hatakar tax kaategi.",
+        "text": "Old regime:\nno proof,\n[[more tax cut]]",
+        "sub": "New regime: usually little to submit"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "मान लो, डेढ़ लाख की छूट हटी, बीस percent slab में। Extra tax, इकतीस हज़ार दो सौ। तीन salary में बाँटो, हर महीने दस हज़ार चार सौ कम।",
+        "cap": "Maan lo, 1.5 lakh ki chhoot hati, 20% slab mein. Extra tax, 31,200. 3 salary mein baanto, har mahine 10,400 kam.",
+        "title": "₹1.5 lakh claimed,\nno proof",
+        "bars": [
+          {
+            "label": "Extra tax",
+            "value": 31200,
+            "display": "₹31,200",
+            "alert": true
+          },
+          {
+            "label": "Cut per salary",
+            "value": 10400,
+            "display": "₹10,400",
+            "alert": true
+          }
+        ],
+        "note": "Example: 20% slab + 4% cess, 3 months."
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "आज ही rent और insurance की receipt डालो। साल का rent एक लाख से ऊपर है, तो मकान मालिक का PAN भी।",
+        "cap": "Aaj hi rent aur insurance ki receipt daalo. Saal ka rent 1 lakh se upar hai, toh makaan maalik ka PAN bhi.",
+        "title": "Upload today",
+        "items": [
+          "**Rent** receipts\nInsurance receipts",
+          "Rent over ₹1 lakh a year?\n**Landlord's PAN**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "Date निकल गई? तो ITR में claim करके refund लो। और ये office वाले group में भेज दो।",
+        "cap": "Date nikal gayi? Toh ITR mein claim karke refund lo. Aur ye office wale group mein bhej do.",
+        "text": "Missed it?\nClaim in **your ITR**",
+        "cta": [
+          "Send to your office group",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Did HR ask for your investment proofs? | Why Your January to March Salary Can Shrink\n\nThis matters if you told your employer you're on the old tax regime. Through the year, tax was cut from your salary assuming your rent, insurance and savings claims were real. Around January or February, HR asks for the proof. No proof, and the employer has to deduct tax without those claims, usually from the few salaries left before 31 March.\nExample: ₹1.5 lakh of claims without proof, all in the 20% slab, is ₹31,200 extra tax with cess. Spread over 3 salaries, that is ₹10,400 less each month.\nKeep ready:\n1. Rent: receipts, rent agreement and payment record. If rent is above ₹1 lakh a year, the landlord's PAN too. If the landlord is a relative, say so.\n2. Insurance premium receipts and proof of tax-saving investments.\n3. Home loan interest certificate, if you have a loan.\nIt goes in Form 124, which replaced Form 12BB. There is no single government date, so check your own HR's cut-off.\nMissed it? You can still claim in your income tax return under the old regime, filed on time, and get the extra tax back as a refund. Keep the proofs.\nOn the new regime? Most of these claims don't apply, so there is usually little to submit.\n\nSave this for proof season.\nSend it to a colleague who leaves everything to the last day.\nWhat is your HR's last date?\n\nSources: Income Tax Department FAQ on Form 124 and its tax rates page; a chartered accountant's guide and two tax explainers on proofs for 2026-27. The example is calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Investment Proof Submission, Form 124, Form 12BB, HRA Rent Receipt, Salary TDS January, Old Tax Regime Hindi, Fix My Money]\n#incometax #salary #hra #tds #personalfinanceindia"
+  }
+}
