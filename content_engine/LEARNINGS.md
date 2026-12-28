@@ -20,4 +20,7 @@ After 3 s it falls slowly: the opening is the main fault, the length the second.
 7. Fair-warning line before the payoff, so the ending stays high. Last line is a question the viewer wants to pass on.
 8. Something small changes 15-20 times per 10 s (ours: 7; eight of nine hits: 17-20). One object that keeps changing beats new slides. His face never smaller than half the screen for long.
 9. Second leak: of those who passed 3 s only 21% finished. Full study: `research/retention-deep-dive.md`.
+10. HeyGen's gesture tags put a thumbs-up on "RD". Turning the tag switch off did not stop it: check every hand sign, crop out anything that looks like a recommendation.
+11. Voice: HeyGen "Direct voice" with one direction per line, takes joined with uneven gaps. Its transcript is a free pronunciation check.
+12. Hashtags and trending audio are not reach tools: Instagram's head says hashtags help search, not reach (limit 5), and popular audio neither punishes nor is needed.
 **Test:** remake reel 1 with these. Target: 45% or more still there at 3 s, 15% at the end. Too few views to prove anything alone; compare over 5 reels.
