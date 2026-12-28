@@ -1,21 +1,8 @@
 {
- "read_at": "2026-12-27T12:17Z",
+ "read_at": "2026-12-28T12:17Z",
  "followers": 12,
- "posts": 115,
+ "posts": 116,
  "reels": [
-  {
-   "key": "2026-12-01-reel-pm",
-   "posted_at": "2026-12-01T20:48:35+0000",
-   "permalink": "https://www.instagram.com/reel/Dga36HIgNZZ/",
-   "likes": 0,
-   "comments": 0,
-   "views": 98,
-   "reach": 83,
-   "saved": 0,
-   "shares": 0,
-   "ig_reels_avg_watch_time": 2148,
-   "ig_reels_video_view_total_time": 189033
-  },
   {
    "key": "2026-12-23-reel-pm",
    "posted_at": "2026-12-23T12:17:20+0000",
@@ -72,6 +59,19 @@
    "key": "2026-12-27-reel-pm",
    "posted_at": "2026-12-27T12:17:38+0000",
    "permalink": "https://www.instagram.com/reel/Dhc6GpnSrdM/",
+   "likes": 0,
+   "comments": 0,
+   "views": 25,
+   "reach": 23,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 1487,
+   "ig_reels_video_view_total_time": 37196
+  },
+  {
+   "key": "2026-12-28-reel-pm",
+   "posted_at": "2026-12-28T12:17:23+0000",
+   "permalink": "https://www.instagram.com/reel/Dhfe3n1B6ml/",
    "likes": 0,
    "comments": 0,
    "views": 0,
