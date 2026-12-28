@@ -1,6 +1,6 @@
 # Daily learnings, twin page (newest first)
 Read before writing any script or opening. One entry a day: what the numbers said, one cause, one change to test.
-**The metric we chase: share of viewers still there at the end.** Then sends per 1,000 views.
+**The metric we chase: share of viewers still there at the end.** Beside it, average seconds watched (what Instagram says it counts), then sends per 1,000 views.
 
 ## 28 Dec 2026: reel 1 (ULIP), 17 hours, 131 views, 0 sends
 Still watching (read off the graph): 1 s 58%, 2 s 37%, 3 s 28%, 10 s 19%, 27 s 9%, end 6%.
@@ -11,11 +11,13 @@ After 3 s it falls slowly: the opening is the main fault, the length the second.
 
 ### Opening rules from today
 1. Frame 0 with the sound off must say who it is for and what is at stake.
-2. Headline stays for 3.5 s. No blur, slide or scene change before that.
+2. The headline and his face stay steady for 3.5 s, no blur or slide. The picture above him may move or cut (corrected after 13 reels: hits had 0 to 6 cuts in the first 3 s).
 3. Face on screen for the first 3.5 s, real room behind, some hand movement.
 4. "You" before "he". The surprising number is in the first line.
 ### Reasons to stay
 5. Open one question in the first line and answer it only near the end.
-6. One idea. 30-38 s. A new small reason to stay every 5-7 s.
+6. One idea. 30-45 s. The worked example starts by second 4-8 and is told once. A new small reason to stay every 5-7 s.
 7. Fair-warning line before the payoff, so the ending stays high. Last line is a question the viewer wants to pass on.
+8. Something small changes 15-20 times per 10 s (ours: 7; eight of nine hits: 17-20). One object that keeps changing beats new slides. His face never smaller than half the screen for long.
+9. Second leak: of those who passed 3 s only 21% finished. Full study: `research/retention-deep-dive.md`.
 **Test:** remake reel 1 with these. Target: 45% or more still there at 3 s, 15% at the end. Too few views to prove anything alone; compare over 5 reels.
