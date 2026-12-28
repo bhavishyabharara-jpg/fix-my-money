@@ -1,6 +1,6 @@
-# Scoreboard — 2026-12-27
+# Scoreboard — 2026-12-28
 
-Followers **12** (+0 vs previous day). Reels tracked: 109. Median views per reel: 56. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 110. Median views per reel: 54. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -97,7 +97,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-24-reel-am Credit card cash withdrawal: no interest-free period, typica | contrarian-number | yes | 16 | 0.1× miss | 1.7s (11%) | 0 | 0 | 0 | 0 | 2.7 |
 | 2026-10-08-reel-am Lost your job tomorrow? How big your emergency fund should b | audit | yes | 14 | 0.1× miss | 2.1s (11%) | 0 | 0 | 0 | 0 | 2.7 |
 | 2026-10-16-reel-am How much gold can you keep at home? 500 g / 250 g / 100 g ta | big-question | yes | 5 | 0.0× miss | 1.6s (11%) | 0 | 0 | 0 | 0 | 2.7 |
-| 2026-12-25-reel-pm EPF nomination made before marriage becomes invalid on marri | you-scenario | yes | 58 | — | 3.1s (9%) | 0 | 1 | 0 | 0 | 2.5 |
+| 2026-12-25-reel-pm EPF nomination made before marriage becomes invalid on marri | you-scenario | yes | 58 | 0.5× miss | 3.1s (9%) | 0 | 1 | 0 | 0 | 2.5 |
 | 2026-10-13-reel-mid Missed your ITR? The belated return deadline is 31 Dec, with | news-list | yes | 9 | 0.1× miss | 1.5s (10%) | 0 | 0 | 0 | 0 | 2.5 |
 | 2026-10-23-reel-pm Deepfake 'free money' ads: govt cyber-crime centre warning ( | news-stakes | yes | 7 | 0.1× miss | 1.4s (10%) | 0 | 0 | 0 | 0 | 2.5 |
 | 2026-10-12-reel-pm A ₹200-a-day habit = ₹73,000 a year: what small daily spends | small-input-big-number | yes | 46 | 0.4× miss | 1.7s (9%) | 0 | 0 | 0 | 0 | 2.4 |
@@ -117,6 +117,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-16-reel-mid ₹98,073 crore unclaimed in old bank accounts: how to find an | if-you-have | yes | 5 | 0.0× miss | 0.7s (5%) | 0 | 0 | 0 | 0 | 1.2 |
 | 2026-10-13-reel-am Loan at "1% a month": why a flat rate is really ~21% a year | contrarian-number | yes | 19 | 0.2× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
 | 2026-10-13-reel-pm One extra EMI a year: how much faster a ₹50 lakh home loan c | small-input-big-number | yes | 12 | 0.1× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
+| 2026-12-27-reel-pm Home loan prepayment: illustrative ₹50 lakh at 8.5% for 20 y | one-move-saves | yes | 21 | — | 1.2s (4%) | 0 | 0 | 0 | 0 | 0.9 |
 
 ## By hook pattern
 
@@ -146,6 +147,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | which-is-cheaper | 1 | 20 | 8% | 1.9 | test again (low data) |
 | small-input-big-number | 2 | 29 | 7% | 1.7 | test again |
 | if-you-have | 1 | 5 | 5% | 1.2 | test again (low data) |
+| one-move-saves | 1 | 21 | 4% | 0.9 | test again (low data) |
 
 Left out of pattern stats (0 views, not distributed — check the post): 2026-10-15-reel-am.
 
