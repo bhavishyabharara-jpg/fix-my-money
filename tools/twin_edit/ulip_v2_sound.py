@@ -1,12 +1,14 @@
 import numpy as np,wave,subprocess,json
-import e2
+import e3 as e2
 SR=48000;T=e2.T
-subprocess.run('ffmpeg -v error -y -i vo.wav -af "highpass=f=75,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3500:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2" -ac 1 -ar 48000 v.wav',shell=True,check=True)
-w=wave.open('v.wav');v=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768;v=v[int(e2.CUT*SR):];v[:240]*=np.linspace(0,1,240)
-N=int(e2.END*SR);vo=np.zeros(N);n=min(N,len(v));vo[:n]=v[:n];vo*=.8/np.abs(vo).max()
+subprocess.run('ffmpeg -v error -y -i vo.wav -af "highpass=f=75,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3500:t=q:w=1.2:g=2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2" -ac 1 -ar 48000 v0.wav',shell=True,check=True)
+flt='rubberband=tempo=1.2:formant=preserved:pitchq=quality' if 'rubberband' in subprocess.run('ffmpeg -hide_banner -filters',shell=True,capture_output=True,text=True).stdout else 'atempo=1.2'
+subprocess.run(f'ffmpeg -v error -y -ss {e2.CUT} -i v0.wav -af {flt} -ac 1 -ar 48000 v.wav',shell=True,check=True);print(flt)
+w=wave.open('v.wav');v=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768;v[:240]*=np.linspace(0,1,240)
+K=e2.SPD;N=int(e2.END*SR/K);vo=np.zeros(N);n=min(N,len(v));vo[:n]=v[:n];vo*=.8/np.abs(vo).max()
 fx=np.zeros(N);rng=np.random.default_rng(4)
 def add(s,t,g):
-    i=max(0,int(t*SR));s=s[:N-i];fx[i:i+len(s)]+=s*g
+    i=max(0,int(t/K*SR));s=s[:max(0,N-i)];fx[i:i+len(s)]+=s*g
 def lp(x,k):return np.convolve(x,np.ones(k)/k,'same')
 def whoosh(d=.3):n=int(d*SR);x=rng.normal(0,1,n);x=lp(x,10)-lp(x,80);return x/np.abs(x).max()*np.sin(np.linspace(0,np.pi,n))**2
 def pop(f=620,d=.09):n=int(d*SR);t=np.arange(n)/SR;return np.sin(2*np.pi*(f*t+900*t*t))*np.exp(-t*45)

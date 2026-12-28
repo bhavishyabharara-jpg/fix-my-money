@@ -23,4 +23,5 @@ After 3 s it falls slowly: the opening is the main fault, the length the second.
 10. HeyGen's gesture tags put a thumbs-up on "RD". Turning the tag switch off did not stop it: check every hand sign, crop out anything that looks like a recommendation.
 11. Voice: HeyGen "Direct voice" with one direction per line, takes joined with uneven gaps. Its transcript is a free pronunciation check.
 12. Hashtags and trending audio are not reach tools: Instagram's head says hashtags help search, not reach (limit 5), and popular audio neither punishes nor is needed.
+13. Pace: the owner found about 160 words a minute (pauses included) very slow. Aim for about 190. Speeding up the finished take 1.2x with the pitch kept needs no new HeyGen credits.
 **Test:** remake reel 1 with these. Target: 45% or more still there at 3 s, 15% at the end. Too few views to prove anything alone; compare over 5 reels.

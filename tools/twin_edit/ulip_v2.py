@@ -7,7 +7,7 @@ INK=(15,17,22);ACC=(255,184,28);RED=(222,52,44);GRN=(22,140,84);WH=(255,255,255)
 def F(w,s):return ImageFont.truetype(f'/usr/share/fonts/opentype/inter/InterDisplay-{w}.otf',s)
 CUT=.06;OFF=.80+CUT
 WD=[(a,b-CUT,c-CUT) for a,b,c in json.load(open('words.json'))]
-END=39.436-CUT;N=int(END*FPS)
+END=39.436-CUT;SPD=1.2;N=int(END*FPS/SPD)
 def T(word,k=0):return [b for a,b,c in WD if a==word][k]
 def bgra(im):return cv2.cvtColor(np.array(im),cv2.COLOR_RGBA2BGRA)
 def ease(x):x=min(max(x,0),1);return 1-(1-x)**3
@@ -205,17 +205,17 @@ def s9(fr,t):
 SC=[(0,s1),(T('give')-.12,s2),(T('its')-.12,s3),(T('in',1)-.18,s4),(T('to')-.2,s5),(T('but')-.15,s6),(i7-.3,s7),(i8-.2,s8),(i10-.12,s9)]
 def scene(i,t):fr=np.empty((H,W,3),np.uint8);SC[i][1](fr,t);return fr
 def frame(n):
-    t=n/FPS;i=max(k for k in range(len(SC)) if t>=SC[k][0]-1e-6);fr=scene(i,t);u=(t-SC[i][0])/.17
+    t=n/FPS*SPD;i=max(k for k in range(len(SC)) if t>=SC[k][0]-1e-6);fr=scene(i,t);u=(t-SC[i][0])/.17
     if i and u<1:   # quick push: new scene slides up from 6% with zoom
         z=1+.10*(1-ease(u));fr=cv2.warpAffine(fr,np.float32([[z,0,540*(1-z)],[0,z,960*(1-z)]]),(W,H),flags=cv2.INTER_LINEAR)
     captions(fr,t)
-    if t<4.6:
-        a=min(1,(4.6-t)/.3);cput(fr,box(900,96,INK,14,None,0,190),540,255,a);cput(fr,text('Bhavishay Bharara','SemiBold',34,WH,3),540,232,a);cput(fr,text('AMFI-registered Mutual Fund Distributor  |  ARN-369741','Medium',31,WH,3),540,276,a)
+    if t<5.5:
+        a=min(1,(5.5-t)/.3);cput(fr,box(900,96,INK,14,None,0,190),540,255,a);cput(fr,text('Bhavishay Bharara','SemiBold',34,WH,3),540,232,a);cput(fr,text('AMFI-registered Mutual Fund Distributor  |  ARN-369741','Medium',31,WH,3),540,276,a)
     return fr
 if __name__=='__main__':
     if sys.argv[1]=='t':print([(round(a,2),f.__name__) for a,f in SC],END)
     if sys.argv[1]=='s':
-        L=sys.argv[3:];im=[cv2.resize(frame(int(float(x)*30)),(360,640),interpolation=cv2.INTER_AREA) for x in L]
+        L=sys.argv[3:];im=[cv2.resize(frame(int(float(x)*30/SPD)),(360,640),interpolation=cv2.INTER_AREA) for x in L]
         while len(im)%6:im.append(np.zeros_like(im[0]))
         cv2.imwrite(sys.argv[2],np.vstack([np.hstack(im[i:i+6]) for i in range(0,len(im),6)]))
     if sys.argv[1]=='r':
