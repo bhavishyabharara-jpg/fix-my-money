@@ -1,4 +1,4 @@
-# Reel 1 remake (ULIP), v2, about 41 s. Status: script waiting for the owner's yes
+# Reel 1 remake (ULIP), v2, about 41 s. Status: posted 28 Dec 2026 as ULIP v2; its look is not the house style
 Marks: `/` short stop, `//` full stop, **bold** stressed.
 | Seconds | He says | On screen |
 |---|---|---|
