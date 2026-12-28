@@ -2,6 +2,12 @@
 Read before writing any script or opening. One entry a day: what the numbers said, one cause, one change to test.
 **The metric we chase: share of viewers still there at the end.** Beside it, average seconds watched (what Instagram says it counts), then sends per 1,000 views.
 
+## 28 Dec 2026, 21:37: ULIP v2 (Dhfg482CqSz), 3.5 hours
+125 views, 103 viewers, 96.8% non-followers, 2 likes, 0 comments, 0 saves, 0 shares, 0 follows.
+Reel 1 now, 26 hours: 137 views, 120 viewers, 4 likes, 2 saves, 0 shares (131 views at 17 hours). Page: 6 followers.
+Reach came much sooner than reel 1's total suggests, but we have no 3.5-hour figure for reel 1, so do not call it faster. 0 shares on both is the open problem.
+Retention and average watch time are not shown on the web, only in the phone app: ask the owner for a screenshot before judging the new opening.
+
 ## 28 Dec 2026: reel 1 (ULIP), 17 hours, 131 views, 0 sends
 Still watching (read off the graph): 1 s 58%, 2 s 37%, 3 s 28%, 10 s 19%, 27 s 9%, end 6%.
 So about 72% left in 3 s. Socialinsider's average for 1-5K brand accounts is 65.5% (9.8M reels, Jan-Jun 2026).
