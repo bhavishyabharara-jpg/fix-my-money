@@ -58,3 +58,6 @@ Stock, fund or insurance picks; politics; proposals presented as rules; copied s
 
 ## If Chrome is offline, or something can't be read
 Carry on with the rest, mark it "not checked", and name it in the message. Never sign in to anything, and never try to get past a login page. `ig_read.js` is only for hand checks of share counts.
+
+## Preview before filming (owner's request, 29 Dec 2026)
+After a script is drafted, build a rough moving preview in code (Three.js for objects, plain HTML for type, stills for pictures) and get his yes before using HeyGen credits.
