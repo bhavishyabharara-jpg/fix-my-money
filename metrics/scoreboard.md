@@ -1,6 +1,6 @@
-# Scoreboard — 2026-12-28
+# Scoreboard — 2026-12-29
 
-Followers **12** (+0 vs previous day). Reels tracked: 110. Median views per reel: 54. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 111. Median views per reel: 52. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -104,7 +104,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-20-reel-pm Salary gone by the 10th? Pay yourself first: 20% out on sala | pov-relatable | yes | 29 | 0.2× miss | 1.3s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-10-14-reel-pm Salary account? One big bank cut free other-bank ATM uses fr | news-list | yes | 19 | 0.2× miss | 1.4s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-10-10-reel-pm How much term life cover does your family need? The 10–15× i | big-question | yes | 9 | 0.1× miss | 1.7s (9%) | 0 | 0 | 0 | 0 | 2.4 |
-| 2026-12-26-reel-pm Failed ATM withdrawal (debited, no cash): RBI rule says the  | you-are-owed | yes | 5 | — | 2.9s (10%) | 0 | 0 | 0 | 0 | 2.4 |
+| 2026-12-26-reel-pm Failed ATM withdrawal (debited, no cash): RBI rule says the  | you-are-owed | yes | 5 | 0.0× miss | 2.9s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-12-23-reel-pm Belated ITR for FY 2025-26: last date 31 Dec 2026; late fee  | deadline-stakes | yes | 92 | 0.8× normal | 2.9s (8%) | 0 | 0 | 2 | 0 | 2.3 |
 | 2026-10-22-reel-am Card fraud: zero liability if reported within 3 working days | big-question | yes | 15 | 0.1× miss | 1.0s (8%) | 0 | 0 | 0 | 0 | 2.1 |
 | 2026-12-24-reel-pm Flat vs reducing rate: ₹2 lakh for 3 years at 8% flat = ₹48, | which-is-cheaper | yes | 20 | 0.2× miss | 2.6s (8%) | 0 | 0 | 0 | 0 | 1.9 |
@@ -114,10 +114,11 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-15-reel-mid LPG subsidy: biometric Aadhaar check needed from 1 Oct, or t | news-list | yes | 4 | 0.0× miss | 1.1s (7%) | 0 | 0 | 0 | 0 | 1.7 |
 | 2026-10-17-reel-pm Missed EMIs: can the lender take your car by force? Supreme  | big-question | yes | 7 | 0.1× miss | 1.0s (6%) | 0 | 0 | 0 | 0 | 1.6 |
 | 2026-10-16-reel-pm Got more than ₹50,000 in gifts from friends? When festive gi | big-question | yes | 30 | 0.2× miss | 0.9s (6%) | 0 | 0 | 0 | 0 | 1.5 |
+| 2026-12-28-reel-pm RBI digital-fraud compensation from 1 Jan 2027: individuals  | you-are-owed | yes | 2 | — | 2.0s (6%) | 0 | 0 | 0 | 0 | 1.4 |
 | 2026-10-16-reel-mid ₹98,073 crore unclaimed in old bank accounts: how to find an | if-you-have | yes | 5 | 0.0× miss | 0.7s (5%) | 0 | 0 | 0 | 0 | 1.2 |
+| 2026-12-27-reel-pm Home loan prepayment: illustrative ₹50 lakh at 8.5% for 20 y | one-move-saves | yes | 25 | — | 1.5s (4%) | 0 | 0 | 0 | 0 | 1.1 |
 | 2026-10-13-reel-am Loan at "1% a month": why a flat rate is really ~21% a year | contrarian-number | yes | 19 | 0.2× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
 | 2026-10-13-reel-pm One extra EMI a year: how much faster a ₹50 lakh home loan c | small-input-big-number | yes | 12 | 0.1× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
-| 2026-12-27-reel-pm Home loan prepayment: illustrative ₹50 lakh at 8.5% for 20 y | one-move-saves | yes | 21 | — | 1.2s (4%) | 0 | 0 | 0 | 0 | 0.9 |
 
 ## By hook pattern
 
@@ -135,23 +136,23 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | guess-the-number | 7 | 28 | 19% | 4.8 | test again |
 | untagged | 1 | 13 | 15% | 4.5 | test again (low data) |
 | rate-list | 1 | 44 | 15% | 3.7 | test again (low data) |
-| news-stakes | 5 | 26 | 13% | 3.5 | drop |
+| news-stakes | 5 | 26 | 13% | 3.5 | test again |
 | big-question | 17 | 20 | 13% | 3.3 | drop |
 | myth-buster | 1 | 10 | 12% | 3.0 | test again (low data) |
 | hinglish-hook | 1 | 21 | 11% | 2.7 | test again (low data) |
 | audit | 1 | 14 | 11% | 2.7 | test again (low data) |
 | news-list | 7 | 9 | 10% | 2.5 | drop |
-| you-are-owed | 1 | 5 | 10% | 2.4 | test again (low data) |
 | pov-relatable | 1 | 29 | 10% | 2.4 | test again (low data) |
 | deadline-stakes | 1 | 92 | 8% | 2.3 | keep |
+| you-are-owed | 2 | 4 | 8% | 1.9 | test again (low data) |
 | which-is-cheaper | 1 | 20 | 8% | 1.9 | test again (low data) |
 | small-input-big-number | 2 | 29 | 7% | 1.7 | test again |
 | if-you-have | 1 | 5 | 5% | 1.2 | test again (low data) |
-| one-move-saves | 1 | 21 | 4% | 0.9 | test again (low data) |
+| one-move-saves | 1 | 25 | 4% | 1.1 | test again (low data) |
 
 Left out of pattern stats (0 views, not distributed — check the post): 2026-10-15-reel-am.
 
-Narrated reels: median views 58, watch 20% — silent reels: 22, 13%.
+Narrated reels: median views 57, watch 20% — silent reels: 22, 13%.
 
 ## Rule for the next batch
 
