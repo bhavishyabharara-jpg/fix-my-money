@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-12-29 — Daily review
+
+- **Status:** 12 followers (+0). The 28 Dec reel (fraud compensation) went out on time at 12:17 UTC: 2 views, 2 reach, 0 sends, 0 saves, 2.0 s at 15 h. Token good to 19 Feb 2027. 30 Dec to 2 Jan queued after today's reel.
+- **Day-3 read, 26 Dec failed ATM cash (taken at 2.6 days):** 5 views (0.04× of 122), 5 reach, 0 sends and 0 saves per 1,000 reach, 2.9 s. 27 Dec is at 25 views, 1.5 s (no verdict yet). Follows per reel: not measured.
+- **Reach is shrinking:** 92, 20, 58, 5, 25, 2 views for 23 to 28 Dec, all posted on time. Cause not known: views this low say little about the scripts. The 28, 29 and 30 Dec rules were rechecked and still start on 1 Jan 2027.
+- **One change to try:** the 2 Jan reel (house papers not returned, ₹5,000 a day) opens with a question the viewer can ask papa today; compare sends per 1,000 reach and watch seconds with 26 and 28 Dec at day 3.
+
 ## 2026-12-28 — Daily review
 
 - **Status:** 12 followers (+0). The 27 Dec reel (extra EMI) went out on time at 12:17 UTC: 21 views, 19 reach, 0 sends, 0 saves, 1.2 s at 14 h, the lowest watch of the relaunch. Token good to 19 Feb 2027. 29 Dec to 1 Jan queued after today's reel.

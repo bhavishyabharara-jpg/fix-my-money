@@ -1,0 +1,78 @@
+{
+  "date": "2027-01-02",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "पापा का loan ख़त्म? घर के कागज़ मिले?",
+        "cap": "Papa ka loan khatam? Ghar ke kaagaz mile?",
+        "text": "Loan closed.\nWhere are the\n**house papers?**",
+        "sub": "The bank may owe you ₹5,000 a day"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "सोचो, home loan की आख़िरी EMI भर दी। साठ दिन हो गए, और bank अब भी बोलता है, अगले हफ़्ते आना।",
+        "cap": "Socho, home loan ki aakhri EMI bhar di. 60 din ho gaye, aur bank ab bhi bolta hai, agle hafte aana.",
+        "text": "Last EMI paid.\n60 days later:\n[[“Come next week”]]",
+        "mood": "concerned"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "RBI का rule है। पूरा loan चुकाने के तीस दिन के अंदर, bank को असली कागज़ लौटाने हैं।",
+        "cap": "RBI ka rule hai. Poora loan chukane ke 30 din ke andar, bank ko asli kaagaz lautane hain.",
+        "text": "Original papers\nback within\n**30 days**",
+        "sub": "Counted from full repayment"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "देरी bank की गलती से है? तो हर दिन के पाँच हज़ार रुपये। साठ दिन में मिले, मतलब तीस दिन late। डेढ़ लाख।",
+        "cap": "Deri bank ki galti se hai? Toh har din ke 5,000 rupaye. 60 din mein mile, matlab 30 din late. 1.5 lakh.",
+        "title": "Bank's fault?\nIt owes you",
+        "bars": [
+          {
+            "label": "1 day late",
+            "value": 5000,
+            "display": "₹5,000"
+          },
+          {
+            "label": "30 days late",
+            "value": 150000,
+            "display": "₹1,50,000",
+            "highlight": true
+          }
+        ],
+        "note": "Example. Late days start after day 30."
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "आज ही bank को लिखकर दो, और उसकी copy रखो। तीस दिन में हल नहीं? तो RBI Ombudsman में free complaint करो।",
+        "cap": "Aaj hi bank ko likhkar do, aur uski copy rakho. 30 din mein hal nahi? Toh RBI Ombudsman mein free complaint karo.",
+        "title": "Do this today",
+        "items": [
+          "**Write** to the bank,\nkeep a copy",
+          "Not solved in 30 days?\nFree: **RBI Ombudsman**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "जिसका home loan अभी ख़त्म हुआ है, उसे ये भेजो। और पूछो, कागज़ मिले?",
+        "cap": "Jiska home loan abhi khatam hua hai, use ye bhejo. Aur poocho, kaagaz mile?",
+        "text": "Loan closed?\n**Get the papers**",
+        "cta": [
+          "Send to someone who closed a loan",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Home loan closed, but no house papers yet? | The RBI 30-Day Rule\n\nOnce you repay the full loan, the lender has 30 days to return your original property papers and remove its charge on the property.\nIf it is late and the delay is the lender's fault, it must pay you ₹5,000 for each day of delay.\nExample: papers returned on day 60 = 30 days late = ₹1,50,000.\nWhat to do:\n1. Note the date of your final payment and count 30 days.\n2. Write to the lender. Ask for the papers, the reason for the delay and the ₹5,000 a day. Keep a copy.\n3. Check every paper against the list you gave when you took the loan. Ask for proof that the charge is removed.\n4. No solution in 30 days? File a free complaint with the RBI Ombudsman. Check first that your lender is covered.\nGood to know: if the lender lost the papers, it must help you get certified copies and pay the cost. It gets 30 extra days for that. A delay on your side, like not collecting papers that are ready, doesn't count. The rule covers papers due back on or after 1 December 2023.\n\nSave this for the day your loan ends.\nSend it to someone who just paid their last EMI.\nHow long did your bank take to return the papers?\n\nSources: RBI circular on release of property documents (13 September 2023); two personal-finance explainers from December 2026. The example is calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Home Loan Closure, Property Papers Return, RBI 30 Day Rule, 5000 Per Day Compensation, RBI Ombudsman Complaint, Home Loan Hindi, Fix My Money]\n#homeloan #rbi #propertypapers #personalfinanceindia #loantips"
+  }
+}

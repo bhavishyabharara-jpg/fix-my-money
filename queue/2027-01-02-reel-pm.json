@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-02",
+  "slot": "reel",
+  "publish_at": "2027-01-02T12:15",
+  "topic": "Loan closed, property papers not returned: RBI rule says original papers back and charge removed within 30 days of full repayment; ₹5,000 a day if the delay is the lender's fault; illustrative day 60 = 30 days late = ₹1,50,000; written complaint, then RBI Ombudsman after 30 days",
+  "idea": "property-papers-5000-a-day",
+  "hook_pattern": "you-are-owed",
+  "experiment": "Own idea. One change: the first line is two short questions about papa (8 words) that the viewer can ask him today, with ₹5,000 a day on screen in frame 0. Compare sends per 1,000 reach and average watch seconds with 26 and 28 Dec (same you-are-owed pattern) at day 3.",
+  "caption": "Home loan closed, but no house papers yet? | The RBI 30-Day Rule\n\nOnce you repay the full loan, the lender has 30 days to return your original property papers and remove its charge on the property.\nIf it is late and the delay is the lender's fault, it must pay you ₹5,000 for each day of delay.\nExample: papers returned on day 60 = 30 days late = ₹1,50,000.\nWhat to do:\n1. Note the date of your final payment and count 30 days.\n2. Write to the lender. Ask for the papers, the reason for the delay and the ₹5,000 a day. Keep a copy.\n3. Check every paper against the list you gave when you took the loan. Ask for proof that the charge is removed.\n4. No solution in 30 days? File a free complaint with the RBI Ombudsman. Check first that your lender is covered.\nGood to know: if the lender lost the papers, it must help you get certified copies and pay the cost. It gets 30 extra days for that. A delay on your side, like not collecting papers that are ready, doesn't count. The rule covers papers due back on or after 1 December 2023.\n\nSave this for the day your loan ends.\nSend it to someone who just paid their last EMI.\nHow long did your bank take to return the papers?\n\nSources: RBI circular on release of property documents (13 September 2023); two personal-finance explainers from December 2026. The example is calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Home Loan Closure, Property Papers Return, RBI 30 Day Rule, 5000 Per Day Compensation, RBI Ombudsman Complaint, Home Loan Hindi, Fix My Money]\n#homeloan #rbi #propertypapers #personalfinanceindia #loantips",
+  "spec": "specs/2027-01-02-reel-pm.json",
+  "media": [
+    "media/2027-01-02/reel-pm/reel.mp4"
+  ],
+  "cover": "media/2027-01-02/reel-pm/reel_cover.png",
+  "sources": [
+    "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12535&Mode=0 (30 days; ₹5,000 a day if attributable to the lender; 30 extra days and costs if papers are lost; due on or after 1 Dec 2023)",
+    "https://upstox.com/news/personal-finance/latest-updates/home-loan-closed-your-bank-could-owe-you-rs-5000-every-day-for-delaying-the-return-of-your-property-papers/article-204412/ (3 Dec 2026: same rule in the current directions; ombudsman after 30 days)",
+    "https://dailyfinancial.in/home-loan-closed-your-bank-could-owe-you-%E2%82%B95000-a-day-for-delaying-your-property-papers/ (4 Dec 2026: agrees; borrower-side delays excluded; ombudsman is free); all opened 29 Dec 2026",
+    "Calculated: (60 - 30) x ₹5,000 = ₹1,50,000"
+  ]
+}
