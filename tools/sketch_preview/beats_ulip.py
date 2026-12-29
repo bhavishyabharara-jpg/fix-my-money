@@ -105,24 +105,38 @@ def c15(p, t, u):
     p.man(120, 640, 1.05, mood="ok", arms=(30, 120), t=t, **TR); p.box(215, 280, 270, 190, WHITE, RED, 7); p.text("Real return", 350, 335, 34); p.text("?", 350, 445, 110*pop((t-.3)/.3)+.1, RED)
 def c19(p, t, u):
     p.box(110, 225, 320, 190, WHITE, GREEN, 8); p.text("Your real return", 270, 280, 34); p.text("= ?%", 270, 375, 90*pop((t-.4)/.35)+.1, GREEN); p.man(270, 660, 1.0, shirt=GOLD, mood="happy", arms=(150, 150), t=t)
+def d3(p, t, u):
+    b3(p, t, u)
+    if t > 1.0: p.box(80, 165, 380, 46, GOLD); p.text("on ₹1 lakh, in 20 months", 270, 197, 27)
+def d13(p, t, u):
+    for i, h in enumerate((270, 225, 180, 140, 105, 40, 32)): q = ease((t-.05-i*.06)/.3); p.box(28+i*70, 590-h*q, 52, h*q+1, RED if i < 5 else GREEN); p.text(f"Yr {i+1}", 54+i*70, 628, 20)
+    p.text("Charges", 270, 235, 38, RED); x = 60+255*ease(t/1.0); p.man(x, 318+min(1, t)*150, .6, shirt=BLUE, mood="sad", arms=(30, 60), t=t)
+    if t > 1.0: q = pop((t-1.0)/.3); p.text("leaves here", 330, 300, 30*q+.1, BLUE); p.line(348, 590, 348, 480, BLUE, 5)
+    label(p, "Usual pattern, not to scale")
+def d21(p, t, u):
+    bars(p, ease((t-1.2)/1), 0); q = ease((t-.9)/.4); p.line(45, 468, 45+110*q, 468, INK, 7); q > .9 and p.text("LIMIT", 205, 478, 28, INK)
+def d14(p, t, u):
+    p.box(130, 230, 280, 360, WHITE, INK, 6); p.box(130, 230, 280, 80, GREEN, INK, 6); p.text("PAYOUT PLAN", 270, 282, 32, WHITE); p.text("₹₹₹", 270, 430, 70*pop(t/.3)+.1, GREEN); p.text("every month!", 270, 490, 28); label(p, "Example of a fixed-payout plan, not a ULIP")
+def d25a(p, t, u):
+    p.box(165, 225, 210, 390, WHITE, INK, 9); p.text("Insurer's app", 270, 275, 24, GREY); p.text("Fund value", 270, 350, 27); q = pop((t-.1)/.3); p.box(182, 375, 176, 70, GOLD); p.text("₹1,00,600", 270, 422, 34*q+.1, maxw=160); p.text("units × today's NAV", 270, 485, 17, GREY, maxw=180); p.box(200, 530, 140, 44, BLUE, INK, 3); p.text("Statement", 270, 559, 20, WHITE)
 BEATS = [
  ("A trader manages a hundred crore for one client.", "A trader manages *₹100 crore*", b1, .3, "HOOK"),
- ("His own ulip", "His own *ULIP*", b2, .02, "HOOK"), ("made him six hundred rupees,", "made him *₹600*", b3, .3, "HOOK"),
- ("on one lakh, in twenty months.", "on *₹1 lakh*, in 20 months", c3, .35, "HOOK"),
- ("The same money in bank F.D.s would have made about five thousand seven hundred.", "In bank FDs: about *₹5,700*", c4, .4, "THE GAP"),
+ ("His own ulip", "His own *ULIP*", b2, .02, "HOOK"), ("made him six hundred rupees.", "made him *₹600*", d3, .4, "HOOK"),
+ ("The same money in bank FDs would have made about five thousand seven hundred.", "In bank FDs: about *₹5,700*", c4, .4, "THE GAP"),
  ("But he thought it was earning double digits.", "But he thought: *double digits*", b4, .3, "THE GAP"),
- ("So how did he miss it?", "So how did he *miss* it?", c7, .45, "THE QUESTION"),
- ("Because policies are often sold on a big future number.", "Sold on a big *future* number", b13, .2, "REASON 1"),
- ("Like payout plans. Pay for ten years,", "“Pay for *10 years*...", b14, .1, "REASON 1"), ("then get one lakh a month.", "...get *₹1 lakh* a month”", b15, .25, "REASON 1"),
- ("Not on what you have earned so far.", "Not on what you *earned so far*", b16, .4, "REASON 1"),
- ("Why? Follow the incentive.", "Why? Follow the *incentive*", b17, .2, "REASON 2"),
- ("First-year commission on ulips averages fourteen percent of the premium.", "ULIP commission: *14%* average", b18, .15, "REASON 2"),
- ("It can reach thirty-three.", "It can reach *33%*", b19, .2, "REASON 2"),
+ ("So how did he miss it?", "So how did he *miss* it?", b11, .4, "THE QUESTION"),
+ ("Because policies are often sold on a big future number.", "Sold on a big *future* number", b13, .3, "REASON 1"),
+ ("Like payout plans.", "Like *payout plans*", d14, .4, "REASON 1"),
+ ("Pay for ten years,", "“Pay for *10 years*...", b14, .15, "REASON 1"), ("then get one lakh a month.", "...get *₹1 lakh* a month”", b15, .35, "REASON 1"),
+ ("Not on what you have earned so far.", "Not on what you *earned so far*", b16, .45, "REASON 1"),
+ ("Why?", "*Why?*", b12, .4, "REASON 2"), ("Follow the incentive.", "Follow the *incentive*", b17, .4, "REASON 2"),
+ ("First-year commission on ulips averages fourteen percent of the premium.", "ULIP commission: *14%* average", b18, .25, "REASON 2"),
+ ("It can go up to thirty-three.", "It can go up to *33%*", b19, .35, "REASON 2"),
  ("So the biggest payout comes in year one.", "Biggest payout: *year one*", c11, .4, "REASON 2"),
- ("But more than half of life policies stop before year five,", "*More than half* stop before year 5", b20, .15, "THE COST"),
- ("just when charges are heaviest.", "when charges are *heaviest*", c13, .4, "THE COST"),
- ("Even the regulator now proposes less commission upfront,", "Regulator proposes: *less* upfront", b21, .1, "THE COST"), ("and more if the policy lasts.", "*more* if the policy lasts", b22, .45, "THE COST"),
- ("So, how do you check yours?", "How do you check *yours*?", b29, .35, "CHECK YOURS"),
+ ("But more than half of life policies stop before year five.", "*More than half* stop before year 5", b20, .25, "THE COST"),
+ ("Just when charges usually start coming down.", "just when charges *come down*", d13, .45, "THE COST"),
+ ("So the regulator has proposed a limit on first-year commission,", "Proposed: a *limit* on year one", d21, .15, "THE FIX"), ("and higher pay in later years, if the policy lasts.", "*more later*, if the policy lasts", b22, .5, "THE FIX"),
+ ("So, how do you check yours?", "How do you check *yours*?", b29, .4, "CHECK YOURS"),
  ("Put every premium in Excel as a minus, with its date.", "Every premium as *minus*, with date", b24, .3, "CHECK YOURS"),
- ("Then today's fund value, as a plus.", "Today's fund value as *plus*", b25, .3, "CHECK YOURS"), ("Then use the XIRR function.", "Use the *XIRR* function", b26, .6, "CHECK YOURS"),
- ("That is what you have really earned.", "That is what you *really earned*", c19, 1.3, "LAST LINE")]
+ ("Then today's fund value, from your insurer's app,", "Fund value from your *insurer's app*", d25a, .1, "CHECK YOURS"), ("as a plus.", "as a *plus*", b25, .35, "CHECK YOURS"), ("Then use the XIRR function.", "Use the *XIRR* function", b26, .5, "CHECK YOURS"),
+ ("That is what you have really earned.", "That is what you *really earned*", c19, 1.0, "LAST LINE")]
