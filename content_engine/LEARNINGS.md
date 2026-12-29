@@ -36,3 +36,9 @@ After 3 s it falls slowly: the opening is the main fault, the length the second.
 
 ## 29 Dec, voice (details: research/voice-modulation.md)
 Owner on v5 voice: pronunciation good, too much stress on 600, 14 and 33, needless pauses in the hook. Measured: 30% silence against 12-14% in the closest creator; one phrase 7.7 semitones up. Fix: shorter pauses, calmer directions, no exclamation marks. Look: plain front-facing photo (look 'bhavishay bharara', dark navy shirt, bare wall), never the AI bookshelf look. Facts in v6: cap on first-year commission and renewal pay rising 0.5 points every 3 years from year 6, up to 7%, both proposals; ULIP exit charge nil from year 5.
+
+## 29 Dec evening, ULIP v3 made
+- Pauses: v6 copied another reel's 13% silence and lost good pauses. Owner: "pauses are missing". Final voice: 0.5-0.7 s after the hook number, the question, the payout promise, the 33%, the cost and before the last line; ordinary gaps 0.15-0.4 s; 60 s in all. Meaning decides a pause, not a silence target. Set them before filming: lips follow the audio.
+- Circle window: whole head must show, hair to chin with some shoulder (fixed in the edit, no credits).
+- HeyGen custom style text ruled out thumbs-up and OK signs; it added its own "hand on heart" tag, switch tags off, still check the take.
+- Paper: real pages from the regulator's PDFs drawn with pdf.js. Table 1, Annexure 3: ULIP 14% average, 33% highest; renewal 2%. Page 20: 48% at 61st month. Page 51: proposed limits.

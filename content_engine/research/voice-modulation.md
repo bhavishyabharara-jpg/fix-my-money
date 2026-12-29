@@ -16,7 +16,7 @@ Tool: `tools/voice_meter/measure.py file.wav` (pitch, pauses, phrase by phrase).
 1. Speaking speed inside a phrase is about the same for Girish and for us. **The slowness was silence, not speed.** Shorten pauses; do not speed the voice up. This explains why 1.0x felt very slow and 1.2x very fast.
 2. **Stress is a small move.** In Girish's reels a whole phrase sits within about 4.5 semitones of his normal pitch; only a word peaks at 7-11. Our "thirty-three" lifted the whole phrase 7.7 with a peak of 11.7 and ended up there. That is what he heard as over-stressed.
 3. Variety comes from phrase to phrase: neighbours differ by 2-5 semitones, about half of the phrases end low and half end up or level. Ours fall 85% of the time, still a gap to close.
-4. Only 1-3 long pauses (0.4-0.7 s) in a reel, each at a real turn.
+4. Long pauses (0.5-0.7 s) belong at real turns and after a number or promise the viewer must take in; an explainer with steps needs 5-7 of them. Do not chase another reel's share of silence: v6 did and the owner missed the pauses.
 5. Asking HeyGen for "stronger", "excited" or adding "!" overshoots. Ask for the situation ("telling a friend over coffee"), and say what not to do.
 
 ## Outside evidence
