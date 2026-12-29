@@ -60,4 +60,5 @@ Stock, fund or insurance picks; politics; proposals presented as rules; copied s
 Carry on with the rest, mark it "not checked", and name it in the message. Never sign in to anything, and never try to get past a login page. `ig_read.js` is only for hand checks of share counts.
 
 ## Preview before filming (owner's request, 29 Dec 2026)
+- **How (29 Dec):** use `tools/sketch_preview`: a stick-figure video, one drawing per phrase, free offline voice, big captions. The owner rejected the slide-like web preview. Send the MP4, get a yes, then spend HeyGen credits.
 After a script is drafted, build a rough moving preview in code (Three.js for objects, plain HTML for type, stills for pictures) and get his yes before using HeyGen credits.
