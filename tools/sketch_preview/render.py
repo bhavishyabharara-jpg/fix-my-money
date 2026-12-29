@@ -30,7 +30,7 @@ def frame(t):
     caption(p, B[i][1], 705)
     a = wav[int(t*voice.RATE):int((t+.07)*voice.RATE)]; lvl = float(min(1, np.sqrt((a**2).mean())*5)) if len(a) else 0.
     p.man(270, 1000, .82, shirt=INK, mood=lvl, arms=(25, 25), t=t, legs=False)          # the twin, talking
-    p.text("SKETCH", 14, 30, 17, GREY, -1); p.poly([(0, 957), (W*t/T[-1], 957)], RED, 6); return sfc
+    p.text("SKETCH" + (" / " + B[i][4] if len(B[i]) > 4 else ""), 14, 30, 17, GREY, -1); p.poly([(0, 957), (W*t/T[-1], 957)], RED, 6); return sfc
 if __name__ == "__main__":
     print(f"{T[-1]:.1f} s, {len(B)} beats"); [print(f"{T[i]:5.1f}", b[0]) for i, b in enumerate(B)]
     f = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr0", "-s", "720x1280", "-r", str(FPS), "-i", "-", "-i", out+".wav",

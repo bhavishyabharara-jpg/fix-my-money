@@ -62,3 +62,6 @@ Carry on with the rest, mark it "not checked", and name it in the message. Never
 ## Preview before filming (owner's request, 29 Dec 2026)
 - **How (29 Dec):** use `tools/sketch_preview`: a stick-figure video, one drawing per phrase, free offline voice, big captions. The owner rejected the slide-like web preview. Send the MP4, get a yes, then spend HeyGen credits.
 After a script is drafted, build a rough moving preview in code (Three.js for objects, plain HTML for type, stills for pictures) and get his yes before using HeyGen credits.
+
+## Story check before any sketch (owner's notes, 29 Dec)
+Hook, gap, question, reasons that build, cost, answer, last line. Read the lines in order and join each pair with 'so', 'but' or 'because'; if none fits, move or cut the line. Tell each fact once: the body adds to the hook, never replays it. Hold one number back for the end. Only one ending.
