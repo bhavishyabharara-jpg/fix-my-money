@@ -217,16 +217,70 @@ def s16(fr,t):
     if a<=0:note(fr,'Sample dates. Add a date to every row.',y=1320);ins(fr,t)
 def s17(fr,t):
     cput(fr,disc(R,ACC),540,CY);him(fr,t,0,T(26),K=.86,DY=20);lines(fr,t,[[('That is what you have','Light',80,D,T(26))],[('really','Bold',150,(200,120,0),T(26,'really')),('earned','Bold',150,D,T(26,'earned'))]],310)
-SC=[(0,'p',s0,0),(T(0,'crore')+.35,'k',s0b,'l'),(T(1)-.1,'k',s1,'u'),(T(2)-.12,'k',s2,'l'),(T(2,'made')+.05,'p',s2b,'u'),(T(3)-.12,'k',s3,'l'),(T(4)-.12,'k',s4,'c'),(T(5)-.12,'p',s5,'u'),(T(6)-.1,'k',s6,'l'),(T(7)-.1,'k',s7,'u'),(T(9)-.12,'p',s8,'l'),(T(10)-.1,'k',s9,'c'),(T(12)-.15,'k',s10,'u'),(T(14)-.12,'p',s11,'l'),(T(15)-.12,'k',s12,'u'),(T(16)-.1,'k',s13,'l'),(T(17)-.12,'k',s14,'u'),(T(20)-.12,'p',s15,'l'),(T(22)-.1,'p',s16,'u'),(T(26)-.15,'p',s17,'c')]
+
+def fadet(t,a,b):return ease((t-a)/.3)*(1-ease((t-b)/.25))
+def at(fr,txt,wt_,sz,c,cx,cy,al=1.,s=1.):cput(fr,word(txt,wt_,sz,c),cx,cy,al,s)
+def h0(fr,t):
+    cput(fr,disc(R,ACC),540,CY);him(fr,t,0,-1);u=ease((t-T(1)+.05)/.55);q=1-u
+    if q>.02:at(fr,'A trader manages','Light',84,D,540,385,q);at(fr,'for one client','Light',70,(90,90,88),540,640,q*ease((t-T(0,'for'))/.3))
+    at(fr,'₹100 crore','Bold',178,D,540-255*u,520-60*u,1,1-.55*u)
+    if u>.05:
+        at(fr,'client’s money','Light',46,(90,90,88),285,535,u);rect(fr,538,400,541,int(400+190*u),(205,200,188))
+        at(fr,'His own ULIP','Light',58,D,812,400,ease((t-T(1,'own'))/.3))
+        v=ease((t-T(1,'six'))/.3)
+        if v>0:at(fr,'₹600','Bold',180,RED,812,515,v)
+        w_=ease((t-T(1,'rupees')-.05)/.35)
+        if w_>0:at(fr,'on ₹1 lakh, in 20 months','SemiBold',46,D,540,655,w_)
+def h1(fr,t):
+    photo(fr,'fd',t-T(2),cy=.5,bot=.6,z1=1.1);p=ease((t-T(2,'would'))/.5)
+    if p>0:fr[:]=cv2.convertScaleAbs(fr,alpha=1-.55*p)
+    lines(fr,t,[[('The same money','Light',80,WH,T(2)+.1)],[('in bank FDs','Bold',130,WH,T(2,'in'))]],300)
+    if p>0:
+        b=1290;rect(fr,200,int(b-70*p),460,b,RED);u=ease((t-T(2,'five'))/1.0);h=int(560*u);rect(fr,620,b-h,880,b,(52,170,112));rect(fr,120,b,960,b+4,LG)
+        at(fr,'His ULIP','Light',54,WH,330,b-190,p);at(fr,'₹600','Bold',92,(255,130,108),330,b-115,p)
+        if h>4:v=int(5700*u);at(fr,'₹'+(f'{v//1000},{v%1000:03d}' if v>999 else str(v)),'Bold',100,(110,226,160),750,b-h-62)
+        cput(fr,word('₹5,000 into an FD every month, 6.5% a year, before tax','Medium',33,WH),540,1345,p)
+    ins(fr,t)
+def h2(fr,t):
+    cput(fr,disc(R,(70,77,94)),540,CY);him(fr,t,0,-1);c=T(4)
+    if t<c:lines(fr,t,[[('But he thought it was earning','Light',70,LG,T(3)+.1)],[('“double digits”','Bold',136,WH,T(3,'double'))]],330)
+    else:lines(fr,t,[[('So how did he','Light',80,LG,c)],[('miss it?','Bold',180,(255,196,60),T(4,'miss'))]],320)
+def h3(fr,t):
+    photo(fr,'br',t-T(6),cy=.4,z1=1.1,top=.72);p=ease((t-T(7)+.1)/.5)
+    if p<1:at(fr,'Like','Light',84,WH,540,385,(1-p)*ease((t-T(6)-.1)/.3));at(fr,'payout plans','Bold',146,WH,540,515,(1-p)*ease((t-T(6,'payout'))/.3))
+    if p>0:
+        fr[:]=cv2.convertScaleAbs(fr,alpha=1-.62*p);lines(fr,t,[[('“Pay for','Light',80,WH,T(7)),('10 years','Bold',112,WH,T(7,'ten'))]],340)
+        for i in range(10):
+            a=ease((t-T(7,'for')-i*.06)/.15)
+            if a>0:cput(fr,box(76,76,ACC,12),128+i*92,580,a)
+        lines(fr,t,[[('then get','Light',80,WH,T(8))],[('₹1 lakh','Bold',210,WH,T(8,'one'))],[('a month”','Light',88,WH,T(8,'a'))]],690)
+        if t>T(8,'month')+.2:pill(fr,'worth about ₹56,000 in today’s money',540,1225,ACC,D,42,ease((t-T(8,'month')-.2)/.25))
+        cput(fr,word('Example of a payout plan, not a ULIP. Prices up 6% a year.','Medium',33,WH),540,1330,p)
+    ins(fr,t)
+def h4(fr,t):
+    cput(fr,disc(R,ACC),540,CY);him(fr,t,0,-1);c=T(10)-.05
+    if t<c:lines(fr,t,[[('Not on what you have','Light',78,D,T(9)+.1)],[('earned so far','Bold',148,D,T(9,'earned'))]],330)
+    elif t<T(11)-.02:lines(fr,t,[[('Why?','Bold',250,(200,120,0),c)]],370)
+    else:lines(fr,t,[[('Follow the','Light',84,D,T(11))],[('incentive','Bold',180,(200,120,0),T(11,'incentive'))]],320)
+_s16=s16
+def h5(fr,t):
+    if t>=T(22)-.02:return _s16(fr,t)
+    a=ease((t-T(20)-.1)/.3);put(fr,box(900,672,(255,255,255),14,(205,205,200)),90,440);rect(fr,92,454,988,526,(33,115,70));put(fr,word('Date','SemiBold',42,WH),110,432);put(fr,word('Amount','SemiBold',42,WH),560,432)
+    for i in range(6):rect(fr,92,630+i*92,988,632+i*92,(226,226,222))
+    lines(fr,t,[[('How do you check','Light',74,D,T(20)+.1),('yours?','Bold',104,(200,120,0),T(21,'yours'))]],290);ins(fr,t)
+def h6(fr,t):
+    cput(fr,disc(R,ACC),540,CY);him(fr,t,0,-1,K=.86,DY=20);lines(fr,t,[[('That is what you have','Light',80,D,T(26)+.1)],[('really','Bold',150,(200,120,0),T(26,'really')),('earned','Bold',150,D,T(26,'earned'))]],310)
+SC=[(0,'p',h0,0),(T(2)-.2,'k',h1,'f'),(T(3)-.2,'k',h2,'f'),(T(5)-.2,'p',s5,'f'),(T(6)-.2,'k',h3,'f'),(T(9)-.22,'p',h4,'f'),(T(12)-.2,'k',s10,'f'),(T(14)-.22,'p',s11,'f'),(T(15)-.1,'k',s12,'f'),(T(16)-.15,'k',s13,'f'),(T(17)-.2,'k',s14,'f'),(T(20)-.2,'p',h5,'f'),(T(26)-.25,'p',h6,'f')]
 def scene(i,t):fr=G[SC[i][1]].copy();SC[i][2](fr,t);return fr
-TD=.3;tag=bgra(Image.new('RGBA',(10,10)))
+TD=.26;tag=bgra(Image.new('RGBA',(10,10)))
 def frame(n):
     t=n/FPS;i=max(k for k in range(len(SC)) if t>=SC[k][0]-1e-6);u=(t-SC[i][0])/TD
     if i==0 or u>=1:fr=scene(i,t)
     else:
-        m=SC[i][3];e=ease(u) if m!='c' else u
+        m=SC[i][3];e=.5-.5*math.cos(math.pi*u)
         A=scene(i-1,SC[i][0]-.02);
-        if m=='c':
+        if m=='f':fr=cv2.addWeighted(A,1-e,scene(i,t),e,0)
+        elif m=='c':
             fr=A;cput(fr,disc(max(2,int(1250*u*u)),ACC),540,900)
             if u>.75:fr=cv2.addWeighted(fr,(1-u)*4,scene(i,t),1-(1-u)*4,0)
         else:
