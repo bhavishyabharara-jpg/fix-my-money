@@ -22,12 +22,11 @@ One story, one question, one ending. Owner's notes on v4: 600 told twice, commis
 | THE COST | just when charges are heaviest. |
 | THE COST | Even the regulator now proposes less commission upfront, |
 | THE COST | and more if the policy lasts. |
-| THE ANSWER | So what did he really earn? |
-| THE ANSWER | Put every premium in Excel, as a minus, with its date. |
-| THE ANSWER | Today's fund value, as a plus. |
-| THE ANSWER | Then use XIRR. |
-| THE ANSWER | Zero point seven percent a year. |
-| LAST LINE | What is yours? |
+| CHECK YOURS | So, how do you check yours? |
+| CHECK YOURS | Put every premium in Excel as a minus, with its date. |
+| CHECK YOURS | Then today's fund value, as a plus. |
+| CHECK YOURS | Then use the XIRR function. |
+| LAST LINE | That is what you have really earned. |
 
 FD figure: 5,000 a month into FDs at 6.5%, before tax: 5,690 simple, 5,855 compounded quarterly.
-0.7% is held back until the end; 'Real: ?' stays on screen from the question onward.
+Owner, 29 Dec 16:35: 0.7% removed, ends on how to check your own. Voice made (8 takes, Direct voice), 60.9 s with 25 set pauses; waiting for his yes on the voice, then the twin take.

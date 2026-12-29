@@ -4,8 +4,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import voice; from draw import *
 mod, model, out = sys.argv[1:4]; sid = int((sys.argv[4:5] or [33])[0]); sp = float((sys.argv[5:6] or [1.0])[0]); FPS = 15
 s = importlib.util.spec_from_file_location("b", mod); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); B = m.BEATS
-A = voice.make([b[0] for b in B], model, sid, sp); T = [0]; wav = []
+REAL = os.environ.get('REAL')          # REAL=file.json: {"wav": path, "starts": [one per beat]} uses a finished voice instead
+A = [] if REAL else voice.make([b[0] for b in B], model, sid, sp); T = [0]; wav = []
 for a, b in zip(A, B): x = np.concatenate([a, np.zeros(int(b[3]*.85*voice.RATE), np.float32)]); wav.append(x); T.append(T[-1]+len(x)/voice.RATE)
+if REAL:
+    import json; q = json.load(open(REAL)); x, sr = sf.read(q['wav'], dtype='float32'); voice.RATE = sr; wav = [x]; T = q['starts'] + [len(x)/sr]; T[0] = 0; assert len(T) == len(B)+1
 wav = np.concatenate(wav); wav *= .9/np.abs(wav).max(); sf.write(out+".wav", wav, voice.RATE)
 def caption(p, t, y):
     ws = [(w, i % 2) for i, part in enumerate(t.split("*")) for w in part.split()]; size = 44; c = p.c

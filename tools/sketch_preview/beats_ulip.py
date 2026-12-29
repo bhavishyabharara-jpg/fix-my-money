@@ -1,4 +1,4 @@
-"""ULIP reel, script v5: one story, one question, one ending. Each beat: (spoken, caption, picture, pause after in seconds)."""
+"""ULIP reel, script v5: one story, one question, one ending: how to check your own. Each beat: (spoken, caption, picture, pause after in seconds)."""
 import math
 from draw import *
 TR = dict(shirt=BLUE, tie=True)                       # the trader
@@ -89,24 +89,22 @@ def b26(p, t, u): sheet(p, 4, True, t > .5)
 def b27(p, t, u): b4(p, 9, u); t > .6 and p.cross(270, 225, 85*pop((t-.6)/.25))
 def b28(p, t, u): p.text("0.7%", 270, 340, 165*pop((t-.3)/.35)+.1, RED); p.text("a year", 270, 390, 38); p.man(270, 640, .95, mood="sad", arms=(15, 15), t=t, **TR)
 def b29(p, t, u): p.text("YOURS?", 270, 345, 112*pop((t-.25)/.3)+.1, BLUE); p.man(270, 640, 1.05, shirt=GOLD, mood="ok", arms=(35, 92), t=t)
-def ask(p, x=1):
-    p.box(70, 62, 400, 62, WHITE, GREY, 3); p.text("He thought: 10%+", 90, 102, 24, GREEN, -1); p.text("Real: ?", 450, 102, 28, RED, 1)
-def with_ask(f): return lambda p, t, u: (f(p, t, u), ask(p))
 def c3(p, t, u):
     pile(p, 20); p.text("+₹600", 270, 240, 80, RED); p.text("₹1 lakh put in", 270, 640, 30); q = pop((t-u*.45)/.3); q > 0 and p.text("20 months", 445, 440, 32*q, BLUE, maxw=150)
 def c4(p, t, u):
     p.text("His ULIP", 150, 640, 28); p.text("Bank FDs", 385, 640, 28); p.box(100, 565, 100, 34, RED); p.text("₹600", 150, 545, 40, RED)
     h = 323*ease((t-.3)/(u*.75)); p.box(335, 599-h, 100, h, GREEN); h > 40 and p.text(f"₹{int(5700*h/323):,}", 385, 580-h, 48, GREEN); label(p, "₹5,000 into an FD each month at 6.5%, before tax")
-def c7(p, t, u): b11(p, t, u); ask(p)
+def c7(p, t, u): b11(p, t, u)
 def c11(p, t, u):
     for i, h in enumerate((270, 60, 60, 60, 60)): q = ease((t-.3-i*.12)/.4); p.box(60+i*88, 590-h*q, 64, h*q+1, RED if not i else GREY); p.text(f"Yr {i+1}", 92+i*88, 628, 24)
-    p.text("Commission is biggest in year 1", 270, 250, 29); label(p, "Sketch of the idea, not to scale"); ask(p)
+    p.text("Commission is biggest in year 1", 270, 250, 29); label(p, "Sketch of the idea, not to scale")
 def c13(p, t, u):
     for i, h in enumerate((270, 210, 155, 105, 70)): q = ease((t-.1-i*.1)/.35); p.box(60+i*88, 590-h*q, 64, h*q+1, RED); p.text(f"Yr {i+1}", 92+i*88, 628, 24)
-    p.text("Charges", 270, 250, 38, RED); x = 40+330*ease((t-.7)/1.2); p.man(x+70, 585, .75, shirt=GREEN, mood="sad", arms=(30, 60), t=t); label(p, "Usual pattern, not to scale"); ask(p)
+    p.text("Charges", 270, 250, 38, RED); x = 40+330*ease((t-.7)/1.2); p.man(x+70, 585, .75, shirt=GREEN, mood="sad", arms=(30, 60), t=t); label(p, "Usual pattern, not to scale")
 def c15(p, t, u):
     p.man(120, 640, 1.05, mood="ok", arms=(30, 120), t=t, **TR); p.box(215, 280, 270, 190, WHITE, RED, 7); p.text("Real return", 350, 335, 34); p.text("?", 350, 445, 110*pop((t-.3)/.3)+.1, RED)
-def c18(p, t, u): b28(p, t+.3, u)
+def c19(p, t, u):
+    p.box(110, 225, 320, 190, WHITE, GREEN, 8); p.text("Your real return", 270, 280, 34); p.text("= ?%", 270, 375, 90*pop((t-.4)/.35)+.1, GREEN); p.man(270, 660, 1.0, shirt=GOLD, mood="happy", arms=(150, 150), t=t)
 BEATS = [
  ("A trader manages a hundred crore for one client.", "A trader manages *₹100 crore*", b1, .3, "HOOK"),
  ("His own ulip", "His own *ULIP*", b2, .02, "HOOK"), ("made him six hundred rupees,", "made him *₹600*", b3, .3, "HOOK"),
@@ -114,17 +112,17 @@ BEATS = [
  ("The same money in bank F.D.s would have made about five thousand seven hundred.", "In bank FDs: about *₹5,700*", c4, .4, "THE GAP"),
  ("But he thought it was earning double digits.", "But he thought: *double digits*", b4, .3, "THE GAP"),
  ("So how did he miss it?", "So how did he *miss* it?", c7, .45, "THE QUESTION"),
- ("Because policies are often sold on a big future number.", "Sold on a big *future* number", with_ask(b13), .2, "REASON 1"),
- ("Like payout plans. Pay for ten years,", "“Pay for *10 years*...", with_ask(b14), .1, "REASON 1"), ("then get one lakh a month.", "...get *₹1 lakh* a month”", with_ask(b15), .25, "REASON 1"),
- ("Not on what you have earned so far.", "Not on what you *earned so far*", with_ask(b16), .4, "REASON 1"),
- ("Why? Follow the incentive.", "Why? Follow the *incentive*", with_ask(b17), .2, "REASON 2"),
- ("First-year commission on ulips averages fourteen percent of the premium.", "ULIP commission: *14%* average", with_ask(b18), .15, "REASON 2"),
- ("It can reach thirty-three.", "It can reach *33%*", with_ask(b19), .2, "REASON 2"),
+ ("Because policies are often sold on a big future number.", "Sold on a big *future* number", b13, .2, "REASON 1"),
+ ("Like payout plans. Pay for ten years,", "“Pay for *10 years*...", b14, .1, "REASON 1"), ("then get one lakh a month.", "...get *₹1 lakh* a month”", b15, .25, "REASON 1"),
+ ("Not on what you have earned so far.", "Not on what you *earned so far*", b16, .4, "REASON 1"),
+ ("Why? Follow the incentive.", "Why? Follow the *incentive*", b17, .2, "REASON 2"),
+ ("First-year commission on ulips averages fourteen percent of the premium.", "ULIP commission: *14%* average", b18, .15, "REASON 2"),
+ ("It can reach thirty-three.", "It can reach *33%*", b19, .2, "REASON 2"),
  ("So the biggest payout comes in year one.", "Biggest payout: *year one*", c11, .4, "REASON 2"),
- ("But more than half of life policies stop before year five,", "*More than half* stop before year 5", with_ask(b20), .15, "THE COST"),
+ ("But more than half of life policies stop before year five,", "*More than half* stop before year 5", b20, .15, "THE COST"),
  ("just when charges are heaviest.", "when charges are *heaviest*", c13, .4, "THE COST"),
- ("Even the regulator now proposes less commission upfront,", "Regulator proposes: *less* upfront", with_ask(b21), .1, "THE COST"), ("and more if the policy lasts.", "*more* if the policy lasts", with_ask(b22), .45, "THE COST"),
- ("So what did he really earn?", "So what did he *really* earn?", c15, .35, "THE ANSWER"),
- ("Put every premium in Excel, as a minus, with its date.", "Every premium as *minus*, with date", b24, .2, "THE ANSWER"),
- ("Today's fund value, as a plus.", "Today's value as *plus*", b25, .2, "THE ANSWER"), ("Then use XIRR.", "Then use *XIRR*", b26, .4, "THE ANSWER"),
- ("Zero point seven percent a year.", "*0.7%* a year", c18, .6, "THE ANSWER"), ("What is yours?", "What is *yours*?", b29, 1.2, "LAST LINE")]
+ ("Even the regulator now proposes less commission upfront,", "Regulator proposes: *less* upfront", b21, .1, "THE COST"), ("and more if the policy lasts.", "*more* if the policy lasts", b22, .45, "THE COST"),
+ ("So, how do you check yours?", "How do you check *yours*?", b29, .35, "CHECK YOURS"),
+ ("Put every premium in Excel as a minus, with its date.", "Every premium as *minus*, with date", b24, .3, "CHECK YOURS"),
+ ("Then today's fund value, as a plus.", "Today's fund value as *plus*", b25, .3, "CHECK YOURS"), ("Then use the XIRR function.", "Use the *XIRR* function", b26, .6, "CHECK YOURS"),
+ ("That is what you have really earned.", "That is what you *really earned*", c19, 1.3, "LAST LINE")]
