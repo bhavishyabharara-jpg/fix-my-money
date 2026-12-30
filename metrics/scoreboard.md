@@ -1,6 +1,6 @@
-# Scoreboard — 2026-12-29
+# Scoreboard — 2026-12-30
 
-Followers **12** (+0 vs previous day). Reels tracked: 111. Median views per reel: 52. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 112. Median views per reel: 50. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -12,7 +12,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-07-reel-pm Start a SIP at 25 or 30? What a 5-year delay costs by 60 | big-question | yes | 9 | 0.1× miss | 11.4s (57%) | 0 | 0 | 1 | 0 | 15.7 |
 | 2026-11-14-reel-pm Fee drag: illustrative ₹10 lakh at 12% a year for 20 years ≈ | contrarian-number | yes | 158 | 1.3× normal | 5.8s (50%) | 0 | 1 | 0 | 0 | 12.6 |
 | 2026-11-12-reel-am Closing a personal loan early: illustrative 3.5% foreclosure | bill-reveal | yes | 139 | 1.1× normal | 5.3s (45%) | 0 | 0 | 0 | 0 | 11.3 |
-| 2026-11-13-reel-am Physical gold sold within 24 months is short-term: gain adde | bill-reveal | yes | 237 | 1.9× normal | 4.9s (42%) | 0 | 0 | 0 | 0 | 10.5 |
+| 2026-11-13-reel-am Physical gold sold within 24 months is short-term: gain adde | bill-reveal | yes | 238 | 1.9× normal | 4.9s (42%) | 0 | 0 | 0 | 0 | 10.5 |
 | 2026-11-01-reel-pm EPF after job loss: up to 75% withdrawable immediately, rema | group-callout | yes | 142 | 1.1× normal | 4.6s (40%) | 0 | 0 | 1 | 0 | 10.2 |
 | 2026-11-19-reel-pm Delaying a SIP by one year: illustrative ₹5,000 a month at a | contrarian-number | yes | 127 | 1.0× normal | 4.9s (40%) | 0 | 0 | 1 | 0 | 10.2 |
 | 2026-11-15-reel-pm ATM charges: after the free monthly limit (5 own-bank; 3 oth | group-callout | yes | 120 | 1.0× normal | 4.5s (40%) | 0 | 0 | 0 | 0 | 10.0 |
@@ -67,6 +67,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-23-reel-pm Mutual fund payout (IDCW) option: NAV falls by exactly the p | contrarian-number | yes | 85 | 0.7× normal | 2.1s (17%) | 0 | 0 | 3 | 0 | 4.7 |
 | 2026-10-09-reel-pm ₹2 lakh holiday: save first or take a loan? | big-question | yes | 141 | 1.2× normal | 3.5s (17%) | 0 | 1 | 2 | 0 | 4.6 |
 | 2026-12-01-reel-pm Money doubling: Kisan Vikas Patra at 7.5% (Oct–Dec 2026) dou | big-question | yes | 98 | 0.8× normal | 2.1s (18%) | 0 | 0 | 0 | 0 | 4.6 |
+| 2026-12-29-reel-pm Bank SMS alerts from 1 Jan 2027: instant SMS mandatory only  | moment-first | yes | 45 | — | 3.6s (10%) | 2 | 0 | 1 | 0 | 4.5 |
 | 2026-10-04-reel Thinking of stopping your SIP? 8 weeks of red | untagged | no | 13 | 0.1× miss | 3.0s (15%) | 0 | 0 | 1 | 0 | 4.5 |
 | 2026-10-19-reel-mid Locker robbed? The bank pays at most 100× the annual rent, a | contrarian-number | yes | 47 | 0.4× miss | 2.6s (17%) | 0 | 0 | 0 | 0 | 4.3 |
 | 2026-10-15-reel-pm Job switch: PF withdrawn before 5 years isn't tax-free; tran | contrarian-number | yes | 39 | 0.3× miss | 2.6s (17%) | 0 | 0 | 0 | 0 | 4.3 |
@@ -104,9 +105,9 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-20-reel-pm Salary gone by the 10th? Pay yourself first: 20% out on sala | pov-relatable | yes | 29 | 0.2× miss | 1.3s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-10-14-reel-pm Salary account? One big bank cut free other-bank ATM uses fr | news-list | yes | 19 | 0.2× miss | 1.4s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-10-10-reel-pm How much term life cover does your family need? The 10–15× i | big-question | yes | 9 | 0.1× miss | 1.7s (9%) | 0 | 0 | 0 | 0 | 2.4 |
-| 2026-12-26-reel-pm Failed ATM withdrawal (debited, no cash): RBI rule says the  | you-are-owed | yes | 5 | 0.0× miss | 2.9s (10%) | 0 | 0 | 0 | 0 | 2.4 |
 | 2026-12-23-reel-pm Belated ITR for FY 2025-26: last date 31 Dec 2026; late fee  | deadline-stakes | yes | 92 | 0.8× normal | 2.9s (8%) | 0 | 0 | 2 | 0 | 2.3 |
 | 2026-10-22-reel-am Card fraud: zero liability if reported within 3 working days | big-question | yes | 15 | 0.1× miss | 1.0s (8%) | 0 | 0 | 0 | 0 | 2.1 |
+| 2026-12-26-reel-pm Failed ATM withdrawal (debited, no cash): RBI rule says the  | you-are-owed | yes | 6 | 0.0× miss | 2.5s (8%) | 0 | 0 | 0 | 0 | 2.0 |
 | 2026-12-24-reel-pm Flat vs reducing rate: ₹2 lakh for 3 years at 8% flat = ₹48, | which-is-cheaper | yes | 20 | 0.2× miss | 2.6s (8%) | 0 | 0 | 0 | 0 | 1.9 |
 | 2026-10-12-reel-mid Parents on pension? The life certificate is due by 30 Nov, o | news-list | yes | 8 | 0.1× miss | 1.1s (7%) | 0 | 0 | 0 | 0 | 1.9 |
 | 2026-10-11-reel-pm Couples: is splitting bills 50-50 fair? Same-percentage spli | big-question | yes | 46 | 0.4× miss | 1.4s (7%) | 0 | 0 | 0 | 0 | 1.8 |
@@ -114,9 +115,9 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-15-reel-mid LPG subsidy: biometric Aadhaar check needed from 1 Oct, or t | news-list | yes | 4 | 0.0× miss | 1.1s (7%) | 0 | 0 | 0 | 0 | 1.7 |
 | 2026-10-17-reel-pm Missed EMIs: can the lender take your car by force? Supreme  | big-question | yes | 7 | 0.1× miss | 1.0s (6%) | 0 | 0 | 0 | 0 | 1.6 |
 | 2026-10-16-reel-pm Got more than ₹50,000 in gifts from friends? When festive gi | big-question | yes | 30 | 0.2× miss | 0.9s (6%) | 0 | 0 | 0 | 0 | 1.5 |
-| 2026-12-28-reel-pm RBI digital-fraud compensation from 1 Jan 2027: individuals  | you-are-owed | yes | 2 | — | 2.0s (6%) | 0 | 0 | 0 | 0 | 1.4 |
+| 2026-12-28-reel-pm RBI digital-fraud compensation from 1 Jan 2027: individuals  | you-are-owed | yes | 3 | — | 2.0s (6%) | 0 | 0 | 0 | 0 | 1.5 |
 | 2026-10-16-reel-mid ₹98,073 crore unclaimed in old bank accounts: how to find an | if-you-have | yes | 5 | 0.0× miss | 0.7s (5%) | 0 | 0 | 0 | 0 | 1.2 |
-| 2026-12-27-reel-pm Home loan prepayment: illustrative ₹50 lakh at 8.5% for 20 y | one-move-saves | yes | 25 | — | 1.5s (4%) | 0 | 0 | 0 | 0 | 1.1 |
+| 2026-12-27-reel-pm Home loan prepayment: illustrative ₹50 lakh at 8.5% for 20 y | one-move-saves | yes | 26 | 0.2× miss | 1.5s (5%) | 0 | 0 | 0 | 0 | 1.1 |
 | 2026-10-13-reel-am Loan at "1% a month": why a flat rate is really ~21% a year | contrarian-number | yes | 19 | 0.2× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
 | 2026-10-13-reel-pm One extra EMI a year: how much faster a ₹50 lakh home loan c | small-input-big-number | yes | 12 | 0.1× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
 
@@ -135,6 +136,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | before-you | 1 | 28 | 20% | 5.0 | test again (low data) |
 | guess-the-number | 7 | 28 | 19% | 4.8 | test again |
 | untagged | 1 | 13 | 15% | 4.5 | test again (low data) |
+| moment-first | 1 | 45 | 10% | 4.5 | test again (low data) |
 | rate-list | 1 | 44 | 15% | 3.7 | test again (low data) |
 | news-stakes | 5 | 26 | 13% | 3.5 | test again |
 | big-question | 17 | 20 | 13% | 3.3 | drop |
@@ -144,15 +146,15 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | news-list | 7 | 9 | 10% | 2.5 | drop |
 | pov-relatable | 1 | 29 | 10% | 2.4 | test again (low data) |
 | deadline-stakes | 1 | 92 | 8% | 2.3 | keep |
-| you-are-owed | 2 | 4 | 8% | 1.9 | test again (low data) |
 | which-is-cheaper | 1 | 20 | 8% | 1.9 | test again (low data) |
+| you-are-owed | 2 | 4 | 7% | 1.8 | test again (low data) |
 | small-input-big-number | 2 | 29 | 7% | 1.7 | test again |
 | if-you-have | 1 | 5 | 5% | 1.2 | test again (low data) |
-| one-move-saves | 1 | 25 | 4% | 1.1 | test again (low data) |
+| one-move-saves | 1 | 26 | 5% | 1.1 | test again (low data) |
 
 Left out of pattern stats (0 views, not distributed — check the post): 2026-10-15-reel-am.
 
-Narrated reels: median views 57, watch 20% — silent reels: 22, 13%.
+Narrated reels: median views 56, watch 19% — silent reels: 22, 13%.
 
 ## Rule for the next batch
 
