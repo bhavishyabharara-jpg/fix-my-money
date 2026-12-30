@@ -2,6 +2,12 @@
 Read before writing any script or opening. One entry a day: what the numbers said, one cause, one change to test.
 **The metric we chase: share of viewers still there at the end.** Beside it, average seconds watched (what Instagram says it counts), then sends per 1,000 views.
 
+## 30 Dec 2026, 09:00: ULIP v4 (DhiYBddCmG1), about 12 hours
+1,098 views, 892 viewers, 93% non-followers, 25 likes, 20 comments (about half our own replies), 7 saves, 3 shares, 18 follows. Page 8 -> 30 followers.
+Earlier two ULIP reels: 205 views at 22 h and 145 in total. Same topic, new opening, voice, edit, profile and early friends' comments: many things changed, so no single cause is proven.
+Weak spot: 2.7 shares per 1,000 views, and visible comments are mostly emojis. Next test: a topic people forward to a colleague. RSU reels: financebydivya 2,893 likes and 1,040 shares; pranaykapooor 951 likes and 4,309 shares.
+Retention still unknown (phone app only).
+
 ## 28 Dec 2026, 21:37: ULIP v2 (Dhfg482CqSz), 3.5 hours
 125 views, 103 viewers, 96.8% non-followers, 2 likes, 0 comments, 0 saves, 0 shares, 0 follows.
 Reel 1 now, 26 hours: 137 views, 120 viewers, 4 likes, 2 saves, 0 shares (131 views at 17 hours). Page: 6 followers.
