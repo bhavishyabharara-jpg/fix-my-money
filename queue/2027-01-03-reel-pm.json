@@ -1,0 +1,24 @@
+{
+  "date": "2027-01-03",
+  "slot": "reel",
+  "publish_at": "2027-01-03T12:15",
+  "topic": "Phone bought on EMI still locked after payment: RBI rule from 1 Jan 2027 says the lender must lift the lock within 1 hour of receiving the dues; ₹250 an hour if the delay is the lender's fault, capped at the loan amount; illustrative 24 hours late = ₹6,000; written complaint, then RBI Ombudsman after 30 days",
+  "idea": "phone-emi-lock-250-an-hour",
+  "hook_pattern": "moment-first",
+  "experiment": "Own idea from the 1 Jan 2027 RBI rules. One change: repeats the 29 Dec moment-first pattern (a phone moment caused by a new rule; the only reel with sends so far) with a 7-word first line and a friend, not a parent, as the receiver. Compare sends per 1,000 reach and average watch seconds with 29 Dec at day 3.",
+  "caption": "Paid your phone EMI, but the phone is still locked? | The RBI 1-Hour Unlock Rule\n\nFrom 1 January 2027, a lender that locked a phone, tablet or laptop bought on its loan must lift the lock within 1 hour of receiving the dues.\nIf the delay is the lender's fault, or the lock itself was wrong, it must pay you ₹250 for every hour until it is fixed. The total can't be more than the loan amount.\nExample: the lock stays 24 hours beyond that 1 hour = 24 x ₹250 = ₹6,000.\nWhen can a lender lock a phone at all?\n1. Only if that same lender's loan paid for the phone and your loan agreement clearly allows it.\n2. Only after notice, and not before the loan is 30 days overdue. The limits must then come step by step.\n3. Outgoing calls can't be stopped before 60 days overdue.\n4. Incoming calls, SMS and emergency SOS can never be blocked.\nWhat to do if it stays locked:\n1. Save the payment proof with the date and time.\n2. Write to the lender's grievance officer. Ask for the unlock and the ₹250 an hour. Keep a copy.\n3. No solution in 30 days? File a free complaint with the RBI Ombudsman. Check first that your lender is covered.\nGood to know: the EMI is still due. Paying late can add charges and hurt your credit score.\n\nSave this if you have a phone on EMI.\nSend it to the friend who just bought one.\nDid you know a lender could lock a phone?\n\nSources: RBI amendment directions on loan recovery (6 August 2026); a business newspaper's explainer; RBI FAQ on the Ombudsman scheme. The example is calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Phone EMI Lock Rule, Mobile Loan Lock RBI, 250 Per Hour Compensation, Phone EMI Miss Ho Gayi, RBI Rule January 2027, Fix My Money]\n#phoneemi #rbi #emi #personalfinanceindia #consumerrights",
+  "spec": "specs/2027-01-03-reel-pm.json",
+  "media": [
+    "media/2027-01-03/reel-pm/reel.mp4"
+  ],
+  "cover": "media/2027-01-03/reel-pm/reel_cover.png",
+  "sources": [
+    "https://taxguru.in/rbi/rbi-issues-comprehensive-commercial-bank-recovery-agent-loan-recovery-conduct-directions-january-2027.html (text of the RBI directions for commercial banks, paras 454S-454T: 30/60 days past due, 1 hour, ₹250 an hour, cap at loan disbursed, protected functions)",
+    "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT230A919C5A725694DD78C1C3640B455C4E9.PDF (RBI directions for NBFCs, paras 100S-100T: same figures, from 1 Jan 2027)",
+    "https://www.business-standard.com/finance/personal-finance/recovery-calls-agent-visits-phone-locks-experts-explain-rbi-s-new-rules-126081001164_1.html (agrees: 1 hour, ₹250 an hour with a cap, incoming calls/SMS/SOS stay)",
+    "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=153 (Ombudsman: free, after 30 days); all opened 30 Dec 2026",
+    "Calculated: 24 x ₹250 = ₹6,000"
+  ],
+  "presenter": "pending",
+  "duration_s": 38.6
+}

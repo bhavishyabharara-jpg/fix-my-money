@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-03",
+  "reel": {
+    "voice_speed": 1.15,
+    "scenes": [
+      {
+        "type": "hook",
+        "dur": 2.6,
+        "vo": "EMI भर दी, phone फिर भी lock?",
+        "cap": "EMI bhar di, phone phir bhi lock?",
+        "text": "EMI paid.\nPhone\n[[still locked?]]",
+        "sub": "The lender may owe you ₹250 an hour"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "सोचो, phone EMI पर लिया, किश्त छूट गई, और phone lock हो गया। अब पैसे भर दिए, पर lock नहीं हटा।",
+        "cap": "Socho, phone EMI par liya, kisht chhoot gayi, aur phone lock ho gaya. Ab paise bhar diye, par lock nahi hata.",
+        "text": "Missed an EMI.\nPaid it later.\n[[Lock still on]]",
+        "mood": "concerned"
+      },
+      {
+        "type": "text",
+        "dur": 2.6,
+        "vo": "एक जनवरी से RBI का नया rule है। बकाया पैसा मिलने के एक घंटे के अंदर, lock हटाना ज़रूरी है।",
+        "cap": "1 January se RBI ka naya rule hai. Bakaya paisa milne ke 1 ghante ke andar, lock hatana zaroori hai.",
+        "text": "Dues received?\nUnlock within\n**1 hour**",
+        "sub": "RBI rule from 1 January 2027"
+      },
+      {
+        "type": "bars",
+        "dur": 2.6,
+        "vo": "देरी lender की गलती से है? तो हर घंटे के ढाई सौ रुपये। चौबीस घंटे late, मतलब छह हज़ार रुपये।",
+        "cap": "Deri lender ki galti se hai? Toh har ghante ke 250 rupaye. 24 ghante late, matlab 6,000 rupaye.",
+        "title": "Lender's fault?\nIt owes you",
+        "bars": [
+          {
+            "label": "1 hour late",
+            "value": 250,
+            "display": "₹250"
+          },
+          {
+            "label": "24 hours late",
+            "value": 6000,
+            "display": "₹6,000",
+            "highlight": true
+          }
+        ],
+        "note": "Example. The total can't cross your loan amount."
+      },
+      {
+        "type": "list",
+        "dur": 2.6,
+        "vo": "Payment का proof और time संभालकर रखो। Lender को लिखकर complaint करो। तीस दिन में हल नहीं? तो RBI Ombudsman में free complaint।",
+        "cap": "Payment ka proof aur time sambhaalkar rakho. Lender ko likhkar complaint karo. 30 din mein hal nahi? Toh RBI Ombudsman mein free complaint.",
+        "title": "Still locked?\nDo this",
+        "items": [
+          "Save the **proof and time**",
+          "**Write** to the lender",
+          "Not solved in 30 days?\nFree: **RBI Ombudsman**"
+        ],
+        "marks": "num"
+      },
+      {
+        "type": "end",
+        "dur": 2.6,
+        "vo": "जिस दोस्त का phone EMI पर है, उसे ये अभी भेजो।",
+        "cap": "Jis dost ka phone EMI par hai, use ye abhi bhejo.",
+        "text": "Phone on EMI?\n**Know this rule**",
+        "cta": [
+          "Send to a friend with a phone on EMI",
+          "Follow for one money fix a day"
+        ],
+        "mood": "happy"
+      }
+    ],
+    "caption": "Paid your phone EMI, but the phone is still locked? | The RBI 1-Hour Unlock Rule\n\nFrom 1 January 2027, a lender that locked a phone, tablet or laptop bought on its loan must lift the lock within 1 hour of receiving the dues.\nIf the delay is the lender's fault, or the lock itself was wrong, it must pay you ₹250 for every hour until it is fixed. The total can't be more than the loan amount.\nExample: the lock stays 24 hours beyond that 1 hour = 24 x ₹250 = ₹6,000.\nWhen can a lender lock a phone at all?\n1. Only if that same lender's loan paid for the phone and your loan agreement clearly allows it.\n2. Only after notice, and not before the loan is 30 days overdue. The limits must then come step by step.\n3. Outgoing calls can't be stopped before 60 days overdue.\n4. Incoming calls, SMS and emergency SOS can never be blocked.\nWhat to do if it stays locked:\n1. Save the payment proof with the date and time.\n2. Write to the lender's grievance officer. Ask for the unlock and the ₹250 an hour. Keep a copy.\n3. No solution in 30 days? File a free complaint with the RBI Ombudsman. Check first that your lender is covered.\nGood to know: the EMI is still due. Paying late can add charges and hurt your credit score.\n\nSave this if you have a phone on EMI.\nSend it to the friend who just bought one.\nDid you know a lender could lock a phone?\n\nSources: RBI amendment directions on loan recovery (6 August 2026); a business newspaper's explainer; RBI FAQ on the Ombudsman scheme. The example is calculated.\n\nFor education only. Not investment advice.\nVoiceover is AI-generated.\n\n[Phone EMI Lock Rule, Mobile Loan Lock RBI, 250 Per Hour Compensation, Phone EMI Miss Ho Gayi, RBI Rule January 2027, Fix My Money]\n#phoneemi #rbi #emi #personalfinanceindia #consumerrights"
+  }
+}

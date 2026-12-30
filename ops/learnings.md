@@ -1,5 +1,12 @@
 # Learnings
 
+## 2026-12-30 — Daily review
+
+- **Status:** 12 followers (+0). The 29 Dec reel (bank SMS alerts) went out on time at 12:17 UTC. Early read at 12 h: 45 views, 42 reach, **2 sends, the first ever measured** (48 per 1,000 reach, tiny sample; who sent them isn't known), 0 saves, 3.6 s, the longest watch of the relaunch. Token good to 19 Feb 2027. 31 Dec to 3 Jan queued after today's reel.
+- **Day-3 read, 27 Dec extra EMI (taken at 2.5 days):** 26 views (0.21× of 122), 25 reach, 0 sends and 0 saves per 1,000 reach, 1.5 s. 28 Dec (fraud compensation) is stuck at 3 views (no verdict yet). Follows per reel: not measured.
+- **Rechecked today:** the 28, 29 and 30 Dec rules still start on 1 Jan 2027 (articles of 21 and 26 Dec).
+- **One change to try:** the 3 Jan reel (paid the EMI, phone still locked) repeats the 29 Dec pattern, a phone moment caused by a new rule, but for a friend instead of a parent; compare sends per 1,000 reach with 29 Dec at day 3.
+
 ## 2026-12-29 — Daily review
 
 - **Status:** 12 followers (+0). The 28 Dec reel (fraud compensation) went out on time at 12:17 UTC: 2 views, 2 reach, 0 sends, 0 saves, 2.0 s at 15 h. Token good to 19 Feb 2027. 30 Dec to 2 Jan queued after today's reel.
