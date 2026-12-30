@@ -12,7 +12,7 @@ L=[
 (4,"One reason was, his shares were under twenty lakh.","One reason was, his shares were under *₹20 lakh.*",.45,"Factual"),
 (4,"But it said, he still had to list them.","But it said, he *still* had to list them.",.7,"Firm, not scary"),
 (5,"So what goes in the list?","So what goes in the list?",.4,"Curious, small lift"),
-(5,"Vested RSUs, u s stocks, your broker account, foreign bank accounts, and property abroad.","Vested RSUs, u s stocks, your broker account, foreign bank accounts, and property abroad.",.65,"Even, one item at a time"),
+(5,"Vested RSUs, u s stocks, your broker account, foreign bank accounts, and property abroad.","Vested RSUs, US stocks, your broker account, foreign bank accounts, and property abroad.",.65,"Even, one item at a time"),
 (6,"To check, open AIS on the tax portal, and see Foreign Assets Information.","To check, open *AIS* on the tax portal, and see *Foreign Assets Information.*",.45,"Helpful, unhurried"),
 (6,"Then match it with Schedule FA in your last return.","Then match it with *Schedule FA* in your last return.",.6,"Same pace"),
 (7,"Something missing? Correct this year's return.","Something missing? Correct *this year's* return.",.45,"Reassuring"),
