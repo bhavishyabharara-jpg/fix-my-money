@@ -601,6 +601,11 @@
       "at": "2026-12-29T12:17:35Z",
       "media_id": "18175717084477956",
       "topic": "Bank SMS alerts from 1 Jan 2027: instant SMS mandatory only for electronic transactions above \u20b9500; at \u20b9500 or less the bank decides; email alerts for every amount if registered; illustrative 5 \u00d7 \u20b9499 = \u20b92,495"
+    },
+    "2026-12-30-reel-pm": {
+      "at": "2026-12-30T15:01:32Z",
+      "media_id": "18085093370758234",
+      "topic": "RBI rule from 1 Jan 2027: banks can't make a third-party product such as insurance a condition for a loan; if cover is needed, the borrower picks the provider; full refund if mis-selling is established; illustrative \u20b91 lakh premium added to a loan at 8.5% for 20 years = about \u20b92.08 lakh repaid"
     }
   }
 }
