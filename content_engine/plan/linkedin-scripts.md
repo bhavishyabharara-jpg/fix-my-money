@@ -18,7 +18,7 @@ About 57 s · LinkedIn post, about 21 Dec 2026 (51,761 impressions) · Send to: 
 | 0-8 | Staying in a weak mutual fund to avoid tax? // One client avoided one point three lakh. // It could cost him ↓ **nineteen** lakh. // | Fixed headline: "₹1.3 lakh tax avoided. ₹19 lakh gap?" | Animation, face |
 | 8-13 | Five years ago, / he put twenty-five lakh in one fund. // Today, it is thirty-six lakh. // Looks fine. // | One bar grows from ₹25 lakh to ₹36.2 lakh | Animation |
 | 13-19 | But an average fund of the same type / would have made it **forty-one** and a half. // | Second bar beside it: ₹41.6 lakh. Gap marked: about ₹5 lakh | Animation |
-| 19-25 | So I asked him about moving. // He said, / I will have to pay tax, / and it is a hassle. // | His words as plain text, no face or name | Animation |
+| 19-25 | When we talked about moving it, / he said, / I will have to pay tax, / and it is a hassle. // | His words as plain text, no face or name | Animation |
 | 25-33 | And that is fair. // One point three lakh is real money. // But staying does not cancel that tax. / It mostly **delays** it. // | A tax bill slides to the right along a timeline | Animation |
 | 33-40 | Meanwhile, the gap can grow. // If his fund keeps falling behind like this, / in ten years, / it is about nineteen lakh. // | The gap widens: ₹5 lakh now, about ₹19 lakh in 10 years. Small: "Example, after tax, if the same gap continues. Not a forecast" | Animation |
 | 40-49 | Will it keep falling behind? // Nobody knows. // So one bad year is not a reason to move. // But five years is a reason to **look**. // | Full face | Face |
