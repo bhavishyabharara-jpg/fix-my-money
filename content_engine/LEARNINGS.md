@@ -53,3 +53,8 @@ Owner on v5 voice: pronunciation good, too much stress on 600, 14 and 33, needle
 - Screens changed too fast: 0.97 s and 1.8 s in the hook. Now one screen per idea, 12 changes in 60 s, shortest 2.4 s, hook 5.6 s on one screen with him. Movement happens inside the screen: a number arrives, a bar grows, a line is highlighted.
 - Opening sound removed ("very cringy"). No sound on screen changes. Five soft sounds in all: the 600, the FD total, the paper, typing XIRR, the last line.
 - Sliding blur transitions replaced by a quarter-second fade.
+
+## 30 Dec 2026: RSU reel edit
+- Letters in the voice need their own check: "Schedule FA" is typed "Shedyool F-A" and "FAST-DS" is typed "Fast Dee Ess". Check the phonemes before the twin is made, not after.
+- Lay headings at least 40 px clear of cards and phones, and show a source label only once its snippet is on screen.
+- render.py-style commands here take frame numbers (30 fps), not seconds.
