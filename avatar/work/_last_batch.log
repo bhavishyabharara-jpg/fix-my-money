@@ -1,4 +1,4 @@
-✓ Initialized. View run at https://modal.com/apps/bhavishyabharara-jpg/main/ap-MMKZwXFCwW7OllcCtcjYY0
+✓ Initialized. View run at https://modal.com/apps/bhavishyabharara-jpg/main/ap-W5dAtxUoWnWhDBCEqhGUqZ
 ✓ Created objects.
 ├── ✓ Uploaded /home/runner/work/fix-my-money/fix-my-money/tools/avatar_infinite
 ├── ✓ Uploaded /home/runner/work/fix-my-money/fix-my-money/tools/infinitetalk_co
@@ -14,752 +14,403 @@ $ cd /root/it && python -c 'import wan, xfuser; print("imports ok")'
 /root/it/wan/modules/multitalk_model.py:53: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
   @amp.autocast(enabled=False)
 imports ok
-weights downloaded in 520s
+weights downloaded in 226s
 $ ffmpeg -y -loglevel error -i /tmp/in/job0/voice.in -ac 1 -ar 16000 /tmp/in/job0/voice.wav
 $ timeout 1200 python generate_infinitetalk.py --ckpt_dir /weights/Wan2.1-I2V-14B-480P --wav2vec_dir /weights/chinese-wav2vec2-base --infinitetalk_dir /weights/InfiniteTalk/single/infinitetalk.safetensors --input_json /tmp/in/job0/job.json --size infinitetalk-480 --mode streaming --motion_frame 9 --offload_model False --lora_dir /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors --lora_scale 1.0 --sample_steps 6 --sample_shift 2 --sample_text_guide_scale 1.0 --sample_audio_guide_scale 2.0 --save_file /tmp/out/job0
-[2026-12-28 12:02:39,235] INFO: Generation job args: Namespace(task='infinitetalk-14B', size='infinitetalk-480', frame_num=81, max_frame_num=1000, ckpt_dir='/weights/Wan2.1-I2V-14B-480P', infinitetalk_dir='/weights/InfiniteTalk/single/infinitetalk.safetensors', quant_dir=None, wav2vec_dir='/weights/chinese-wav2vec2-base', dit_path=None, lora_dir=['/weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors'], lora_scale=[1.0], offload_model=False, ulysses_size=1, ring_size=1, t5_fsdp=False, t5_cpu=False, dit_fsdp=False, save_file='/tmp/out/job0', audio_save_dir='save_audio', base_seed=42, input_json='/tmp/in/job0/job.json', motion_frame=9, mode='streaming', sample_steps=6, sample_shift=2.0, sample_text_guide_scale=1.0, sample_audio_guide_scale=2.0, num_persistent_param_in_dit=None, audio_mode='localfile', use_teacache=False, teacache_thresh=0.2, use_apg=False, apg_momentum=-0.75, apg_norm_threshold=55, color_correction_strength=1.0, scene_seg=False, quant=None)
-[2026-12-28 12:02:39,236] INFO: Generation model config: {'__name__': 'Config: Wan MultiTalk AI2V 14B', 't5_model': 'umt5_xxl', 't5_dtype': torch.bfloat16, 'text_len': 512, 'param_dtype': torch.bfloat16, 'num_train_timesteps': 1000, 'sample_fps': 16, 'sample_neg_prompt': 'bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards', 't5_checkpoint': 'models_t5_umt5-xxl-enc-bf16.pth', 't5_tokenizer': 'google/umt5-xxl', 'clip_model': 'clip_xlm_roberta_vit_h_14', 'clip_dtype': torch.float16, 'clip_checkpoint': 'models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth', 'clip_tokenizer': 'xlm-roberta-large', 'vae_checkpoint': 'Wan2.1_VAE.pth', 'vae_stride': (4, 8, 8), 'patch_size': (1, 2, 2), 'dim': 5120, 'ffn_dim': 13824, 'freq_dim': 256, 'num_heads': 40, 'num_layers': 40, 'window_size': (-1, -1), 'qk_norm': True, 'cross_attn_norm': True, 'eps': 1e-06}
-[2026-12-28 12:02:39,236] INFO: Creating infinitetalk pipeline.
-[2026-12-28 12:02:39,236] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_t5_umt5-xxl-enc-bf16.pth
-[2026-12-28 12:03:29,106] INFO: loading /weights/Wan2.1-I2V-14B-480P/Wan2.1_VAE.pth
-[2026-12-28 12:03:29,693] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
-[2026-12-28 12:03:33,109] INFO: Creating WanModel from /weights/Wan2.1-I2V-14B-480P
-[32m12:05:48[0m | [36m        wan_lora:29[0m | [1m    INFO[0m | [1mRegistered LoRA metadata for: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 from /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors[0m
+[2026-12-30 09:38:33,038] INFO: Generation job args: Namespace(task='infinitetalk-14B', size='infinitetalk-480', frame_num=81, max_frame_num=1000, ckpt_dir='/weights/Wan2.1-I2V-14B-480P', infinitetalk_dir='/weights/InfiniteTalk/single/infinitetalk.safetensors', quant_dir=None, wav2vec_dir='/weights/chinese-wav2vec2-base', dit_path=None, lora_dir=['/weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors'], lora_scale=[1.0], offload_model=False, ulysses_size=1, ring_size=1, t5_fsdp=False, t5_cpu=False, dit_fsdp=False, save_file='/tmp/out/job0', audio_save_dir='save_audio', base_seed=42, input_json='/tmp/in/job0/job.json', motion_frame=9, mode='streaming', sample_steps=6, sample_shift=2.0, sample_text_guide_scale=1.0, sample_audio_guide_scale=2.0, num_persistent_param_in_dit=None, audio_mode='localfile', use_teacache=False, teacache_thresh=0.2, use_apg=False, apg_momentum=-0.75, apg_norm_threshold=55, color_correction_strength=1.0, scene_seg=False, quant=None)
+[2026-12-30 09:38:33,038] INFO: Generation model config: {'__name__': 'Config: Wan MultiTalk AI2V 14B', 't5_model': 'umt5_xxl', 't5_dtype': torch.bfloat16, 'text_len': 512, 'param_dtype': torch.bfloat16, 'num_train_timesteps': 1000, 'sample_fps': 16, 'sample_neg_prompt': 'bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards', 't5_checkpoint': 'models_t5_umt5-xxl-enc-bf16.pth', 't5_tokenizer': 'google/umt5-xxl', 'clip_model': 'clip_xlm_roberta_vit_h_14', 'clip_dtype': torch.float16, 'clip_checkpoint': 'models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth', 'clip_tokenizer': 'xlm-roberta-large', 'vae_checkpoint': 'Wan2.1_VAE.pth', 'vae_stride': (4, 8, 8), 'patch_size': (1, 2, 2), 'dim': 5120, 'ffn_dim': 13824, 'freq_dim': 256, 'num_heads': 40, 'num_layers': 40, 'window_size': (-1, -1), 'qk_norm': True, 'cross_attn_norm': True, 'eps': 1e-06}
+[2026-12-30 09:38:33,038] INFO: Creating infinitetalk pipeline.
+[2026-12-30 09:38:33,038] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_t5_umt5-xxl-enc-bf16.pth
+[2026-12-30 09:39:29,563] INFO: loading /weights/Wan2.1-I2V-14B-480P/Wan2.1_VAE.pth
+[2026-12-30 09:39:30,113] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
+[2026-12-30 09:39:33,452] INFO: Creating WanModel from /weights/Wan2.1-I2V-14B-480P
+[32m09:41:39[0m | [36m        wan_lora:29[0m | [1m    INFO[0m | [1mRegistered LoRA metadata for: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 from /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors[0m
 
 [1ALoading LoRA weights:   0%|          | 0/1052 [00:00<?, ?it/s]
-[1ALoading LoRA weights:   0%|          | 2/1052 [00:00<01:50,  9.53it/s]
-[1ALoading LoRA weights:   1%|          | 8/1052 [00:00<00:38, 27.11it/s]
-[1ALoading LoRA weights:   1%|          | 12/1052 [00:00<00:48, 21.66it/s]
-[1ALoading LoRA weights:   1%|▏         | 15/1052 [00:00<01:13, 14.02it/s]
-[1ALoading LoRA weights:   2%|▏         | 22/1052 [00:01<00:45, 22.88it/s]
-[1ALoading LoRA weights:   2%|▏         | 26/1052 [00:01<00:40, 25.03it/s]
-[1ALoading LoRA weights:   3%|▎         | 32/1052 [00:01<00:33, 30.86it/s]
-[1ALoading LoRA weights:   3%|▎         | 36/1052 [00:01<00:32, 31.29it/s]
-[1ALoading LoRA weights:   4%|▍         | 40/1052 [00:01<01:01, 16.41it/s]
-[1ALoading LoRA weights:   5%|▍         | 48/1052 [00:02<00:40, 24.52it/s]
-[1ALoading LoRA weights:   5%|▍         | 52/1052 [00:02<00:38, 26.07it/s]
-[1ALoading LoRA weights:   6%|▌         | 58/1052 [00:02<00:32, 30.97it/s]
-[1ALoading LoRA weights:   6%|▌         | 63/1052 [00:02<00:29, 33.19it/s]
-[1ALoading LoRA weights:   6%|▋         | 68/1052 [00:03<00:52, 18.72it/s]
-[1ALoading LoRA weights:   7%|▋         | 74/1052 [00:03<00:41, 23.55it/s]
-[1ALoading LoRA weights:   7%|▋         | 78/1052 [00:03<00:38, 25.22it/s]
-[1ALoading LoRA weights:   8%|▊         | 84/1052 [00:03<00:32, 30.17it/s]
-[1ALoading LoRA weights:   8%|▊         | 88/1052 [00:03<00:31, 30.69it/s]
-[1ALoading LoRA weights:   9%|▊         | 92/1052 [00:04<00:57, 16.73it/s]
-[1ALoading LoRA weights:  10%|▉         | 100/1052 [00:04<00:39, 24.16it/s]
-[1ALoading LoRA weights:  10%|▉         | 104/1052 [00:04<00:37, 25.29it/s]
-[1ALoading LoRA weights:  10%|█         | 110/1052 [00:04<00:31, 29.63it/s]
-[1ALoading LoRA weights:  11%|█         | 114/1052 [00:04<00:31, 29.48it/s]
-[1ALoading LoRA weights:  11%|█         | 118/1052 [00:05<00:59, 15.70it/s]
-[1ALoading LoRA weights:  12%|█▏        | 126/1052 [00:05<00:40, 22.93it/s]
-[1ALoading LoRA weights:  12%|█▏        | 130/1052 [00:05<00:37, 24.41it/s]
-[1ALoading LoRA weights:  13%|█▎        | 136/1052 [00:05<00:31, 28.98it/s]
-[1ALoading LoRA weights:  13%|█▎        | 140/1052 [00:05<00:31, 29.36it/s]
-[1ALoading LoRA weights:  14%|█▎        | 144/1052 [00:06<00:56, 15.95it/s]
-[1ALoading LoRA weights:  14%|█▍        | 152/1052 [00:06<00:38, 23.13it/s]
-[1ALoading LoRA weights:  15%|█▍        | 156/1052 [00:06<00:36, 24.52it/s]
-[1ALoading LoRA weights:  15%|█▌        | 162/1052 [00:06<00:30, 29.07it/s]
-[1ALoading LoRA weights:  16%|█▌        | 166/1052 [00:06<00:29, 29.55it/s]
-[1ALoading LoRA weights:  16%|█▌        | 170/1052 [00:07<00:53, 16.55it/s]
-[1ALoading LoRA weights:  17%|█▋        | 178/1052 [00:07<00:36, 24.10it/s]
-[1ALoading LoRA weights:  17%|█▋        | 182/1052 [00:07<00:34, 25.35it/s]
-[1ALoading LoRA weights:  18%|█▊        | 188/1052 [00:07<00:28, 30.08it/s]
-[1ALoading LoRA weights:  18%|█▊        | 192/1052 [00:07<00:28, 30.51it/s]
-[1ALoading LoRA weights:  19%|█▊        | 196/1052 [00:08<00:50, 16.86it/s]
-[1ALoading LoRA weights:  19%|█▉        | 204/1052 [00:08<00:34, 24.47it/s]
-[1ALoading LoRA weights:  20%|█▉        | 208/1052 [00:08<00:32, 25.89it/s]
-[1ALoading LoRA weights:  20%|██        | 214/1052 [00:08<00:27, 30.55it/s]
-[1ALoading LoRA weights:  21%|██        | 219/1052 [00:08<00:25, 32.68it/s]
-[1ALoading LoRA weights:  21%|██▏       | 224/1052 [00:09<00:44, 18.75it/s]
-[1ALoading LoRA weights:  22%|██▏       | 230/1052 [00:09<00:34, 23.49it/s]
-[1ALoading LoRA weights:  22%|██▏       | 234/1052 [00:09<00:32, 25.10it/s]
-[1ALoading LoRA weights:  23%|██▎       | 240/1052 [00:09<00:27, 29.93it/s]
-[1ALoading LoRA weights:  23%|██▎       | 244/1052 [00:09<00:26, 30.40it/s]
-[1ALoading LoRA weights:  24%|██▎       | 248/1052 [00:10<00:48, 16.73it/s]
-[1ALoading LoRA weights:  24%|██▍       | 256/1052 [00:10<00:31, 25.14it/s]
-[1ALoading LoRA weights:  25%|██▍       | 261/1052 [00:10<00:28, 27.54it/s]
-[1ALoading LoRA weights:  25%|██▌       | 266/1052 [00:10<00:26, 29.55it/s]
-[1ALoading LoRA weights:  26%|██▌       | 270/1052 [00:11<00:26, 29.58it/s]
-[1ALoading LoRA weights:  26%|██▌       | 274/1052 [00:11<00:48, 16.15it/s]
-[1ALoading LoRA weights:  27%|██▋       | 282/1052 [00:11<00:32, 23.37it/s]
-[1ALoading LoRA weights:  27%|██▋       | 286/1052 [00:11<00:31, 24.41it/s]
-[1ALoading LoRA weights:  28%|██▊       | 292/1052 [00:12<00:26, 29.09it/s]
-[1ALoading LoRA weights:  28%|██▊       | 296/1052 [00:12<00:25, 29.57it/s]
-[1ALoading LoRA weights:  29%|██▊       | 300/1052 [00:12<00:46, 16.12it/s]
-[1ALoading LoRA weights:  29%|██▉       | 308/1052 [00:12<00:31, 23.46it/s]
-[1ALoading LoRA weights:  30%|██▉       | 312/1052 [00:12<00:29, 24.90it/s]
-[1ALoading LoRA weights:  30%|███       | 318/1052 [00:13<00:24, 29.59it/s]
-[1ALoading LoRA weights:  31%|███       | 322/1052 [00:13<00:24, 29.93it/s]
-[1ALoading LoRA weights:  31%|███       | 326/1052 [00:13<00:45, 15.98it/s]
-[1ALoading LoRA weights:  32%|███▏      | 336/1052 [00:13<00:28, 25.24it/s]
-[1ALoading LoRA weights:  32%|███▏      | 341/1052 [00:14<00:24, 28.45it/s]
-[1ALoading LoRA weights:  33%|███▎      | 346/1052 [00:14<00:23, 30.60it/s]
-[1ALoading LoRA weights:  33%|███▎      | 351/1052 [00:14<00:25, 26.99it/s]
-[1ALoading LoRA weights:  34%|███▎      | 355/1052 [00:14<00:36, 19.21it/s]
-[1ALoading LoRA weights:  34%|███▍      | 360/1052 [00:14<00:30, 22.57it/s]
-[1ALoading LoRA weights:  35%|███▍      | 364/1052 [00:15<00:28, 24.31it/s]
-[1ALoading LoRA weights:  35%|███▌      | 370/1052 [00:15<00:22, 30.51it/s]
-[1ALoading LoRA weights:  36%|███▌      | 374/1052 [00:15<00:21, 30.95it/s]
-[1ALoading LoRA weights:  36%|███▌      | 378/1052 [00:15<00:40, 16.75it/s]
-[1ALoading LoRA weights:  37%|███▋      | 386/1052 [00:15<00:27, 24.54it/s]
-[1ALoading LoRA weights:  37%|███▋      | 390/1052 [00:16<00:25, 26.04it/s]
-[1ALoading LoRA weights:  38%|███▊      | 396/1052 [00:16<00:21, 30.89it/s]
-[1ALoading LoRA weights:  38%|███▊      | 401/1052 [00:16<00:19, 33.09it/s]
-[1ALoading LoRA weights:  39%|███▊      | 406/1052 [00:16<00:34, 18.59it/s]
-[1ALoading LoRA weights:  39%|███▉      | 412/1052 [00:17<00:27, 23.29it/s]
-[1ALoading LoRA weights:  40%|███▉      | 416/1052 [00:17<00:25, 24.57it/s]
-[1ALoading LoRA weights:  40%|████      | 422/1052 [00:17<00:21, 28.94it/s]
-[1ALoading LoRA weights:  40%|████      | 426/1052 [00:17<00:21, 29.36it/s]
-[1ALoading LoRA weights:  41%|████      | 430/1052 [00:18<00:39, 15.83it/s]
-[1ALoading LoRA weights:  42%|████▏     | 440/1052 [00:18<00:24, 24.88it/s]
-[1ALoading LoRA weights:  42%|████▏     | 444/1052 [00:18<00:23, 26.39it/s]
-[1ALoading LoRA weights:  43%|████▎     | 450/1052 [00:18<00:19, 30.75it/s]
-[1ALoading LoRA weights:  43%|████▎     | 455/1052 [00:18<00:21, 27.41it/s]
-[1ALoading LoRA weights:  44%|████▎     | 459/1052 [00:19<00:29, 19.84it/s]
-[1ALoading LoRA weights:  44%|████▍     | 464/1052 [00:19<00:25, 23.40it/s]
-[1ALoading LoRA weights:  44%|████▍     | 468/1052 [00:19<00:23, 25.19it/s]
-[1ALoading LoRA weights:  45%|████▌     | 474/1052 [00:19<00:19, 30.33it/s]
-[1ALoading LoRA weights:  45%|████▌     | 478/1052 [00:19<00:18, 30.84it/s]
-[1ALoading LoRA weights:  46%|████▌     | 482/1052 [00:20<00:34, 16.71it/s]
-[1ALoading LoRA weights:  47%|████▋     | 490/1052 [00:20<00:22, 24.77it/s]
-[1ALoading LoRA weights:  47%|████▋     | 496/1052 [00:20<00:19, 28.34it/s]
-[1ALoading LoRA weights:  48%|████▊     | 502/1052 [00:20<00:16, 32.59it/s]
-[1ALoading LoRA weights:  48%|████▊     | 507/1052 [00:20<00:18, 28.74it/s]
-[1ALoading LoRA weights:  49%|████▊     | 511/1052 [00:21<00:26, 20.54it/s]
-[1ALoading LoRA weights:  49%|████▉     | 516/1052 [00:21<00:22, 23.99it/s]
-[1ALoading LoRA weights:  49%|████▉     | 520/1052 [00:21<00:20, 25.65it/s]
-[1ALoading LoRA weights:  50%|█████     | 526/1052 [00:21<00:17, 30.69it/s]
-[1ALoading LoRA weights:  50%|█████     | 530/1052 [00:21<00:16, 31.08it/s]
-[1ALoading LoRA weights:  51%|█████     | 534/1052 [00:22<00:30, 16.78it/s]
-[1ALoading LoRA weights:  52%|█████▏    | 542/1052 [00:22<00:20, 24.61it/s]
-[1ALoading LoRA weights:  52%|█████▏    | 546/1052 [00:22<00:19, 26.04it/s]
-[1ALoading LoRA weights:  52%|█████▏    | 552/1052 [00:22<00:16, 30.86it/s]
-[1ALoading LoRA weights:  53%|█████▎    | 557/1052 [00:22<00:14, 33.12it/s]
-[1ALoading LoRA weights:  53%|█████▎    | 562/1052 [00:23<00:25, 18.91it/s]
-[1ALoading LoRA weights:  54%|█████▍    | 568/1052 [00:23<00:20, 23.66it/s]
-[1ALoading LoRA weights:  54%|█████▍    | 572/1052 [00:23<00:19, 25.22it/s]
-[1ALoading LoRA weights:  55%|█████▍    | 578/1052 [00:23<00:15, 30.09it/s]
-[1ALoading LoRA weights:  55%|█████▌    | 582/1052 [00:23<00:15, 30.45it/s]
-[1ALoading LoRA weights:  56%|█████▌    | 586/1052 [00:24<00:27, 16.71it/s]
-[1ALoading LoRA weights:  56%|█████▋    | 594/1052 [00:24<00:18, 24.39it/s]
-[1ALoading LoRA weights:  57%|█████▋    | 598/1052 [00:24<00:17, 25.86it/s]
-[1ALoading LoRA weights:  57%|█████▋    | 604/1052 [00:24<00:14, 30.60it/s]
-[1ALoading LoRA weights:  58%|█████▊    | 609/1052 [00:24<00:13, 32.87it/s]
-[1ALoading LoRA weights:  58%|█████▊    | 614/1052 [00:25<00:23, 18.83it/s]
-[1ALoading LoRA weights:  59%|█████▉    | 620/1052 [00:25<00:18, 23.63it/s]
-[1ALoading LoRA weights:  59%|█████▉    | 624/1052 [00:25<00:16, 25.28it/s]
-[1ALoading LoRA weights:  60%|█████▉    | 630/1052 [00:25<00:13, 30.21it/s]
-[1ALoading LoRA weights:  60%|██████    | 634/1052 [00:25<00:13, 30.71it/s]
-[1ALoading LoRA weights:  61%|██████    | 638/1052 [00:26<00:24, 16.87it/s]
-[1ALoading LoRA weights:  61%|██████▏   | 646/1052 [00:26<00:16, 24.65it/s]
-[1ALoading LoRA weights:  62%|██████▏   | 650/1052 [00:26<00:15, 26.10it/s]
-[1ALoading LoRA weights:  62%|██████▏   | 656/1052 [00:26<00:12, 30.82it/s]
-[1ALoading LoRA weights:  63%|██████▎   | 661/1052 [00:26<00:11, 34.12it/s]
-[1ALoading LoRA weights:  63%|██████▎   | 666/1052 [00:27<00:19, 19.99it/s]
-[1ALoading LoRA weights:  64%|██████▍   | 672/1052 [00:27<00:15, 24.43it/s]
-[1ALoading LoRA weights:  64%|██████▍   | 676/1052 [00:27<00:14, 26.52it/s]
-[1ALoading LoRA weights:  65%|██████▌   | 684/1052 [00:27<00:10, 33.91it/s]
-[1ALoading LoRA weights:  65%|██████▌   | 689/1052 [00:27<00:12, 29.77it/s]
-[1ALoading LoRA weights:  66%|██████▌   | 693/1052 [00:28<00:17, 20.80it/s]
-[1ALoading LoRA weights:  67%|██████▋   | 700/1052 [00:28<00:13, 26.59it/s]
-[1ALoading LoRA weights:  67%|██████▋   | 708/1052 [00:28<00:10, 33.40it/s]
-[1ALoading LoRA weights:  68%|██████▊   | 714/1052 [00:28<00:10, 31.55it/s]
-[1ALoading LoRA weights:  68%|██████▊   | 718/1052 [00:29<00:15, 22.14it/s]
-[1ALoading LoRA weights:  69%|██████▉   | 726/1052 [00:29<00:11, 28.37it/s]
-[1ALoading LoRA weights:  70%|██████▉   | 734/1052 [00:29<00:09, 34.55it/s]
-[1ALoading LoRA weights:  70%|███████   | 740/1052 [00:29<00:09, 32.41it/s]
-[1ALoading LoRA weights:  71%|███████   | 744/1052 [00:30<00:13, 22.65it/s]
-[1ALoading LoRA weights:  71%|███████▏  | 750/1052 [00:30<00:10, 27.64it/s]
-[1ALoading LoRA weights:  72%|███████▏  | 756/1052 [00:30<00:09, 30.90it/s]
-[1ALoading LoRA weights:  72%|███████▏  | 762/1052 [00:30<00:08, 35.84it/s]
-[1ALoading LoRA weights:  73%|███████▎  | 767/1052 [00:30<00:08, 33.86it/s]
-[1ALoading LoRA weights:  73%|███████▎  | 771/1052 [00:30<00:12, 22.40it/s]
-[1ALoading LoRA weights:  74%|███████▍  | 778/1052 [00:31<00:09, 28.18it/s]
-[1ALoading LoRA weights:  75%|███████▍  | 786/1052 [00:31<00:07, 34.85it/s]
-[1ALoading LoRA weights:  75%|███████▌  | 792/1052 [00:31<00:08, 32.41it/s]
-[1ALoading LoRA weights:  76%|███████▌  | 796/1052 [00:31<00:11, 22.47it/s]
-[1ALoading LoRA weights:  76%|███████▋  | 804/1052 [00:31<00:08, 29.32it/s]
-[1ALoading LoRA weights:  77%|███████▋  | 812/1052 [00:32<00:06, 34.47it/s]
-[1ALoading LoRA weights:  78%|███████▊  | 818/1052 [00:32<00:07, 32.18it/s]
-[1ALoading LoRA weights:  78%|███████▊  | 822/1052 [00:32<00:10, 22.66it/s]
-[1ALoading LoRA weights:  79%|███████▉  | 830/1052 [00:32<00:07, 29.29it/s]
-[1ALoading LoRA weights:  80%|███████▉  | 838/1052 [00:32<00:06, 35.38it/s]
-[1ALoading LoRA weights:  80%|████████  | 844/1052 [00:33<00:06, 32.94it/s]
-[1ALoading LoRA weights:  81%|████████  | 848/1052 [00:33<00:08, 22.93it/s]
-[1ALoading LoRA weights:  81%|████████▏ | 856/1052 [00:33<00:06, 29.53it/s]
-[1ALoading LoRA weights:  82%|████████▏ | 864/1052 [00:33<00:05, 35.60it/s]
-[1ALoading LoRA weights:  83%|████████▎ | 870/1052 [00:34<00:05, 33.06it/s]
-[1ALoading LoRA weights:  83%|████████▎ | 874/1052 [00:34<00:07, 22.89it/s]
-[1ALoading LoRA weights:  84%|████████▍ | 882/1052 [00:34<00:05, 29.49it/s]
-[1ALoading LoRA weights:  85%|████████▍ | 890/1052 [00:34<00:04, 35.50it/s]
-[1ALoading LoRA weights:  85%|████████▌ | 896/1052 [00:34<00:05, 30.64it/s]
-[1ALoading LoRA weights:  86%|████████▌ | 900/1052 [00:35<00:06, 22.04it/s]
-[1ALoading LoRA weights:  86%|████████▌ | 906/1052 [00:35<00:05, 26.44it/s]
-[1ALoading LoRA weights:  87%|████████▋ | 910/1052 [00:35<00:05, 27.48it/s]
-[1ALoading LoRA weights:  87%|████████▋ | 918/1052 [00:35<00:03, 34.50it/s]
-[1ALoading LoRA weights:  88%|████████▊ | 923/1052 [00:35<00:03, 32.91it/s]
-[1ALoading LoRA weights:  88%|████████▊ | 927/1052 [00:36<00:05, 22.27it/s]
-[1ALoading LoRA weights:  89%|████████▉ | 934/1052 [00:36<00:04, 27.99it/s]
-[1ALoading LoRA weights:  90%|████████▉ | 942/1052 [00:36<00:03, 34.66it/s]
-[1ALoading LoRA weights:  90%|█████████ | 948/1052 [00:36<00:03, 32.36it/s]
-[1ALoading LoRA weights:  90%|█████████ | 952/1052 [00:37<00:04, 22.47it/s]
-[1ALoading LoRA weights:  91%|█████████▏| 960/1052 [00:37<00:03, 29.29it/s]
-[1ALoading LoRA weights:  92%|█████████▏| 968/1052 [00:37<00:02, 35.44it/s]
-[1ALoading LoRA weights:  93%|█████████▎| 974/1052 [00:37<00:02, 32.97it/s]
-[1ALoading LoRA weights:  93%|█████████▎| 978/1052 [00:38<00:03, 22.92it/s]
-[1ALoading LoRA weights:  94%|█████████▎| 986/1052 [00:38<00:02, 29.59it/s]
-[1ALoading LoRA weights:  94%|█████████▍| 994/1052 [00:38<00:01, 35.65it/s]
-[1ALoading LoRA weights:  95%|█████████▌| 1000/1052 [00:38<00:01, 31.04it/s]
-[1ALoading LoRA weights:  95%|█████████▌| 1004/1052 [00:38<00:02, 22.01it/s]
-[1ALoading LoRA weights:  96%|█████████▌| 1010/1052 [00:39<00:01, 26.36it/s]
-[1ALoading LoRA weights:  96%|█████████▋| 1014/1052 [00:39<00:01, 27.43it/s]
-[1ALoading LoRA weights:  97%|█████████▋| 1020/1052 [00:39<00:01, 31.87it/s]
-[1ALoading LoRA weights:  97%|█████████▋| 1024/1052 [00:39<00:00, 31.86it/s]
-[1ALoading LoRA weights:  98%|█████████▊| 1028/1052 [00:40<00:01, 17.14it/s]
-[1ALoading LoRA weights:  98%|█████████▊| 1036/1052 [00:40<00:00, 24.73it/s]
-[1ALoading LoRA weights:  99%|█████████▉| 1040/1052 [00:40<00:00, 26.07it/s]
-[1ALoading LoRA weights:  99%|█████████▉| 1045/1052 [00:40<00:00, 28.84it/s]
-[1ALoading LoRA weights: 100%|█████████▉| 1049/1052 [00:40<00:00, 27.34it/s]Loading LoRA weights: 100%|██████████| 1052/1052 [00:40<00:00, 25.90it/s]
-[32m12:06:29[0m | [36m        wan_lora:102[0m | [1m    INFO[0m | [1mApplied 1052 LoRA weight adjustments[0m
-[32m12:06:29[0m | [36m        wan_lora:49[0m | [1m    INFO[0m | [1mApplied LoRA: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 with alpha=1.0[0m
-[2026-12-28 12:06:44,565] INFO: Generating video ...
+[1ALoading LoRA weights:   1%|          | 6/1052 [00:00<00:21, 48.38it/s]
+[1ALoading LoRA weights:   1%|          | 12/1052 [00:00<00:20, 51.05it/s]
+[1ALoading LoRA weights:   2%|▏         | 22/1052 [00:00<00:15, 66.17it/s]
+[1ALoading LoRA weights:   3%|▎         | 32/1052 [00:00<00:13, 78.11it/s]
+[1ALoading LoRA weights:   4%|▍         | 40/1052 [00:00<00:16, 62.75it/s]
+[1ALoading LoRA weights:   5%|▌         | 53/1052 [00:00<00:12, 81.35it/s]
+[1ALoading LoRA weights:   6%|▌         | 63/1052 [00:00<00:11, 86.61it/s]
+[1ALoading LoRA weights:   7%|▋         | 73/1052 [00:00<00:12, 78.72it/s]
+[1ALoading LoRA weights:   8%|▊         | 84/1052 [00:01<00:11, 81.65it/s]
+[1ALoading LoRA weights:   9%|▉         | 93/1052 [00:01<00:13, 69.75it/s]
+[1ALoading LoRA weights:  10%|█         | 106/1052 [00:01<00:11, 79.58it/s]
+[1ALoading LoRA weights:  11%|█         | 116/1052 [00:01<00:12, 77.57it/s]
+[1ALoading LoRA weights:  12%|█▏        | 126/1052 [00:01<00:11, 80.58it/s]
+[1ALoading LoRA weights:  13%|█▎        | 138/1052 [00:01<00:10, 85.56it/s]
+[1ALoading LoRA weights:  14%|█▍        | 147/1052 [00:01<00:11, 76.98it/s]
+[1ALoading LoRA weights:  15%|█▌        | 158/1052 [00:02<00:11, 80.45it/s]
+[1ALoading LoRA weights:  16%|█▌        | 168/1052 [00:02<00:11, 77.95it/s]
+[1ALoading LoRA weights:  17%|█▋        | 178/1052 [00:02<00:10, 80.78it/s]
+[1ALoading LoRA weights:  18%|█▊        | 188/1052 [00:02<00:10, 85.59it/s]
+[1ALoading LoRA weights:  19%|█▊        | 197/1052 [00:02<00:11, 72.01it/s]
+[1ALoading LoRA weights:  20%|█▉        | 208/1052 [00:02<00:10, 81.02it/s]
+[1ALoading LoRA weights:  21%|██        | 219/1052 [00:02<00:09, 88.39it/s]
+[1ALoading LoRA weights:  22%|██▏       | 229/1052 [00:02<00:10, 80.33it/s]
+[1ALoading LoRA weights:  23%|██▎       | 238/1052 [00:03<00:09, 82.71it/s]
+[1ALoading LoRA weights:  23%|██▎       | 247/1052 [00:03<00:10, 76.85it/s]
+[1ALoading LoRA weights:  24%|██▍       | 256/1052 [00:03<00:10, 77.36it/s]
+[1ALoading LoRA weights:  25%|██▌       | 266/1052 [00:03<00:09, 83.13it/s]
+[1ALoading LoRA weights:  26%|██▌       | 275/1052 [00:03<00:11, 70.08it/s]
+[1ALoading LoRA weights:  27%|██▋       | 288/1052 [00:03<00:09, 79.83it/s]
+[1ALoading LoRA weights:  28%|██▊       | 298/1052 [00:03<00:09, 77.55it/s]
+[1ALoading LoRA weights:  29%|██▉       | 308/1052 [00:03<00:09, 80.35it/s]
+[1ALoading LoRA weights:  30%|███       | 318/1052 [00:04<00:08, 85.11it/s]
+[1ALoading LoRA weights:  31%|███       | 327/1052 [00:04<00:10, 71.71it/s]
+[1ALoading LoRA weights:  32%|███▏      | 340/1052 [00:04<00:08, 80.83it/s]
+[1ALoading LoRA weights:  33%|███▎      | 350/1052 [00:04<00:09, 77.87it/s]
+[1ALoading LoRA weights:  34%|███▍      | 360/1052 [00:04<00:08, 80.33it/s]
+[1ALoading LoRA weights:  35%|███▌      | 370/1052 [00:04<00:08, 84.92it/s]
+[1ALoading LoRA weights:  36%|███▌      | 379/1052 [00:04<00:09, 71.51it/s]
+[1ALoading LoRA weights:  37%|███▋      | 390/1052 [00:04<00:08, 80.45it/s]
+[1ALoading LoRA weights:  38%|███▊      | 400/1052 [00:05<00:07, 85.17it/s]
+[1ALoading LoRA weights:  39%|███▉      | 409/1052 [00:05<00:08, 75.63it/s]
+[1ALoading LoRA weights:  40%|███▉      | 418/1052 [00:05<00:08, 79.00it/s]
+[1ALoading LoRA weights:  41%|████      | 428/1052 [00:05<00:08, 76.55it/s]
+[1ALoading LoRA weights:  42%|████▏     | 438/1052 [00:05<00:07, 79.56it/s]
+[1ALoading LoRA weights:  43%|████▎     | 449/1052 [00:05<00:06, 87.40it/s]
+[1ALoading LoRA weights:  44%|████▎     | 459/1052 [00:05<00:07, 75.20it/s]
+[1ALoading LoRA weights:  44%|████▍     | 468/1052 [00:05<00:07, 78.77it/s]
+[1ALoading LoRA weights:  46%|████▌     | 479/1052 [00:06<00:06, 86.77it/s]
+[1ALoading LoRA weights:  46%|████▋     | 489/1052 [00:06<00:07, 79.34it/s]
+[1ALoading LoRA weights:  47%|████▋     | 498/1052 [00:06<00:06, 81.68it/s]
+[1ALoading LoRA weights:  48%|████▊     | 507/1052 [00:06<00:07, 75.83it/s]
+[1ALoading LoRA weights:  49%|████▉     | 516/1052 [00:06<00:07, 76.40it/s]
+[1ALoading LoRA weights:  50%|█████     | 526/1052 [00:06<00:06, 82.06it/s]
+[1ALoading LoRA weights:  51%|█████     | 535/1052 [00:06<00:07, 69.77it/s]
+[1ALoading LoRA weights:  52%|█████▏    | 546/1052 [00:06<00:06, 78.09it/s]
+[1ALoading LoRA weights:  53%|█████▎    | 556/1052 [00:07<00:06, 81.44it/s]
+[1ALoading LoRA weights:  54%|█████▎    | 565/1052 [00:07<00:06, 70.65it/s]
+[1ALoading LoRA weights:  55%|█████▍    | 578/1052 [00:07<00:05, 80.25it/s]
+[1ALoading LoRA weights:  56%|█████▌    | 587/1052 [00:07<00:06, 69.43it/s]
+[1ALoading LoRA weights:  57%|█████▋    | 598/1052 [00:07<00:05, 78.40it/s]
+[1ALoading LoRA weights:  58%|█████▊    | 608/1052 [00:07<00:05, 83.33it/s]
+[1ALoading LoRA weights:  59%|█████▊    | 617/1052 [00:07<00:05, 74.82it/s]
+[1ALoading LoRA weights:  60%|█████▉    | 626/1052 [00:08<00:05, 78.46it/s]
+[1ALoading LoRA weights:  60%|██████    | 636/1052 [00:08<00:05, 76.68it/s]
+[1ALoading LoRA weights:  61%|██████▏   | 646/1052 [00:08<00:05, 80.10it/s]
+[1ALoading LoRA weights:  62%|██████▏   | 656/1052 [00:08<00:04, 84.66it/s]
+[1ALoading LoRA weights:  63%|██████▎   | 665/1052 [00:08<00:05, 69.79it/s]
+[1ALoading LoRA weights:  64%|██████▍   | 676/1052 [00:08<00:04, 79.13it/s]
+[1ALoading LoRA weights:  65%|██████▌   | 686/1052 [00:08<00:04, 83.11it/s]
+[1ALoading LoRA weights:  66%|██████▌   | 695/1052 [00:08<00:04, 73.20it/s]
+[1ALoading LoRA weights:  67%|██████▋   | 704/1052 [00:09<00:04, 76.16it/s]
+[1ALoading LoRA weights:  68%|██████▊   | 714/1052 [00:09<00:04, 73.37it/s]
+[1ALoading LoRA weights:  69%|██████▉   | 724/1052 [00:09<00:04, 75.94it/s]
+[1ALoading LoRA weights:  70%|██████▉   | 734/1052 [00:09<00:03, 80.08it/s]
+[1ALoading LoRA weights:  71%|███████   | 743/1052 [00:09<00:04, 65.49it/s]
+[1ALoading LoRA weights:  72%|███████▏  | 754/1052 [00:09<00:03, 75.16it/s]
+[1ALoading LoRA weights:  73%|███████▎  | 764/1052 [00:09<00:03, 81.03it/s]
+[1ALoading LoRA weights:  73%|███████▎  | 773/1052 [00:09<00:03, 73.45it/s]
+[1ALoading LoRA weights:  74%|███████▍  | 782/1052 [00:10<00:03, 77.47it/s]
+[1ALoading LoRA weights:  75%|███████▌  | 792/1052 [00:10<00:03, 75.73it/s]
+[1ALoading LoRA weights:  76%|███████▌  | 802/1052 [00:10<00:03, 79.18it/s]
+[1ALoading LoRA weights:  77%|███████▋  | 812/1052 [00:10<00:02, 84.51it/s]
+[1ALoading LoRA weights:  78%|███████▊  | 821/1052 [00:10<00:03, 71.26it/s]
+[1ALoading LoRA weights:  79%|███████▉  | 832/1052 [00:10<00:02, 80.56it/s]
+[1ALoading LoRA weights:  80%|████████  | 842/1052 [00:10<00:02, 85.37it/s]
+[1ALoading LoRA weights:  81%|████████  | 852/1052 [00:10<00:02, 78.30it/s]
+[1ALoading LoRA weights:  82%|████████▏ | 861/1052 [00:11<00:02, 81.09it/s]
+[1ALoading LoRA weights:  83%|████████▎ | 870/1052 [00:11<00:02, 75.77it/s]
+[1ALoading LoRA weights:  84%|████████▎ | 880/1052 [00:11<00:02, 79.21it/s]
+[1ALoading LoRA weights:  85%|████████▍ | 890/1052 [00:11<00:01, 84.60it/s]
+[1ALoading LoRA weights:  85%|████████▌ | 899/1052 [00:11<00:02, 71.26it/s]
+[1ALoading LoRA weights:  87%|████████▋ | 912/1052 [00:11<00:01, 80.65it/s]
+[1ALoading LoRA weights:  88%|████████▊ | 922/1052 [00:11<00:01, 78.06it/s]
+[1ALoading LoRA weights:  89%|████████▊ | 932/1052 [00:11<00:01, 80.69it/s]
+[1ALoading LoRA weights:  90%|████████▉ | 942/1052 [00:12<00:01, 85.50it/s]
+[1ALoading LoRA weights:  90%|█████████ | 951/1052 [00:12<00:01, 71.97it/s]
+[1ALoading LoRA weights:  92%|█████████▏| 963/1052 [00:12<00:01, 83.42it/s]
+[1ALoading LoRA weights:  93%|█████████▎| 974/1052 [00:12<00:01, 77.77it/s]
+[1ALoading LoRA weights:  94%|█████████▎| 984/1052 [00:12<00:00, 80.59it/s]
+[1ALoading LoRA weights:  95%|█████████▍| 996/1052 [00:12<00:00, 85.21it/s]
+[1ALoading LoRA weights:  96%|█████████▌| 1005/1052 [00:12<00:00, 76.58it/s]
+[1ALoading LoRA weights:  97%|█████████▋| 1016/1052 [00:12<00:00, 79.90it/s]
+[1ALoading LoRA weights:  98%|█████████▊| 1026/1052 [00:13<00:00, 77.57it/s]
+[1ALoading LoRA weights:  98%|█████████▊| 1036/1052 [00:13<00:00, 80.11it/s]
+[1ALoading LoRA weights: 100%|█████████▉| 1047/1052 [00:13<00:00, 86.02it/s]
+[1ALoading LoRA weights: 100%|██████████| 1052/1052 [00:13<00:00, 78.44it/s]
+[32m09:41:53[0m | [36m        wan_lora:102[0m | [1m    INFO[0m | [1mApplied 1052 LoRA weight adjustments[0m
+[32m09:41:53[0m | [36m        wan_lora:49[0m | [1m    INFO[0m | [1mApplied LoRA: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 with alpha=1.0[0m
+[2026-12-30 09:42:08,300] INFO: Generating video ...
 ('/tmp/in/job0/presenter.png', '/tmp/in/job0/voice.wav')
 No conversion needed.
-
-[1A  0%|          | 0/6 [00:00<?, ?it/s]
-[1A 17%|█▋        | 1/6 [00:16<01:24, 16.94s/it]
-[1A 33%|███▎      | 2/6 [00:28<00:55, 13.89s/it]
-[1A 50%|█████     | 3/6 [00:40<00:38, 12.92s/it]
-[1A 67%|██████▋   | 4/6 [00:52<00:24, 12.47s/it]
-[1A 83%|████████▎ | 5/6 [01:04<00:12, 12.23s/it]
-[1A100%|██████████| 6/6 [01:15<00:00, 12.10s/it]100%|██████████| 6/6 [01:15<00:00, 12.65s/it]
-
-[1A  0%|          | 0/6 [00:00<?, ?it/s]
-[1A 17%|█▋        | 1/6 [00:11<00:58, 11.79s/it]
-[1A 33%|███▎      | 2/6 [00:23<00:47, 11.86s/it]
-[1A 50%|█████     | 3/6 [00:35<00:35, 11.85s/it]
-[1A 67%|██████▋   | 4/6 [00:47<00:23, 11.84s/it]
-[1A 83%|████████▎ | 5/6 [00:59<00:11, 11.82s/it]
-[1A100%|██████████| 6/6 [01:10<00:00, 11.80s/it]100%|██████████| 6/6 [01:10<00:00, 11.82s/it]
-
-[1ASaving video:   0%|          | 0/103 [00:00<?, ?it/s]
-[1ASaving video:   1%|          | 1/103 [00:00<00:27,  3.65it/s]
-[1ASaving video:  17%|█▋        | 18/103 [00:00<00:01, 60.08it/s]
-[1ASaving video:  40%|███▉      | 41/103 [00:00<00:00, 114.99it/s]
-[1ASaving video:  61%|██████    | 63/103 [00:00<00:00, 145.92it/s]
-[1ASaving video:  83%|████████▎ | 85/103 [00:00<00:00, 168.46it/s]Saving video: 100%|██████████| 103/103 [00:00<00:00, 134.12it/s]
-ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
-  built with gcc 14 (Debian 14.2.0-19)
-  configuration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      59. 39.100 / 59. 39.100
-  libavcodec     61. 19.101 / 61. 19.101
-  libavformat    61.  7.103 / 61.  7.103
-  libavdevice    61.  3.100 / 61.  3.100
-  libavfilter    10.  5.100 / 10.  5.100
-  libswscale      8.  3.100 /  8.  3.100
-  libswresample   5.  3.100 /  5.  3.100
-  libpostproc    58.  3.100 / 58.  3.100
-[aist#0:0/pcm_s16le @ 0x564417cb32c0] Guessed Channel Layout: mono
-Input #0, wav, from 'save_audio/presenter/sum_all.wav':
-  Duration: 00:00:04.12, bitrate: 256 kb/s
-  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 16000 Hz, mono, s16, 256 kb/s
-Stream mapping:
-  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))
-Press [q] to stop, [?] for help
-Output #0, wav, to '/tmp/out/job0-cropaudio.wav':
-  Metadata:
-    ISFT            : Lavf61.7.103
-  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 16000 Hz, mono, s16, 256 kb/s
-      Metadata:
-        encoder         : Lavc61.19.101 pcm_s16le
-[out#0/wav @ 0x564417cb3480] video:0KiB audio:129KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.059163%
-size=     129KiB time=00:00:04.12 bitrate= 256.2kbits/s speed= 771x    
-ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
-  built with gcc 14 (Debian 14.2.0-19)
-  configuration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      59. 39.100 / 59. 39.100
-  libavcodec     61. 19.101 / 61. 19.101
-  libavformat    61.  7.103 / 61.  7.103
-  libavdevice    61.  3.100 / 61.  3.100
-  libavfilter    10.  5.100 / 10.  5.100
-  libswscale      8.  3.100 /  8.  3.100
-  libswresample   5.  3.100 /  5.  3.100
-  libpostproc    58.  3.100 / 58.  3.100
-Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/out/job0-temp.mp4':
-  Metadata:
-    major_brand     : isom
-    minor_version   : 512
-    compatible_brands: isomiso2avc1mp41
-    encoder         : Lavf63.1.102
-  Duration: 00:00:04.12, start: 0.000000, bitrate: 715 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 704x576, 711 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
-      Metadata:
-        handler_name    : VideoHandler
-        vendor_id       : [0][0][0][0]
-        encoder         : Lavc63.1.102 libx264
-[aist#1:0/pcm_s16le @ 0x55a023cf6dc0] Guessed Channel Layout: mono
-Input #1, wav, from '/tmp/out/job0-cropaudio.wav':
-  Metadata:
-    encoder         : Lavf61.7.103
-  Duration: 00:00:04.12, bitrate: 256 kb/s
-  Stream #1:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 16000 Hz, mono, s16, 256 kb/s
-Stream mapping:
-  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
-  Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
-Press [q] to stop, [?] for help
-[libx264 @ 0x55a023cc6040] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
-[libx264 @ 0x55a023cc6040] profile High, level 3.0, 4:2:0, 8-bit
-[libx264 @ 0x55a023cc6040] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
-Output #0, mp4, to '/tmp/out/job0.mp4':
-  Metadata:
-    major_brand     : isom
-    minor_version   : 512
-    compatible_brands: isomiso2avc1mp41
-    encoder         : Lavf61.7.103
-  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 704x576, q=2-31, 25 fps, 12800 tbn (default)
-      Metadata:
-        handler_name    : VideoHandler
-        vendor_id       : [0][0][0][0]
-        encoder         : Lavc61.19.101 libx264
-      Side data:
-        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
-  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 16000 Hz, mono, fltp, 69 kb/s
-      Metadata:
-        encoder         : Lavc61.19.101 aac
-[out#0/mp4 @ 0x55a023cf7000] video:413KiB audio:31KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.895963%
-frame=  103 fps=0.0 q=-1.0 Lsize=     447KiB time=00:00:04.04 bitrate= 906.9kbits/s speed=12.2x    
-[libx264 @ 0x55a023cc6040] frame I:1     Avg QP:22.65  size: 24893
-[libx264 @ 0x55a023cc6040] frame P:27    Avg QP:22.48  size:  9890
-[libx264 @ 0x55a023cc6040] frame B:75    Avg QP:28.06  size:  1731
-[libx264 @ 0x55a023cc6040] consecutive B-frames:  1.9%  1.9%  2.9% 93.2%
-[libx264 @ 0x55a023cc6040] mb I  I16..4: 10.0% 75.4% 14.6%
-[libx264 @ 0x55a023cc6040] mb P  I16..4:  1.4%  6.4%  1.6%  P16..4: 35.4% 17.1%  7.3%  0.0%  0.0%    skip:30.8%
-[libx264 @ 0x55a023cc6040] mb B  I16..4:  0.0%  0.4%  0.1%  B16..8: 32.2%  4.2%  0.7%  direct: 0.8%  skip:61.7%  L0:45.2% L1:48.5% BI: 6.3%
-[libx264 @ 0x55a023cc6040] 8x8 transform intra:70.9% inter:76.5%
-[libx264 @ 0x55a023cc6040] coded y,uvDC,uvAC intra: 67.5% 69.7% 22.6% inter: 10.8% 8.8% 0.1%
-[libx264 @ 0x55a023cc6040] i16 v,h,dc,p: 52% 13% 11% 24%
-[libx264 @ 0x55a023cc6040] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26% 13% 14%  5%  9% 11%  8%  8%  6%
-[libx264 @ 0x55a023cc6040] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 22% 13% 10%  5% 14% 15% 11%  6%  5%
-[libx264 @ 0x55a023cc6040] i8c dc,h,v,p: 44% 18% 25% 12%
-[libx264 @ 0x55a023cc6040] Weighted P-Frames: Y:0.0% UV:0.0%
-[libx264 @ 0x55a023cc6040] ref P L0: 62.3% 19.3% 13.9%  4.5%
-[libx264 @ 0x55a023cc6040] ref B L0: 90.0%  8.0%  2.0%
-[libx264 @ 0x55a023cc6040] ref B L1: 98.7%  1.3%
-[libx264 @ 0x55a023cc6040] kb/s:818.90
-[aac @ 0x55a024ab5300] Qavg: 55158.969
-[2026-12-28 12:09:46,050] INFO: Saving generated video to /tmp/out/job0.mp4
-[2026-12-28 12:09:46,050] INFO: Finished.
-job0: rendered in 443s
+Traceback (most recent call last):
+  File "/root/it/generate_infinitetalk.py", line 663, in <module>
+    generate(args)
+  File "/root/it/generate_infinitetalk.py", line 628, in generate
+    video = wan_i2v.generate_infinitetalk(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/it/wan/multitalk.py", line 482, in generate_infinitetalk
+    assert len(full_audio_embs) == HUMAN_NUMBER, f"Aduio file not exists or length not satisfies frame nums."
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Aduio file not exists or length not satisfies frame nums.
+job0: FAILED CalledProcessError: Command 'timeout 1200 python generate_infinitetalk.py --ckpt_dir /weights/Wan2.1-I2V-14B-480P --wav2vec_dir /weights/chinese-wav2vec2-base --infinitetalk_dir /weights/InfiniteTalk/single/infinitetalk.safetensors --input_json /tmp/in/job0/job.json --size infinitetalk-480 --mode streaming --motion_frame 9 --offload_model False --lora_dir /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors --lora_scale 1.0 --sample_steps 6 --sample_shift 2 --sample_text_guide_scale 1.0 --sample_audio_guide_scale 2.0 --save_file /tmp/out/job0' returned non-zero exit status 1.
 $ ffmpeg -y -loglevel error -i /tmp/in/job1/voice.in -ac 1 -ar 16000 /tmp/in/job1/voice.wav
 $ timeout 1200 python generate_infinitetalk.py --ckpt_dir /weights/Wan2.1-I2V-14B-480P --wav2vec_dir /weights/chinese-wav2vec2-base --infinitetalk_dir /weights/InfiniteTalk/single/infinitetalk.safetensors --input_json /tmp/in/job1/job.json --size infinitetalk-480 --mode streaming --motion_frame 9 --offload_model False --lora_dir /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors --lora_scale 1.0 --sample_steps 6 --sample_shift 2 --sample_text_guide_scale 1.0 --sample_audio_guide_scale 2.0 --save_file /tmp/out/job1
-[2026-12-28 12:10:01,361] INFO: Generation job args: Namespace(task='infinitetalk-14B', size='infinitetalk-480', frame_num=81, max_frame_num=1000, ckpt_dir='/weights/Wan2.1-I2V-14B-480P', infinitetalk_dir='/weights/InfiniteTalk/single/infinitetalk.safetensors', quant_dir=None, wav2vec_dir='/weights/chinese-wav2vec2-base', dit_path=None, lora_dir=['/weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors'], lora_scale=[1.0], offload_model=False, ulysses_size=1, ring_size=1, t5_fsdp=False, t5_cpu=False, dit_fsdp=False, save_file='/tmp/out/job1', audio_save_dir='save_audio', base_seed=42, input_json='/tmp/in/job1/job.json', motion_frame=9, mode='streaming', sample_steps=6, sample_shift=2.0, sample_text_guide_scale=1.0, sample_audio_guide_scale=2.0, num_persistent_param_in_dit=None, audio_mode='localfile', use_teacache=False, teacache_thresh=0.2, use_apg=False, apg_momentum=-0.75, apg_norm_threshold=55, color_correction_strength=1.0, scene_seg=False, quant=None)
-[2026-12-28 12:10:01,361] INFO: Generation model config: {'__name__': 'Config: Wan MultiTalk AI2V 14B', 't5_model': 'umt5_xxl', 't5_dtype': torch.bfloat16, 'text_len': 512, 'param_dtype': torch.bfloat16, 'num_train_timesteps': 1000, 'sample_fps': 16, 'sample_neg_prompt': 'bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards', 't5_checkpoint': 'models_t5_umt5-xxl-enc-bf16.pth', 't5_tokenizer': 'google/umt5-xxl', 'clip_model': 'clip_xlm_roberta_vit_h_14', 'clip_dtype': torch.float16, 'clip_checkpoint': 'models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth', 'clip_tokenizer': 'xlm-roberta-large', 'vae_checkpoint': 'Wan2.1_VAE.pth', 'vae_stride': (4, 8, 8), 'patch_size': (1, 2, 2), 'dim': 5120, 'ffn_dim': 13824, 'freq_dim': 256, 'num_heads': 40, 'num_layers': 40, 'window_size': (-1, -1), 'qk_norm': True, 'cross_attn_norm': True, 'eps': 1e-06}
-[2026-12-28 12:10:01,361] INFO: Creating infinitetalk pipeline.
-[2026-12-28 12:10:01,361] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_t5_umt5-xxl-enc-bf16.pth
-[2026-12-28 12:10:53,086] INFO: loading /weights/Wan2.1-I2V-14B-480P/Wan2.1_VAE.pth
-[2026-12-28 12:10:53,392] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
-[2026-12-28 12:10:56,942] INFO: Creating WanModel from /weights/Wan2.1-I2V-14B-480P
-[32m12:13:03[0m | [36m        wan_lora:29[0m | [1m    INFO[0m | [1mRegistered LoRA metadata for: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 from /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors[0m
+[2026-12-30 09:42:18,560] INFO: Generation job args: Namespace(task='infinitetalk-14B', size='infinitetalk-480', frame_num=81, max_frame_num=1000, ckpt_dir='/weights/Wan2.1-I2V-14B-480P', infinitetalk_dir='/weights/InfiniteTalk/single/infinitetalk.safetensors', quant_dir=None, wav2vec_dir='/weights/chinese-wav2vec2-base', dit_path=None, lora_dir=['/weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors'], lora_scale=[1.0], offload_model=False, ulysses_size=1, ring_size=1, t5_fsdp=False, t5_cpu=False, dit_fsdp=False, save_file='/tmp/out/job1', audio_save_dir='save_audio', base_seed=42, input_json='/tmp/in/job1/job.json', motion_frame=9, mode='streaming', sample_steps=6, sample_shift=2.0, sample_text_guide_scale=1.0, sample_audio_guide_scale=2.0, num_persistent_param_in_dit=None, audio_mode='localfile', use_teacache=False, teacache_thresh=0.2, use_apg=False, apg_momentum=-0.75, apg_norm_threshold=55, color_correction_strength=1.0, scene_seg=False, quant=None)
+[2026-12-30 09:42:18,560] INFO: Generation model config: {'__name__': 'Config: Wan MultiTalk AI2V 14B', 't5_model': 'umt5_xxl', 't5_dtype': torch.bfloat16, 'text_len': 512, 'param_dtype': torch.bfloat16, 'num_train_timesteps': 1000, 'sample_fps': 16, 'sample_neg_prompt': 'bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards', 't5_checkpoint': 'models_t5_umt5-xxl-enc-bf16.pth', 't5_tokenizer': 'google/umt5-xxl', 'clip_model': 'clip_xlm_roberta_vit_h_14', 'clip_dtype': torch.float16, 'clip_checkpoint': 'models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth', 'clip_tokenizer': 'xlm-roberta-large', 'vae_checkpoint': 'Wan2.1_VAE.pth', 'vae_stride': (4, 8, 8), 'patch_size': (1, 2, 2), 'dim': 5120, 'ffn_dim': 13824, 'freq_dim': 256, 'num_heads': 40, 'num_layers': 40, 'window_size': (-1, -1), 'qk_norm': True, 'cross_attn_norm': True, 'eps': 1e-06}
+[2026-12-30 09:42:18,560] INFO: Creating infinitetalk pipeline.
+[2026-12-30 09:42:18,560] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_t5_umt5-xxl-enc-bf16.pth
+[2026-12-30 09:43:16,152] INFO: loading /weights/Wan2.1-I2V-14B-480P/Wan2.1_VAE.pth
+[2026-12-30 09:43:16,541] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
+[2026-12-30 09:43:19,804] INFO: Creating WanModel from /weights/Wan2.1-I2V-14B-480P
+[32m09:45:26[0m | [36m        wan_lora:29[0m | [1m    INFO[0m | [1mRegistered LoRA metadata for: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 from /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors[0m
 
 [1ALoading LoRA weights:   0%|          | 0/1052 [00:00<?, ?it/s]
-[1ALoading LoRA weights:   1%|          | 6/1052 [00:00<00:18, 56.74it/s]
-[1ALoading LoRA weights:   1%|          | 12/1052 [00:00<00:18, 57.13it/s]
-[1ALoading LoRA weights:   2%|▏         | 18/1052 [00:00<00:41, 24.72it/s]
-[1ALoading LoRA weights:   3%|▎         | 32/1052 [00:00<00:21, 47.83it/s]
-[1ALoading LoRA weights:   4%|▍         | 40/1052 [00:01<00:34, 28.99it/s]
-[1ALoading LoRA weights:   5%|▌         | 54/1052 [00:01<00:22, 44.00it/s]
-[1ALoading LoRA weights:   6%|▌         | 64/1052 [00:01<00:19, 50.43it/s]
-[1ALoading LoRA weights:   7%|▋         | 72/1052 [00:01<00:28, 34.38it/s]
-[1ALoading LoRA weights:   8%|▊         | 84/1052 [00:02<00:21, 45.25it/s]
-[1ALoading LoRA weights:   9%|▊         | 92/1052 [00:02<00:31, 30.64it/s]
-[1ALoading LoRA weights:  10%|█         | 106/1052 [00:02<00:21, 43.41it/s]
-[1ALoading LoRA weights:  11%|█         | 116/1052 [00:02<00:18, 49.70it/s]
-[1ALoading LoRA weights:  12%|█▏        | 124/1052 [00:03<00:25, 35.70it/s]
-[1ALoading LoRA weights:  13%|█▎        | 136/1052 [00:03<00:19, 46.18it/s]
-[1ALoading LoRA weights:  14%|█▎        | 144/1052 [00:03<00:29, 31.14it/s]
-[1ALoading LoRA weights:  15%|█▌        | 158/1052 [00:03<00:20, 43.60it/s]
-[1ALoading LoRA weights:  16%|█▌        | 168/1052 [00:04<00:17, 49.77it/s]
-[1ALoading LoRA weights:  17%|█▋        | 176/1052 [00:04<00:23, 36.51it/s]
-[1ALoading LoRA weights:  18%|█▊        | 190/1052 [00:04<00:17, 49.62it/s]
-[1ALoading LoRA weights:  19%|█▉        | 198/1052 [00:05<00:24, 34.93it/s]
-[1ALoading LoRA weights:  20%|██        | 214/1052 [00:05<00:16, 49.84it/s]
-[1ALoading LoRA weights:  21%|██        | 223/1052 [00:05<00:23, 35.86it/s]
-[1ALoading LoRA weights:  23%|██▎       | 240/1052 [00:05<00:15, 51.20it/s]
-[1ALoading LoRA weights:  24%|██▎       | 249/1052 [00:06<00:21, 37.06it/s]
-[1ALoading LoRA weights:  25%|██▌       | 266/1052 [00:06<00:15, 51.99it/s]
-[1ALoading LoRA weights:  26%|██▌       | 276/1052 [00:06<00:20, 38.11it/s]
-[1ALoading LoRA weights:  28%|██▊       | 292/1052 [00:06<00:14, 51.40it/s]
-[1ALoading LoRA weights:  29%|██▊       | 302/1052 [00:07<00:19, 38.19it/s]
-[1ALoading LoRA weights:  30%|███       | 318/1052 [00:07<00:14, 51.35it/s]
-[1ALoading LoRA weights:  31%|███       | 327/1052 [00:07<00:19, 37.32it/s]
-[1ALoading LoRA weights:  33%|███▎      | 344/1052 [00:08<00:13, 51.72it/s]
-[1ALoading LoRA weights:  34%|███▎      | 354/1052 [00:08<00:18, 38.52it/s]
-[1ALoading LoRA weights:  35%|███▌      | 370/1052 [00:08<00:13, 51.69it/s]
-[1ALoading LoRA weights:  36%|███▌      | 380/1052 [00:09<00:17, 38.41it/s]
-[1ALoading LoRA weights:  38%|███▊      | 396/1052 [00:09<00:12, 51.53it/s]
-[1ALoading LoRA weights:  38%|███▊      | 405/1052 [00:09<00:17, 37.26it/s]
-[1ALoading LoRA weights:  40%|███▉      | 418/1052 [00:09<00:13, 47.81it/s]
-[1ALoading LoRA weights:  41%|████      | 428/1052 [00:09<00:11, 54.26it/s]
-[1ALoading LoRA weights:  42%|████▏     | 437/1052 [00:10<00:15, 40.20it/s]
-[1ALoading LoRA weights:  43%|████▎     | 450/1052 [00:10<00:11, 51.11it/s]
-[1ALoading LoRA weights:  44%|████▎     | 458/1052 [00:10<00:16, 35.44it/s]
-[1ALoading LoRA weights:  45%|████▍     | 470/1052 [00:11<00:12, 46.06it/s]
-[1ALoading LoRA weights:  46%|████▌     | 480/1052 [00:11<00:10, 53.05it/s]
-[1ALoading LoRA weights:  46%|████▋     | 489/1052 [00:11<00:14, 38.70it/s]
-[1ALoading LoRA weights:  48%|████▊     | 502/1052 [00:11<00:10, 50.46it/s]
-[1ALoading LoRA weights:  48%|████▊     | 510/1052 [00:12<00:15, 35.09it/s]
-[1ALoading LoRA weights:  50%|█████     | 526/1052 [00:12<00:10, 50.14it/s]
-[1ALoading LoRA weights:  51%|█████     | 535/1052 [00:12<00:14, 35.93it/s]
-[1ALoading LoRA weights:  52%|█████▏    | 550/1052 [00:12<00:10, 49.92it/s]
-[1ALoading LoRA weights:  53%|█████▎    | 559/1052 [00:12<00:08, 54.91it/s]
-[1ALoading LoRA weights:  54%|█████▍    | 568/1052 [00:13<00:12, 39.34it/s]
-[1ALoading LoRA weights:  55%|█████▌    | 580/1052 [00:13<00:09, 50.42it/s]
-[1ALoading LoRA weights:  56%|█████▌    | 589/1052 [00:13<00:12, 35.92it/s]
-[1ALoading LoRA weights:  57%|█████▋    | 604/1052 [00:14<00:09, 49.51it/s]
-[1ALoading LoRA weights:  58%|█████▊    | 613/1052 [00:14<00:12, 35.65it/s]
-[1ALoading LoRA weights:  60%|█████▉    | 630/1052 [00:14<00:08, 50.98it/s]
-[1ALoading LoRA weights:  61%|██████    | 639/1052 [00:15<00:11, 36.82it/s]
-[1ALoading LoRA weights:  62%|██████▏   | 656/1052 [00:15<00:07, 51.53it/s]
-[1ALoading LoRA weights:  63%|██████▎   | 665/1052 [00:15<00:10, 37.26it/s]
-[1ALoading LoRA weights:  65%|██████▍   | 682/1052 [00:15<00:07, 51.92it/s]
-[1ALoading LoRA weights:  66%|██████▌   | 692/1052 [00:16<00:09, 38.71it/s]
-[1ALoading LoRA weights:  67%|██████▋   | 708/1052 [00:16<00:06, 51.84it/s]
-[1ALoading LoRA weights:  68%|██████▊   | 718/1052 [00:16<00:08, 38.47it/s]
-[1ALoading LoRA weights:  70%|██████▉   | 734/1052 [00:16<00:06, 51.67it/s]
-[1ALoading LoRA weights:  71%|███████   | 743/1052 [00:17<00:08, 37.43it/s]
-[1ALoading LoRA weights:  72%|███████▏  | 760/1052 [00:17<00:05, 51.92it/s]
-[1ALoading LoRA weights:  73%|███████▎  | 770/1052 [00:18<00:07, 38.66it/s]
-[1ALoading LoRA weights:  74%|███████▍  | 782/1052 [00:18<00:05, 47.73it/s]
-[1ALoading LoRA weights:  75%|███████▌  | 792/1052 [00:18<00:04, 54.02it/s]
-[1ALoading LoRA weights:  76%|███████▌  | 801/1052 [00:18<00:06, 39.98it/s]
-[1ALoading LoRA weights:  77%|███████▋  | 814/1052 [00:18<00:04, 50.94it/s]
-[1ALoading LoRA weights:  78%|███████▊  | 822/1052 [00:19<00:06, 35.38it/s]
-[1ALoading LoRA weights:  80%|███████▉  | 838/1052 [00:19<00:04, 49.97it/s]
-[1ALoading LoRA weights:  81%|████████  | 847/1052 [00:19<00:05, 35.84it/s]
-[1ALoading LoRA weights:  82%|████████▏ | 864/1052 [00:19<00:03, 50.93it/s]
-[1ALoading LoRA weights:  83%|████████▎ | 873/1052 [00:20<00:04, 36.92it/s]
-[1ALoading LoRA weights:  84%|████████▍ | 886/1052 [00:20<00:03, 47.94it/s]
-[1ALoading LoRA weights:  85%|████████▌ | 896/1052 [00:20<00:02, 54.65it/s]
-[1ALoading LoRA weights:  86%|████████▌ | 905/1052 [00:20<00:03, 40.33it/s]
-[1ALoading LoRA weights:  87%|████████▋ | 916/1052 [00:21<00:02, 49.96it/s]
-[1ALoading LoRA weights:  88%|████████▊ | 925/1052 [00:21<00:03, 35.11it/s]
-[1ALoading LoRA weights:  90%|████████▉ | 942/1052 [00:21<00:02, 51.11it/s]
-[1ALoading LoRA weights:  90%|█████████ | 951/1052 [00:22<00:02, 36.55it/s]
-[1ALoading LoRA weights:  92%|█████████▏| 968/1052 [00:22<00:01, 51.76it/s]
-[1ALoading LoRA weights:  93%|█████████▎| 978/1052 [00:22<00:01, 38.28it/s]
-[1ALoading LoRA weights:  94%|█████████▍| 994/1052 [00:22<00:01, 51.84it/s]
-[1ALoading LoRA weights:  95%|█████████▌| 1004/1052 [00:23<00:01, 38.43it/s]
-[1ALoading LoRA weights:  97%|█████████▋| 1020/1052 [00:23<00:00, 51.85it/s]
-[1ALoading LoRA weights:  98%|█████████▊| 1030/1052 [00:23<00:00, 38.55it/s]
-[1ALoading LoRA weights: 100%|█████████▉| 1047/1052 [00:24<00:00, 46.35it/s]Loading LoRA weights: 100%|██████████| 1052/1052 [00:24<00:00, 43.50it/s]
-[32m12:13:28[0m | [36m        wan_lora:102[0m | [1m    INFO[0m | [1mApplied 1052 LoRA weight adjustments[0m
-[32m12:13:28[0m | [36m        wan_lora:49[0m | [1m    INFO[0m | [1mApplied LoRA: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 with alpha=1.0[0m
-[2026-12-28 12:13:29,296] INFO: Generating video ...
+[1ALoading LoRA weights:   1%|          | 6/1052 [00:00<00:19, 54.78it/s]
+[1ALoading LoRA weights:   1%|          | 12/1052 [00:00<00:21, 49.33it/s]
+[1ALoading LoRA weights:   2%|▏         | 18/1052 [00:00<00:19, 52.63it/s]
+[1ALoading LoRA weights:   3%|▎         | 28/1052 [00:00<00:14, 69.30it/s]
+[1ALoading LoRA weights:   4%|▎         | 38/1052 [00:00<00:14, 68.53it/s]
+[1ALoading LoRA weights:   5%|▍         | 48/1052 [00:00<00:13, 73.14it/s]
+[1ALoading LoRA weights:   6%|▌         | 58/1052 [00:00<00:12, 79.55it/s]
+[1ALoading LoRA weights:   6%|▋         | 67/1052 [00:01<00:14, 65.75it/s]
+[1ALoading LoRA weights:   7%|▋         | 78/1052 [00:01<00:12, 75.91it/s]
+[1ALoading LoRA weights:   8%|▊         | 88/1052 [00:01<00:11, 81.31it/s]
+[1ALoading LoRA weights:   9%|▉         | 97/1052 [00:01<00:13, 71.93it/s]
+[1ALoading LoRA weights:  10%|█         | 106/1052 [00:01<00:12, 75.76it/s]
+[1ALoading LoRA weights:  11%|█         | 116/1052 [00:01<00:12, 73.44it/s]
+[1ALoading LoRA weights:  12%|█▏        | 126/1052 [00:01<00:12, 76.38it/s]
+[1ALoading LoRA weights:  13%|█▎        | 136/1052 [00:01<00:11, 80.90it/s]
+[1ALoading LoRA weights:  14%|█▍        | 145/1052 [00:02<00:13, 66.64it/s]
+[1ALoading LoRA weights:  15%|█▍        | 156/1052 [00:02<00:11, 75.99it/s]
+[1ALoading LoRA weights:  16%|█▌        | 166/1052 [00:02<00:11, 79.93it/s]
+[1ALoading LoRA weights:  17%|█▋        | 175/1052 [00:02<00:12, 69.57it/s]
+[1ALoading LoRA weights:  17%|█▋        | 184/1052 [00:02<00:11, 72.67it/s]
+[1ALoading LoRA weights:  18%|█▊        | 194/1052 [00:02<00:12, 69.70it/s]
+[1ALoading LoRA weights:  19%|█▉        | 202/1052 [00:02<00:11, 71.69it/s]
+[1ALoading LoRA weights:  20%|█▉        | 210/1052 [00:02<00:11, 71.82it/s]
+[1ALoading LoRA weights:  21%|██        | 220/1052 [00:03<00:12, 69.00it/s]
+[1ALoading LoRA weights:  22%|██▏       | 228/1052 [00:03<00:11, 71.66it/s]
+[1ALoading LoRA weights:  22%|██▏       | 236/1052 [00:03<00:11, 71.82it/s]
+[1ALoading LoRA weights:  23%|██▎       | 246/1052 [00:03<00:11, 69.02it/s]
+[1ALoading LoRA weights:  24%|██▍       | 256/1052 [00:03<00:11, 71.95it/s]
+[1ALoading LoRA weights:  25%|██▌       | 266/1052 [00:03<00:10, 76.94it/s]
+[1ALoading LoRA weights:  26%|██▌       | 274/1052 [00:03<00:12, 61.91it/s]
+[1ALoading LoRA weights:  27%|██▋       | 286/1052 [00:03<00:10, 73.33it/s]
+[1ALoading LoRA weights:  28%|██▊       | 296/1052 [00:04<00:09, 77.81it/s]
+[1ALoading LoRA weights:  29%|██▉       | 305/1052 [00:04<00:10, 68.67it/s]
+[1ALoading LoRA weights:  30%|██▉       | 314/1052 [00:04<00:10, 72.27it/s]
+[1ALoading LoRA weights:  31%|███       | 324/1052 [00:04<00:10, 71.12it/s]
+[1ALoading LoRA weights:  32%|███▏      | 334/1052 [00:04<00:09, 74.03it/s]
+[1ALoading LoRA weights:  33%|███▎      | 344/1052 [00:04<00:08, 78.94it/s]
+[1ALoading LoRA weights:  34%|███▎      | 353/1052 [00:04<00:10, 65.23it/s]
+[1ALoading LoRA weights:  35%|███▍      | 364/1052 [00:05<00:09, 73.46it/s]
+[1ALoading LoRA weights:  36%|███▌      | 374/1052 [00:05<00:08, 77.65it/s]
+[1ALoading LoRA weights:  36%|███▋      | 383/1052 [00:05<00:09, 68.27it/s]
+[1ALoading LoRA weights:  37%|███▋      | 392/1052 [00:05<00:09, 71.18it/s]
+[1ALoading LoRA weights:  38%|███▊      | 402/1052 [00:05<00:09, 67.93it/s]
+[1ALoading LoRA weights:  39%|███▉      | 410/1052 [00:05<00:09, 69.01it/s]
+[1ALoading LoRA weights:  40%|███▉      | 418/1052 [00:05<00:09, 69.61it/s]
+[1ALoading LoRA weights:  41%|████      | 428/1052 [00:06<00:09, 67.28it/s]
+[1ALoading LoRA weights:  41%|████▏     | 435/1052 [00:06<00:09, 67.91it/s]
+[1ALoading LoRA weights:  42%|████▏     | 444/1052 [00:06<00:08, 71.37it/s]
+[1ALoading LoRA weights:  43%|████▎     | 454/1052 [00:06<00:08, 68.59it/s]
+[1ALoading LoRA weights:  44%|████▍     | 461/1052 [00:06<00:09, 64.96it/s]
+[1ALoading LoRA weights:  44%|████▍     | 468/1052 [00:06<00:08, 64.95it/s]
+[1ALoading LoRA weights:  45%|████▌     | 477/1052 [00:06<00:08, 71.35it/s]
+[1ALoading LoRA weights:  46%|████▌     | 485/1052 [00:06<00:09, 62.16it/s]
+[1ALoading LoRA weights:  47%|████▋     | 494/1052 [00:06<00:08, 65.18it/s]
+[1ALoading LoRA weights:  48%|████▊     | 502/1052 [00:07<00:08, 66.51it/s]
+[1ALoading LoRA weights:  48%|████▊     | 509/1052 [00:07<00:10, 52.04it/s]
+[1ALoading LoRA weights:  49%|████▉     | 518/1052 [00:07<00:09, 58.33it/s]
+[1ALoading LoRA weights:  50%|█████     | 526/1052 [00:07<00:08, 59.87it/s]
+[1ALoading LoRA weights:  51%|█████     | 533/1052 [00:07<00:10, 49.12it/s]
+[1ALoading LoRA weights:  51%|█████     | 539/1052 [00:07<00:11, 46.22it/s]
+[1ALoading LoRA weights:  52%|█████▏    | 546/1052 [00:08<00:10, 50.15it/s]
+[1ALoading LoRA weights:  53%|█████▎    | 554/1052 [00:08<00:08, 56.69it/s]
+[1ALoading LoRA weights:  53%|█████▎    | 561/1052 [00:08<00:10, 48.20it/s]
+[1ALoading LoRA weights:  54%|█████▍    | 570/1052 [00:08<00:08, 56.91it/s]
+[1ALoading LoRA weights:  55%|█████▍    | 578/1052 [00:08<00:08, 58.85it/s]
+[1ALoading LoRA weights:  56%|█████▌    | 585/1052 [00:08<00:08, 55.06it/s]
+[1ALoading LoRA weights:  56%|█████▌    | 591/1052 [00:08<00:08, 52.40it/s]
+[1ALoading LoRA weights:  57%|█████▋    | 600/1052 [00:08<00:07, 58.19it/s]
+[1ALoading LoRA weights:  58%|█████▊    | 608/1052 [00:09<00:07, 61.72it/s]
+[1ALoading LoRA weights:  58%|█████▊    | 615/1052 [00:09<00:07, 55.53it/s]
+[1ALoading LoRA weights:  59%|█████▉    | 622/1052 [00:09<00:07, 57.95it/s]
+[1ALoading LoRA weights:  60%|██████    | 632/1052 [00:09<00:06, 65.51it/s]
+[1ALoading LoRA weights:  61%|██████    | 639/1052 [00:09<00:07, 54.17it/s]
+[1ALoading LoRA weights:  62%|██████▏   | 650/1052 [00:09<00:06, 64.54it/s]
+[1ALoading LoRA weights:  63%|██████▎   | 660/1052 [00:09<00:05, 70.99it/s]
+[1ALoading LoRA weights:  63%|██████▎   | 668/1052 [00:10<00:06, 61.95it/s]
+[1ALoading LoRA weights:  64%|██████▍   | 678/1052 [00:10<00:05, 68.59it/s]
+[1ALoading LoRA weights:  65%|██████▌   | 688/1052 [00:10<00:05, 64.89it/s]
+[1ALoading LoRA weights:  66%|██████▌   | 695/1052 [00:10<00:05, 64.20it/s]
+[1ALoading LoRA weights:  67%|██████▋   | 704/1052 [00:10<00:05, 67.65it/s]
+[1ALoading LoRA weights:  68%|██████▊   | 714/1052 [00:10<00:05, 65.51it/s]
+[1ALoading LoRA weights:  69%|██████▊   | 721/1052 [00:10<00:05, 65.19it/s]
+[1ALoading LoRA weights:  69%|██████▉   | 730/1052 [00:10<00:04, 67.59it/s]
+[1ALoading LoRA weights:  70%|███████   | 740/1052 [00:11<00:04, 64.19it/s]
+[1ALoading LoRA weights:  71%|███████   | 747/1052 [00:11<00:04, 64.41it/s]
+[1ALoading LoRA weights:  72%|███████▏  | 756/1052 [00:11<00:04, 67.66it/s]
+[1ALoading LoRA weights:  73%|███████▎  | 766/1052 [00:11<00:04, 66.11it/s]
+[1ALoading LoRA weights:  73%|███████▎  | 773/1052 [00:11<00:04, 66.88it/s]
+[1ALoading LoRA weights:  74%|███████▍  | 782/1052 [00:11<00:03, 70.17it/s]
+[1ALoading LoRA weights:  75%|███████▌  | 792/1052 [00:11<00:03, 65.10it/s]
+[1ALoading LoRA weights:  76%|███████▌  | 799/1052 [00:12<00:03, 64.04it/s]
+[1ALoading LoRA weights:  77%|███████▋  | 808/1052 [00:12<00:03, 68.23it/s]
+[1ALoading LoRA weights:  78%|███████▊  | 818/1052 [00:12<00:03, 65.86it/s]
+[1ALoading LoRA weights:  78%|███████▊  | 825/1052 [00:12<00:03, 66.73it/s]
+[1ALoading LoRA weights:  79%|███████▉  | 834/1052 [00:12<00:03, 71.65it/s]
+[1ALoading LoRA weights:  80%|████████  | 844/1052 [00:12<00:02, 70.00it/s]
+[1ALoading LoRA weights:  81%|████████  | 854/1052 [00:12<00:02, 73.76it/s]
+[1ALoading LoRA weights:  82%|████████▏ | 864/1052 [00:12<00:02, 79.23it/s]
+[1ALoading LoRA weights:  83%|████████▎ | 873/1052 [00:13<00:02, 66.23it/s]
+[1ALoading LoRA weights:  84%|████████▍ | 884/1052 [00:13<00:02, 75.27it/s]
+[1ALoading LoRA weights:  85%|████████▍ | 894/1052 [00:13<00:01, 79.84it/s]
+[1ALoading LoRA weights:  86%|████████▌ | 903/1052 [00:13<00:02, 71.14it/s]
+[1ALoading LoRA weights:  87%|████████▋ | 912/1052 [00:13<00:01, 74.64it/s]
+[1ALoading LoRA weights:  88%|████████▊ | 922/1052 [00:13<00:01, 72.30it/s]
+[1ALoading LoRA weights:  89%|████████▊ | 932/1052 [00:13<00:01, 75.00it/s]
+[1ALoading LoRA weights:  90%|████████▉ | 942/1052 [00:13<00:01, 79.99it/s]
+[1ALoading LoRA weights:  90%|█████████ | 951/1052 [00:14<00:01, 66.99it/s]
+[1ALoading LoRA weights:  91%|█████████▏| 962/1052 [00:14<00:01, 75.73it/s]
+[1ALoading LoRA weights:  92%|█████████▏| 972/1052 [00:14<00:00, 80.48it/s]
+[1ALoading LoRA weights:  93%|█████████▎| 981/1052 [00:14<00:00, 71.12it/s]
+[1ALoading LoRA weights:  94%|█████████▍| 990/1052 [00:14<00:00, 74.48it/s]
+[1ALoading LoRA weights:  95%|█████████▌| 1000/1052 [00:14<00:00, 72.32it/s]
+[1ALoading LoRA weights:  96%|█████████▌| 1010/1052 [00:14<00:00, 75.21it/s]
+[1ALoading LoRA weights:  97%|█████████▋| 1020/1052 [00:14<00:00, 79.83it/s]
+[1ALoading LoRA weights:  98%|█████████▊| 1029/1052 [00:15<00:00, 66.82it/s]
+[1ALoading LoRA weights:  99%|█████████▉| 1040/1052 [00:15<00:00, 75.67it/s]
+[1ALoading LoRA weights: 100%|██████████| 1052/1052 [00:15<00:00, 68.40it/s]
+[32m09:45:42[0m | [36m        wan_lora:102[0m | [1m    INFO[0m | [1mApplied 1052 LoRA weight adjustments[0m
+[32m09:45:42[0m | [36m        wan_lora:49[0m | [1m    INFO[0m | [1mApplied LoRA: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 with alpha=1.0[0m
+[2026-12-30 09:45:43,756] INFO: Generating video ...
 ('/tmp/in/job1/presenter.png', '/tmp/in/job1/voice.wav')
 No conversion needed.
-
-[1A  0%|          | 0/6 [00:00<?, ?it/s]
-[1A 17%|█▋        | 1/6 [00:13<01:08, 13.79s/it]
-[1A 33%|███▎      | 2/6 [00:25<00:50, 12.57s/it]
-[1A 50%|█████     | 3/6 [00:37<00:36, 12.31s/it]
-[1A 67%|██████▋   | 4/6 [00:49<00:24, 12.10s/it]
-[1A 83%|████████▎ | 5/6 [01:01<00:11, 11.99s/it]
-[1A100%|██████████| 6/6 [01:12<00:00, 11.91s/it]100%|██████████| 6/6 [01:12<00:00, 12.14s/it]
-
-[1A  0%|          | 0/6 [00:00<?, ?it/s]
-[1A 17%|█▋        | 1/6 [00:11<00:58, 11.75s/it]
-[1A 33%|███▎      | 2/6 [00:23<00:47, 11.75s/it]
-[1A 50%|█████     | 3/6 [00:35<00:35, 11.76s/it]
-[1A 67%|██████▋   | 4/6 [00:47<00:23, 11.76s/it]
-[1A 83%|████████▎ | 5/6 [00:58<00:11, 11.78s/it]
-[1A100%|██████████| 6/6 [01:10<00:00, 11.78s/it]100%|██████████| 6/6 [01:10<00:00, 11.77s/it]
-
-[1ASaving video:   0%|          | 0/108 [00:00<?, ?it/s]
-[1ASaving video:   1%|          | 1/108 [00:00<00:26,  3.97it/s]
-[1ASaving video:  18%|█▊        | 19/108 [00:00<00:01, 67.48it/s]
-[1ASaving video:  42%|████▏     | 45/108 [00:00<00:00, 132.59it/s]
-[1ASaving video:  68%|██████▊   | 73/108 [00:00<00:00, 178.87it/s]
-[1ASaving video:  94%|█████████▎| 101/108 [00:00<00:00, 209.99it/s]
-[1ASaving video: 100%|██████████| 108/108 [00:00<00:00, 157.78it/s]
-ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
-  built with gcc 14 (Debian 14.2.0-19)
-  configuration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      59. 39.100 / 59. 39.100
-  libavcodec     61. 19.101 / 61. 19.101
-  libavformat    61.  7.103 / 61.  7.103
-  libavdevice    61.  3.100 / 61.  3.100
-  libavfilter    10.  5.100 / 10.  5.100
-  libswscale      8.  3.100 /  8.  3.100
-  libswresample   5.  3.100 /  5.  3.100
-  libpostproc    58.  3.100 / 58.  3.100
-[aist#0:0/pcm_s16le @ 0x56048af4f2c0] Guessed Channel Layout: mono
-Input #0, wav, from 'save_audio/presenter/sum_all.wav':
-  Duration: 00:00:04.33, bitrate: 256 kb/s
-  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 16000 Hz, mono, s16, 256 kb/s
-Stream mapping:
-  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))
-Press [q] to stop, [?] for help
-Output #0, wav, to '/tmp/out/job1-cropaudio.wav':
-  Metadata:
-    ISFT            : Lavf61.7.103
-  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 16000 Hz, mono, s16, 256 kb/s
-      Metadata:
-        encoder         : Lavc61.19.101 pcm_s16le
-[out#0/wav @ 0x56048af4f480] video:0KiB audio:135KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.056424%
-size=     135KiB time=00:00:04.32 bitrate= 256.1kbits/s speed= 877x    
-ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
-  built with gcc 14 (Debian 14.2.0-19)
-  configuration: --prefix=/usr --extra-version=0+deb13u1 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libcaca --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
-  libavutil      59. 39.100 / 59. 39.100
-  libavcodec     61. 19.101 / 61. 19.101
-  libavformat    61.  7.103 / 61.  7.103
-  libavdevice    61.  3.100 / 61.  3.100
-  libavfilter    10.  5.100 / 10.  5.100
-  libswscale      8.  3.100 /  8.  3.100
-  libswresample   5.  3.100 /  5.  3.100
-  libpostproc    58.  3.100 / 58.  3.100
-Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/tmp/out/job1-temp.mp4':
-  Metadata:
-    major_brand     : isom
-    minor_version   : 512
-    compatible_brands: isomiso2avc1mp41
-    encoder         : Lavf63.1.102
-  Duration: 00:00:04.32, start: 0.000000, bitrate: 703 kb/s
-  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 704x576, 699 kb/s, 25 fps, 25 tbr, 12800 tbn (default)
-      Metadata:
-        handler_name    : VideoHandler
-        vendor_id       : [0][0][0][0]
-        encoder         : Lavc63.1.102 libx264
-[aist#1:0/pcm_s16le @ 0x5601be51d140] Guessed Channel Layout: mono
-Input #1, wav, from '/tmp/out/job1-cropaudio.wav':
-  Metadata:
-    encoder         : Lavf61.7.103
-  Duration: 00:00:04.32, bitrate: 256 kb/s
-  Stream #1:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 16000 Hz, mono, s16, 256 kb/s
-Stream mapping:
-  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))
-  Stream #1:0 -> #0:1 (pcm_s16le (native) -> aac (native))
-Press [q] to stop, [?] for help
-[libx264 @ 0x5601be4ec040] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2
-[libx264 @ 0x5601be4ec040] profile High, level 3.0, 4:2:0, 8-bit
-[libx264 @ 0x5601be4ec040] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=18 lookahead_threads=3 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=23.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
-Output #0, mp4, to '/tmp/out/job1.mp4':
-  Metadata:
-    major_brand     : isom
-    minor_version   : 512
-    compatible_brands: isomiso2avc1mp41
-    encoder         : Lavf61.7.103
-  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 704x576, q=2-31, 25 fps, 12800 tbn (default)
-      Metadata:
-        handler_name    : VideoHandler
-        vendor_id       : [0][0][0][0]
-        encoder         : Lavc61.19.101 libx264
-      Side data:
-        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
-  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 16000 Hz, mono, fltp, 69 kb/s
-      Metadata:
-        encoder         : Lavc61.19.101 aac
-[out#0/mp4 @ 0x5601be51d380] video:410KiB audio:36KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.917618%
-frame=  108 fps=0.0 q=-1.0 Lsize=     451KiB time=00:00:04.24 bitrate= 870.5kbits/s speed=  13x    
-[libx264 @ 0x5601be4ec040] frame I:1     Avg QP:22.57  size: 25351
-[libx264 @ 0x5601be4ec040] frame P:31    Avg QP:22.54  size:  8717
-[libx264 @ 0x5601be4ec040] frame B:76    Avg QP:28.05  size:  1630
-[libx264 @ 0x5601be4ec040] consecutive B-frames:  1.9% 13.0%  0.0% 85.2%
-[libx264 @ 0x5601be4ec040] mb I  I16..4: 10.7% 72.7% 16.6%
-[libx264 @ 0x5601be4ec040] mb P  I16..4:  0.8%  5.3%  1.1%  P16..4: 36.6% 15.7%  6.8%  0.0%  0.0%    skip:33.6%
-[libx264 @ 0x5601be4ec040] mb B  I16..4:  0.1%  0.4%  0.1%  B16..8: 32.6%  4.0%  0.6%  direct: 0.8%  skip:61.6%  L0:37.0% L1:56.5% BI: 6.5%
-[libx264 @ 0x5601be4ec040] 8x8 transform intra:73.4% inter:77.2%
-[libx264 @ 0x5601be4ec040] coded y,uvDC,uvAC intra: 68.5% 70.3% 23.3% inter: 10.6% 8.7% 0.1%
-[libx264 @ 0x5601be4ec040] i16 v,h,dc,p: 49% 12% 10% 29%
-[libx264 @ 0x5601be4ec040] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 23% 15% 16%  5%  8% 10%  8%  8%  7%
-[libx264 @ 0x5601be4ec040] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 21% 14% 10%  5% 13% 15% 10%  6%  5%
-[libx264 @ 0x5601be4ec040] i8c dc,h,v,p: 44% 20% 24% 12%
-[libx264 @ 0x5601be4ec040] Weighted P-Frames: Y:0.0% UV:0.0%
-[libx264 @ 0x5601be4ec040] ref P L0: 61.1% 20.2% 13.7%  5.1%
-[libx264 @ 0x5601be4ec040] ref B L0: 90.9%  7.3%  1.8%
-[libx264 @ 0x5601be4ec040] ref B L1: 97.9%  2.1%
-[libx264 @ 0x5601be4ec040] kb/s:776.84
-[aac @ 0x5601bf2db380] Qavg: 42193.371
-[2026-12-28 12:16:25,415] INFO: Saving generated video to /tmp/out/job1.mp4
-[2026-12-28 12:16:25,416] INFO: Finished.
-job1: rendered in 399s
+Traceback (most recent call last):
+  File "/root/it/generate_infinitetalk.py", line 663, in <module>
+    generate(args)
+  File "/root/it/generate_infinitetalk.py", line 628, in generate
+    video = wan_i2v.generate_infinitetalk(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/it/wan/multitalk.py", line 482, in generate_infinitetalk
+    assert len(full_audio_embs) == HUMAN_NUMBER, f"Aduio file not exists or length not satisfies frame nums."
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Aduio file not exists or length not satisfies frame nums.
+job1: FAILED CalledProcessError: Command 'timeout 1200 python generate_infinitetalk.py --ckpt_dir /weights/Wan2.1-I2V-14B-480P --wav2vec_dir /weights/chinese-wav2vec2-base --infinitetalk_dir /weights/InfiniteTalk/single/infinitetalk.safetensors --input_json /tmp/in/job1/job.json --size infinitetalk-480 --mode streaming --motion_frame 9 --offload_model False --lora_dir /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors --lora_scale 1.0 --sample_steps 6 --sample_shift 2 --sample_text_guide_scale 1.0 --sample_audio_guide_scale 2.0 --save_file /tmp/out/job1' returned non-zero exit status 1.
 $ ffmpeg -y -loglevel error -i /tmp/in/job2/voice.in -ac 1 -ar 16000 /tmp/in/job2/voice.wav
 $ timeout 1200 python generate_infinitetalk.py --ckpt_dir /weights/Wan2.1-I2V-14B-480P --wav2vec_dir /weights/chinese-wav2vec2-base --infinitetalk_dir /weights/InfiniteTalk/single/infinitetalk.safetensors --input_json /tmp/in/job2/job.json --size infinitetalk-480 --mode streaming --motion_frame 9 --offload_model False --lora_dir /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors --lora_scale 1.0 --sample_steps 6 --sample_shift 2 --sample_text_guide_scale 1.0 --sample_audio_guide_scale 2.0 --save_file /tmp/out/job2
-[2026-12-28 12:16:36,358] INFO: Generation job args: Namespace(task='infinitetalk-14B', size='infinitetalk-480', frame_num=81, max_frame_num=1000, ckpt_dir='/weights/Wan2.1-I2V-14B-480P', infinitetalk_dir='/weights/InfiniteTalk/single/infinitetalk.safetensors', quant_dir=None, wav2vec_dir='/weights/chinese-wav2vec2-base', dit_path=None, lora_dir=['/weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors'], lora_scale=[1.0], offload_model=False, ulysses_size=1, ring_size=1, t5_fsdp=False, t5_cpu=False, dit_fsdp=False, save_file='/tmp/out/job2', audio_save_dir='save_audio', base_seed=42, input_json='/tmp/in/job2/job.json', motion_frame=9, mode='streaming', sample_steps=6, sample_shift=2.0, sample_text_guide_scale=1.0, sample_audio_guide_scale=2.0, num_persistent_param_in_dit=None, audio_mode='localfile', use_teacache=False, teacache_thresh=0.2, use_apg=False, apg_momentum=-0.75, apg_norm_threshold=55, color_correction_strength=1.0, scene_seg=False, quant=None)
-[2026-12-28 12:16:36,358] INFO: Generation model config: {'__name__': 'Config: Wan MultiTalk AI2V 14B', 't5_model': 'umt5_xxl', 't5_dtype': torch.bfloat16, 'text_len': 512, 'param_dtype': torch.bfloat16, 'num_train_timesteps': 1000, 'sample_fps': 16, 'sample_neg_prompt': 'bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards', 't5_checkpoint': 'models_t5_umt5-xxl-enc-bf16.pth', 't5_tokenizer': 'google/umt5-xxl', 'clip_model': 'clip_xlm_roberta_vit_h_14', 'clip_dtype': torch.float16, 'clip_checkpoint': 'models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth', 'clip_tokenizer': 'xlm-roberta-large', 'vae_checkpoint': 'Wan2.1_VAE.pth', 'vae_stride': (4, 8, 8), 'patch_size': (1, 2, 2), 'dim': 5120, 'ffn_dim': 13824, 'freq_dim': 256, 'num_heads': 40, 'num_layers': 40, 'window_size': (-1, -1), 'qk_norm': True, 'cross_attn_norm': True, 'eps': 1e-06}
-[2026-12-28 12:16:36,358] INFO: Creating infinitetalk pipeline.
-[2026-12-28 12:16:36,358] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_t5_umt5-xxl-enc-bf16.pth
-[2026-12-28 12:17:25,855] INFO: loading /weights/Wan2.1-I2V-14B-480P/Wan2.1_VAE.pth
-[2026-12-28 12:17:26,211] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
-[2026-12-28 12:17:28,926] INFO: Creating WanModel from /weights/Wan2.1-I2V-14B-480P
-[32m12:19:39[0m | [36m        wan_lora:29[0m | [1m    INFO[0m | [1mRegistered LoRA metadata for: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 from /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors[0m
+[2026-12-30 09:45:53,293] INFO: Generation job args: Namespace(task='infinitetalk-14B', size='infinitetalk-480', frame_num=81, max_frame_num=1000, ckpt_dir='/weights/Wan2.1-I2V-14B-480P', infinitetalk_dir='/weights/InfiniteTalk/single/infinitetalk.safetensors', quant_dir=None, wav2vec_dir='/weights/chinese-wav2vec2-base', dit_path=None, lora_dir=['/weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors'], lora_scale=[1.0], offload_model=False, ulysses_size=1, ring_size=1, t5_fsdp=False, t5_cpu=False, dit_fsdp=False, save_file='/tmp/out/job2', audio_save_dir='save_audio', base_seed=42, input_json='/tmp/in/job2/job.json', motion_frame=9, mode='streaming', sample_steps=6, sample_shift=2.0, sample_text_guide_scale=1.0, sample_audio_guide_scale=2.0, num_persistent_param_in_dit=None, audio_mode='localfile', use_teacache=False, teacache_thresh=0.2, use_apg=False, apg_momentum=-0.75, apg_norm_threshold=55, color_correction_strength=1.0, scene_seg=False, quant=None)
+[2026-12-30 09:45:53,294] INFO: Generation model config: {'__name__': 'Config: Wan MultiTalk AI2V 14B', 't5_model': 'umt5_xxl', 't5_dtype': torch.bfloat16, 'text_len': 512, 'param_dtype': torch.bfloat16, 'num_train_timesteps': 1000, 'sample_fps': 16, 'sample_neg_prompt': 'bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards', 't5_checkpoint': 'models_t5_umt5-xxl-enc-bf16.pth', 't5_tokenizer': 'google/umt5-xxl', 'clip_model': 'clip_xlm_roberta_vit_h_14', 'clip_dtype': torch.float16, 'clip_checkpoint': 'models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth', 'clip_tokenizer': 'xlm-roberta-large', 'vae_checkpoint': 'Wan2.1_VAE.pth', 'vae_stride': (4, 8, 8), 'patch_size': (1, 2, 2), 'dim': 5120, 'ffn_dim': 13824, 'freq_dim': 256, 'num_heads': 40, 'num_layers': 40, 'window_size': (-1, -1), 'qk_norm': True, 'cross_attn_norm': True, 'eps': 1e-06}
+[2026-12-30 09:45:53,294] INFO: Creating infinitetalk pipeline.
+[2026-12-30 09:45:53,294] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_t5_umt5-xxl-enc-bf16.pth
+[2026-12-30 09:46:50,253] INFO: loading /weights/Wan2.1-I2V-14B-480P/Wan2.1_VAE.pth
+[2026-12-30 09:46:50,620] INFO: loading /weights/Wan2.1-I2V-14B-480P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
+[2026-12-30 09:46:53,963] INFO: Creating WanModel from /weights/Wan2.1-I2V-14B-480P
+[32m09:48:59[0m | [36m        wan_lora:29[0m | [1m    INFO[0m | [1mRegistered LoRA metadata for: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 from /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors[0m
 
 [1ALoading LoRA weights:   0%|          | 0/1052 [00:00<?, ?it/s]
-[1ALoading LoRA weights:   1%|          | 6/1052 [00:00<00:24, 42.08it/s]
-[1ALoading LoRA weights:   1%|          | 12/1052 [00:00<00:32, 32.22it/s]
-[1ALoading LoRA weights:   2%|▏         | 16/1052 [00:00<00:55, 18.63it/s]
-[1ALoading LoRA weights:   2%|▏         | 24/1052 [00:00<00:36, 28.45it/s]
-[1ALoading LoRA weights:   3%|▎         | 32/1052 [00:01<00:28, 36.22it/s]
-[1ALoading LoRA weights:   4%|▎         | 38/1052 [00:01<00:30, 33.10it/s]
-[1ALoading LoRA weights:   4%|▍         | 42/1052 [00:01<00:45, 22.31it/s]
-[1ALoading LoRA weights:   5%|▍         | 50/1052 [00:01<00:34, 29.47it/s]
-[1ALoading LoRA weights:   6%|▌         | 58/1052 [00:01<00:27, 35.84it/s]
-[1ALoading LoRA weights:   6%|▌         | 64/1052 [00:02<00:29, 33.14it/s]
-[1ALoading LoRA weights:   6%|▋         | 68/1052 [00:02<00:43, 22.87it/s]
-[1ALoading LoRA weights:   7%|▋         | 76/1052 [00:02<00:32, 29.62it/s]
-[1ALoading LoRA weights:   8%|▊         | 84/1052 [00:02<00:27, 35.79it/s]
-[1ALoading LoRA weights:   9%|▊         | 90/1052 [00:02<00:29, 33.06it/s]
-[1ALoading LoRA weights:   9%|▉         | 94/1052 [00:03<00:41, 22.95it/s]
-[1ALoading LoRA weights:  10%|▉         | 102/1052 [00:03<00:32, 29.61it/s]
-[1ALoading LoRA weights:  10%|█         | 110/1052 [00:03<00:26, 35.69it/s]
-[1ALoading LoRA weights:  11%|█         | 116/1052 [00:03<00:28, 33.16it/s]
-[1ALoading LoRA weights:  11%|█▏        | 120/1052 [00:04<00:40, 23.03it/s]
-[1ALoading LoRA weights:  12%|█▏        | 128/1052 [00:04<00:31, 29.63it/s]
-[1ALoading LoRA weights:  13%|█▎        | 136/1052 [00:04<00:25, 35.67it/s]
-[1ALoading LoRA weights:  13%|█▎        | 142/1052 [00:04<00:27, 33.13it/s]
-[1ALoading LoRA weights:  14%|█▍        | 146/1052 [00:05<00:39, 22.99it/s]
-[1ALoading LoRA weights:  15%|█▍        | 154/1052 [00:05<00:30, 29.62it/s]
-[1ALoading LoRA weights:  15%|█▌        | 162/1052 [00:05<00:24, 35.64it/s]
-[1ALoading LoRA weights:  16%|█▌        | 168/1052 [00:05<00:26, 33.17it/s]
-[1ALoading LoRA weights:  16%|█▋        | 172/1052 [00:05<00:38, 23.11it/s]
-[1ALoading LoRA weights:  17%|█▋        | 180/1052 [00:06<00:29, 29.74it/s]
-[1ALoading LoRA weights:  18%|█▊        | 188/1052 [00:06<00:24, 35.77it/s]
-[1ALoading LoRA weights:  18%|█▊        | 194/1052 [00:06<00:25, 33.19it/s]
-[1ALoading LoRA weights:  19%|█▉        | 198/1052 [00:06<00:36, 23.12it/s]
-[1ALoading LoRA weights:  20%|█▉        | 206/1052 [00:06<00:28, 29.75it/s]
-[1ALoading LoRA weights:  20%|██        | 214/1052 [00:07<00:23, 35.79it/s]
-[1ALoading LoRA weights:  21%|██        | 220/1052 [00:07<00:25, 33.19it/s]
-[1ALoading LoRA weights:  21%|██▏       | 224/1052 [00:07<00:35, 23.13it/s]
-[1ALoading LoRA weights:  22%|██▏       | 232/1052 [00:07<00:27, 29.73it/s]
-[1ALoading LoRA weights:  23%|██▎       | 240/1052 [00:07<00:22, 35.78it/s]
-[1ALoading LoRA weights:  23%|██▎       | 246/1052 [00:08<00:24, 33.17it/s]
-[1ALoading LoRA weights:  24%|██▍       | 250/1052 [00:08<00:34, 22.96it/s]
-[1ALoading LoRA weights:  25%|██▍       | 258/1052 [00:08<00:26, 29.57it/s]
-[1ALoading LoRA weights:  25%|██▌       | 266/1052 [00:08<00:22, 35.61it/s]
-[1ALoading LoRA weights:  26%|██▌       | 272/1052 [00:09<00:23, 33.11it/s]
-[1ALoading LoRA weights:  26%|██▌       | 276/1052 [00:09<00:33, 22.89it/s]
-[1ALoading LoRA weights:  27%|██▋       | 284/1052 [00:09<00:26, 29.50it/s]
-[1ALoading LoRA weights:  28%|██▊       | 292/1052 [00:09<00:21, 35.52it/s]
-[1ALoading LoRA weights:  28%|██▊       | 298/1052 [00:09<00:22, 33.03it/s]
-[1ALoading LoRA weights:  29%|██▊       | 302/1052 [00:10<00:32, 23.00it/s]
-[1ALoading LoRA weights:  29%|██▉       | 310/1052 [00:10<00:25, 29.61it/s]
-[1ALoading LoRA weights:  30%|███       | 318/1052 [00:10<00:20, 35.60it/s]
-[1ALoading LoRA weights:  31%|███       | 324/1052 [00:10<00:22, 32.95it/s]
-[1ALoading LoRA weights:  31%|███       | 328/1052 [00:11<00:31, 22.97it/s]
-[1ALoading LoRA weights:  32%|███▏      | 336/1052 [00:11<00:24, 29.48it/s]
-[1ALoading LoRA weights:  33%|███▎      | 344/1052 [00:11<00:19, 35.50it/s]
-[1ALoading LoRA weights:  33%|███▎      | 350/1052 [00:11<00:21, 33.01it/s]
-[1ALoading LoRA weights:  34%|███▎      | 354/1052 [00:12<00:30, 22.92it/s]
-[1ALoading LoRA weights:  34%|███▍      | 362/1052 [00:12<00:23, 29.51it/s]
-[1ALoading LoRA weights:  35%|███▌      | 370/1052 [00:12<00:19, 35.52it/s]
-[1ALoading LoRA weights:  36%|███▌      | 376/1052 [00:12<00:20, 33.06it/s]
-[1ALoading LoRA weights:  36%|███▌      | 380/1052 [00:12<00:29, 22.97it/s]
-[1ALoading LoRA weights:  37%|███▋      | 388/1052 [00:13<00:22, 29.58it/s]
-[1ALoading LoRA weights:  38%|███▊      | 396/1052 [00:13<00:18, 35.62it/s]
-[1ALoading LoRA weights:  38%|███▊      | 402/1052 [00:13<00:19, 33.08it/s]
-[1ALoading LoRA weights:  39%|███▊      | 406/1052 [00:13<00:28, 23.00it/s]
-[1ALoading LoRA weights:  39%|███▉      | 414/1052 [00:13<00:21, 29.57it/s]
-[1ALoading LoRA weights:  40%|████      | 422/1052 [00:14<00:17, 35.61it/s]
-[1ALoading LoRA weights:  41%|████      | 428/1052 [00:14<00:18, 33.09it/s]
-[1ALoading LoRA weights:  41%|████      | 432/1052 [00:14<00:27, 22.94it/s]
-[1ALoading LoRA weights:  42%|████▏     | 440/1052 [00:14<00:20, 29.50it/s]
-[1ALoading LoRA weights:  43%|████▎     | 448/1052 [00:14<00:17, 35.52it/s]
-[1ALoading LoRA weights:  43%|████▎     | 454/1052 [00:15<00:18, 33.03it/s]
-[1ALoading LoRA weights:  44%|████▎     | 458/1052 [00:15<00:25, 23.03it/s]
-[1ALoading LoRA weights:  44%|████▍     | 466/1052 [00:15<00:19, 29.64it/s]
-[1ALoading LoRA weights:  45%|████▌     | 474/1052 [00:15<00:16, 35.65it/s]
-[1ALoading LoRA weights:  46%|████▌     | 480/1052 [00:16<00:17, 33.07it/s]
-[1ALoading LoRA weights:  46%|████▌     | 484/1052 [00:16<00:24, 23.03it/s]
-[1ALoading LoRA weights:  47%|████▋     | 492/1052 [00:16<00:18, 29.63it/s]
-[1ALoading LoRA weights:  48%|████▊     | 500/1052 [00:16<00:15, 35.71it/s]
-[1ALoading LoRA weights:  48%|████▊     | 506/1052 [00:16<00:16, 33.08it/s]
-[1ALoading LoRA weights:  48%|████▊     | 510/1052 [00:17<00:23, 23.02it/s]
-[1ALoading LoRA weights:  49%|████▉     | 518/1052 [00:17<00:18, 29.63it/s]
-[1ALoading LoRA weights:  50%|█████     | 526/1052 [00:17<00:14, 35.64it/s]
-[1ALoading LoRA weights:  51%|█████     | 532/1052 [00:17<00:15, 33.05it/s]
-[1ALoading LoRA weights:  51%|█████     | 536/1052 [00:18<00:22, 22.95it/s]
-[1ALoading LoRA weights:  52%|█████▏    | 544/1052 [00:18<00:17, 29.52it/s]
-[1ALoading LoRA weights:  52%|█████▏    | 552/1052 [00:18<00:14, 35.59it/s]
-[1ALoading LoRA weights:  53%|█████▎    | 558/1052 [00:18<00:14, 33.09it/s]
-[1ALoading LoRA weights:  53%|█████▎    | 562/1052 [00:19<00:21, 22.95it/s]
-[1ALoading LoRA weights:  54%|█████▍    | 570/1052 [00:19<00:16, 29.55it/s]
-[1ALoading LoRA weights:  55%|█████▍    | 578/1052 [00:19<00:13, 35.56it/s]
-[1ALoading LoRA weights:  56%|█████▌    | 584/1052 [00:19<00:14, 33.06it/s]
-[1ALoading LoRA weights:  56%|█████▌    | 588/1052 [00:19<00:20, 23.10it/s]
-[1ALoading LoRA weights:  57%|█████▋    | 596/1052 [00:20<00:15, 29.70it/s]
-[1ALoading LoRA weights:  57%|█████▋    | 604/1052 [00:20<00:12, 35.64it/s]
-[1ALoading LoRA weights:  58%|█████▊    | 610/1052 [00:20<00:13, 33.00it/s]
-[1ALoading LoRA weights:  58%|█████▊    | 614/1052 [00:20<00:19, 22.92it/s]
-[1ALoading LoRA weights:  59%|█████▉    | 622/1052 [00:20<00:14, 29.42it/s]
-[1ALoading LoRA weights:  60%|█████▉    | 630/1052 [00:21<00:11, 35.41it/s]
-[1ALoading LoRA weights:  60%|██████    | 636/1052 [00:21<00:12, 32.95it/s]
-[1ALoading LoRA weights:  61%|██████    | 640/1052 [00:21<00:17, 23.05it/s]
-[1ALoading LoRA weights:  62%|██████▏   | 648/1052 [00:21<00:13, 29.60it/s]
-[1ALoading LoRA weights:  62%|██████▏   | 656/1052 [00:21<00:11, 35.58it/s]
-[1ALoading LoRA weights:  63%|██████▎   | 662/1052 [00:22<00:11, 33.06it/s]
-[1ALoading LoRA weights:  63%|██████▎   | 666/1052 [00:22<00:16, 23.06it/s]
-[1ALoading LoRA weights:  64%|██████▍   | 674/1052 [00:22<00:12, 29.61it/s]
-[1ALoading LoRA weights:  65%|██████▍   | 682/1052 [00:22<00:10, 35.65it/s]
-[1ALoading LoRA weights:  65%|██████▌   | 688/1052 [00:23<00:11, 33.06it/s]
-[1ALoading LoRA weights:  66%|██████▌   | 692/1052 [00:23<00:15, 23.03it/s]
-[1ALoading LoRA weights:  67%|██████▋   | 700/1052 [00:23<00:11, 29.62it/s]
-[1ALoading LoRA weights:  67%|██████▋   | 708/1052 [00:23<00:09, 35.49it/s]
-[1ALoading LoRA weights:  68%|██████▊   | 714/1052 [00:23<00:10, 32.95it/s]
-[1ALoading LoRA weights:  68%|██████▊   | 718/1052 [00:24<00:14, 23.01it/s]
-[1ALoading LoRA weights:  69%|██████▉   | 726/1052 [00:24<00:11, 29.60it/s]
-[1ALoading LoRA weights:  70%|██████▉   | 734/1052 [00:24<00:08, 35.62it/s]
-[1ALoading LoRA weights:  70%|███████   | 740/1052 [00:24<00:09, 33.02it/s]
-[1ALoading LoRA weights:  71%|███████   | 744/1052 [00:25<00:13, 23.05it/s]
-[1ALoading LoRA weights:  71%|███████▏  | 752/1052 [00:25<00:10, 29.65it/s]
-[1ALoading LoRA weights:  72%|███████▏  | 760/1052 [00:25<00:08, 35.65it/s]
-[1ALoading LoRA weights:  73%|███████▎  | 766/1052 [00:25<00:08, 33.09it/s]
-[1ALoading LoRA weights:  73%|███████▎  | 770/1052 [00:26<00:12, 22.81it/s]
-[1ALoading LoRA weights:  74%|███████▍  | 778/1052 [00:26<00:09, 29.40it/s]
-[1ALoading LoRA weights:  75%|███████▍  | 786/1052 [00:26<00:07, 35.43it/s]
-[1ALoading LoRA weights:  75%|███████▌  | 792/1052 [00:26<00:07, 32.97it/s]
-[1ALoading LoRA weights:  76%|███████▌  | 796/1052 [00:26<00:11, 22.91it/s]
-[1ALoading LoRA weights:  76%|███████▋  | 804/1052 [00:27<00:08, 29.50it/s]
-[1ALoading LoRA weights:  77%|███████▋  | 812/1052 [00:27<00:06, 35.55it/s]
-[1ALoading LoRA weights:  78%|███████▊  | 818/1052 [00:27<00:07, 33.01it/s]
-[1ALoading LoRA weights:  78%|███████▊  | 822/1052 [00:27<00:10, 22.85it/s]
-[1ALoading LoRA weights:  79%|███████▉  | 830/1052 [00:27<00:07, 29.44it/s]
-[1ALoading LoRA weights:  80%|███████▉  | 838/1052 [00:28<00:06, 35.50it/s]
-[1ALoading LoRA weights:  80%|████████  | 844/1052 [00:28<00:06, 32.97it/s]
-[1ALoading LoRA weights:  81%|████████  | 848/1052 [00:28<00:08, 22.98it/s]
-[1ALoading LoRA weights:  81%|████████▏ | 856/1052 [00:28<00:06, 29.57it/s]
-[1ALoading LoRA weights:  82%|████████▏ | 864/1052 [00:28<00:05, 35.60it/s]
-[1ALoading LoRA weights:  83%|████████▎ | 870/1052 [00:29<00:05, 33.11it/s]
-[1ALoading LoRA weights:  83%|████████▎ | 874/1052 [00:29<00:07, 23.08it/s]
-[1ALoading LoRA weights:  84%|████████▍ | 882/1052 [00:29<00:05, 29.62it/s]
-[1ALoading LoRA weights:  85%|████████▍ | 890/1052 [00:29<00:04, 35.52it/s]
-[1ALoading LoRA weights:  85%|████████▌ | 896/1052 [00:30<00:04, 32.87it/s]
-[1ALoading LoRA weights:  86%|████████▌ | 900/1052 [00:30<00:06, 22.98it/s]
-[1ALoading LoRA weights:  86%|████████▋ | 908/1052 [00:30<00:04, 29.48it/s]
-[1ALoading LoRA weights:  87%|████████▋ | 916/1052 [00:30<00:03, 35.33it/s]
-[1ALoading LoRA weights:  88%|████████▊ | 922/1052 [00:30<00:03, 32.76it/s]
-[1ALoading LoRA weights:  88%|████████▊ | 926/1052 [00:31<00:05, 22.92it/s]
-[1ALoading LoRA weights:  89%|████████▉ | 934/1052 [00:31<00:04, 29.49it/s]
-[1ALoading LoRA weights:  90%|████████▉ | 942/1052 [00:31<00:03, 35.23it/s]
-[1ALoading LoRA weights:  90%|█████████ | 948/1052 [00:31<00:03, 32.68it/s]
-[1ALoading LoRA weights:  90%|█████████ | 952/1052 [00:32<00:04, 22.95it/s]
-[1ALoading LoRA weights:  91%|█████████▏| 960/1052 [00:32<00:03, 29.44it/s]
-[1ALoading LoRA weights:  92%|█████████▏| 968/1052 [00:32<00:02, 35.31it/s]
-[1ALoading LoRA weights:  93%|█████████▎| 974/1052 [00:32<00:02, 32.73it/s]
-[1ALoading LoRA weights:  93%|█████████▎| 978/1052 [00:33<00:03, 22.91it/s]
-[1ALoading LoRA weights:  94%|█████████▎| 986/1052 [00:33<00:02, 29.45it/s]
-[1ALoading LoRA weights:  94%|█████████▍| 994/1052 [00:33<00:01, 35.34it/s]
-[1ALoading LoRA weights:  95%|█████████▌| 1000/1052 [00:33<00:01, 32.61it/s]
-[1ALoading LoRA weights:  95%|█████████▌| 1004/1052 [00:33<00:02, 22.82it/s]
-[1ALoading LoRA weights:  96%|█████████▌| 1012/1052 [00:34<00:01, 29.29it/s]
-[1ALoading LoRA weights:  97%|█████████▋| 1020/1052 [00:34<00:00, 35.15it/s]
-[1ALoading LoRA weights:  98%|█████████▊| 1026/1052 [00:34<00:00, 32.65it/s]
-[1ALoading LoRA weights:  98%|█████████▊| 1030/1052 [00:34<00:00, 22.95it/s]
-[1ALoading LoRA weights:  99%|█████████▊| 1038/1052 [00:34<00:00, 29.44it/s]
-[1ALoading LoRA weights:  99%|█████████▉| 1045/1052 [00:35<00:00, 32.76it/s]
-[1ALoading LoRA weights: 100%|█████████▉| 1049/1052 [00:35<00:00, 30.98it/s]Loading LoRA weights: 100%|██████████| 1052/1052 [00:35<00:00, 29.81it/s]
-[32m12:20:15[0m | [36m        wan_lora:102[0m | [1m    INFO[0m | [1mApplied 1052 LoRA weight adjustments[0m
-[32m12:20:15[0m | [36m        wan_lora:49[0m | [1m    INFO[0m | [1mApplied LoRA: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 with alpha=1.0[0m
-[2026-12-28 12:20:16,767] INFO: Generating video ...
+[1ALoading LoRA weights:   1%|          | 8/1052 [00:00<00:15, 66.38it/s]
+[1ALoading LoRA weights:   1%|▏         | 15/1052 [00:00<00:19, 53.47it/s]
+[1ALoading LoRA weights:   3%|▎         | 28/1052 [00:00<00:13, 77.47it/s]
+[1ALoading LoRA weights:   4%|▎         | 38/1052 [00:00<00:13, 76.12it/s]
+[1ALoading LoRA weights:   5%|▍         | 48/1052 [00:00<00:12, 80.97it/s]
+[1ALoading LoRA weights:   6%|▌         | 60/1052 [00:00<00:11, 88.01it/s]
+[1ALoading LoRA weights:   7%|▋         | 69/1052 [00:00<00:12, 77.51it/s]
+[1ALoading LoRA weights:   8%|▊         | 80/1052 [00:01<00:11, 82.23it/s]
+[1ALoading LoRA weights:   9%|▊         | 90/1052 [00:01<00:12, 79.64it/s]
+[1ALoading LoRA weights:  10%|▉         | 100/1052 [00:01<00:11, 82.57it/s]
+[1ALoading LoRA weights:  11%|█         | 112/1052 [00:01<00:10, 88.35it/s]
+[1ALoading LoRA weights:  12%|█▏        | 121/1052 [00:01<00:11, 78.25it/s]
+[1ALoading LoRA weights:  13%|█▎        | 132/1052 [00:01<00:11, 82.79it/s]
+[1ALoading LoRA weights:  13%|█▎        | 142/1052 [00:01<00:11, 80.09it/s]
+[1ALoading LoRA weights:  14%|█▍        | 152/1052 [00:01<00:10, 82.95it/s]
+[1ALoading LoRA weights:  16%|█▌        | 164/1052 [00:02<00:10, 87.68it/s]
+[1ALoading LoRA weights:  16%|█▋        | 173/1052 [00:02<00:11, 76.19it/s]
+[1ALoading LoRA weights:  17%|█▋        | 184/1052 [00:02<00:10, 79.89it/s]
+[1ALoading LoRA weights:  18%|█▊        | 194/1052 [00:02<00:11, 76.65it/s]
+[1ALoading LoRA weights:  19%|█▉        | 204/1052 [00:02<00:10, 78.91it/s]
+[1ALoading LoRA weights:  20%|██        | 215/1052 [00:02<00:09, 86.62it/s]
+[1ALoading LoRA weights:  21%|██▏       | 224/1052 [00:02<00:11, 71.66it/s]
+[1ALoading LoRA weights:  22%|██▏       | 234/1052 [00:02<00:10, 77.98it/s]
+[1ALoading LoRA weights:  23%|██▎       | 246/1052 [00:03<00:10, 75.69it/s]
+[1ALoading LoRA weights:  24%|██▍       | 256/1052 [00:03<00:10, 78.13it/s]
+[1ALoading LoRA weights:  25%|██▌       | 266/1052 [00:03<00:09, 83.33it/s]
+[1ALoading LoRA weights:  26%|██▌       | 275/1052 [00:03<00:11, 69.43it/s]
+[1ALoading LoRA weights:  27%|██▋       | 286/1052 [00:03<00:09, 78.74it/s]
+[1ALoading LoRA weights:  28%|██▊       | 296/1052 [00:03<00:09, 83.86it/s]
+[1ALoading LoRA weights:  29%|██▉       | 305/1052 [00:03<00:10, 73.68it/s]
+[1ALoading LoRA weights:  30%|███       | 318/1052 [00:04<00:08, 83.00it/s]
+[1ALoading LoRA weights:  31%|███       | 327/1052 [00:04<00:10, 71.34it/s]
+[1ALoading LoRA weights:  32%|███▏      | 340/1052 [00:04<00:08, 81.24it/s]
+[1ALoading LoRA weights:  33%|███▎      | 350/1052 [00:04<00:09, 77.63it/s]
+[1ALoading LoRA weights:  34%|███▍      | 360/1052 [00:04<00:08, 79.26it/s]
+[1ALoading LoRA weights:  35%|███▌      | 370/1052 [00:04<00:08, 83.97it/s]
+[1ALoading LoRA weights:  36%|███▌      | 379/1052 [00:04<00:09, 69.22it/s]
+[1ALoading LoRA weights:  37%|███▋      | 390/1052 [00:04<00:08, 78.33it/s]
+[1ALoading LoRA weights:  38%|███▊      | 400/1052 [00:05<00:07, 83.45it/s]
+[1ALoading LoRA weights:  39%|███▉      | 409/1052 [00:05<00:08, 73.22it/s]
+[1ALoading LoRA weights:  40%|███▉      | 418/1052 [00:05<00:08, 76.81it/s]
+[1ALoading LoRA weights:  41%|████      | 428/1052 [00:05<00:08, 74.34it/s]
+[1ALoading LoRA weights:  42%|████▏     | 438/1052 [00:05<00:07, 76.99it/s]
+[1ALoading LoRA weights:  43%|████▎     | 450/1052 [00:05<00:07, 83.46it/s]
+[1ALoading LoRA weights:  44%|████▎     | 459/1052 [00:05<00:07, 75.13it/s]
+[1ALoading LoRA weights:  45%|████▍     | 470/1052 [00:05<00:07, 80.05it/s]
+[1ALoading LoRA weights:  46%|████▌     | 480/1052 [00:06<00:07, 78.20it/s]
+[1ALoading LoRA weights:  47%|████▋     | 490/1052 [00:06<00:06, 81.05it/s]
+[1ALoading LoRA weights:  48%|████▊     | 502/1052 [00:06<00:06, 86.81it/s]
+[1ALoading LoRA weights:  49%|████▊     | 511/1052 [00:06<00:07, 77.17it/s]
+[1ALoading LoRA weights:  50%|████▉     | 522/1052 [00:06<00:06, 81.67it/s]
+[1ALoading LoRA weights:  51%|█████     | 532/1052 [00:06<00:06, 79.26it/s]
+[1ALoading LoRA weights:  52%|█████▏    | 542/1052 [00:06<00:06, 82.08it/s]
+[1ALoading LoRA weights:  53%|█████▎    | 554/1052 [00:06<00:05, 87.69it/s]
+[1ALoading LoRA weights:  54%|█████▎    | 563/1052 [00:07<00:06, 77.82it/s]
+[1ALoading LoRA weights:  55%|█████▍    | 574/1052 [00:07<00:05, 81.87it/s]
+[1ALoading LoRA weights:  56%|█████▌    | 584/1052 [00:07<00:05, 78.38it/s]
+[1ALoading LoRA weights:  56%|█████▋    | 594/1052 [00:07<00:05, 80.62it/s]
+[1ALoading LoRA weights:  58%|█████▊    | 606/1052 [00:07<00:05, 86.84it/s]
+[1ALoading LoRA weights:  58%|█████▊    | 615/1052 [00:07<00:05, 77.11it/s]
+[1ALoading LoRA weights:  60%|█████▉    | 626/1052 [00:07<00:05, 81.40it/s]
+[1ALoading LoRA weights:  60%|██████    | 636/1052 [00:08<00:05, 77.61it/s]
+[1ALoading LoRA weights:  61%|██████▏   | 646/1052 [00:08<00:05, 79.22it/s]
+[1ALoading LoRA weights:  62%|██████▏   | 656/1052 [00:08<00:04, 84.35it/s]
+[1ALoading LoRA weights:  63%|██████▎   | 665/1052 [00:08<00:05, 71.16it/s]
+[1ALoading LoRA weights:  64%|██████▍   | 678/1052 [00:08<00:04, 80.66it/s]
+[1ALoading LoRA weights:  65%|██████▌   | 688/1052 [00:08<00:04, 78.61it/s]
+[1ALoading LoRA weights:  66%|██████▋   | 698/1052 [00:08<00:04, 81.66it/s]
+[1ALoading LoRA weights:  67%|██████▋   | 710/1052 [00:08<00:03, 87.40it/s]
+[1ALoading LoRA weights:  68%|██████▊   | 719/1052 [00:09<00:04, 77.93it/s]
+[1ALoading LoRA weights:  69%|██████▉   | 730/1052 [00:09<00:03, 82.16it/s]
+[1ALoading LoRA weights:  70%|███████   | 740/1052 [00:09<00:03, 79.65it/s]
+[1ALoading LoRA weights:  71%|███████▏  | 750/1052 [00:09<00:03, 82.57it/s]
+[1ALoading LoRA weights:  72%|███████▏  | 762/1052 [00:09<00:03, 88.28it/s]
+[1ALoading LoRA weights:  73%|███████▎  | 771/1052 [00:09<00:03, 78.45it/s]
+[1ALoading LoRA weights:  74%|███████▍  | 782/1052 [00:09<00:03, 82.80it/s]
+[1ALoading LoRA weights:  75%|███████▌  | 792/1052 [00:09<00:03, 80.42it/s]
+[1ALoading LoRA weights:  76%|███████▌  | 802/1052 [00:10<00:03, 83.00it/s]
+[1ALoading LoRA weights:  77%|███████▋  | 814/1052 [00:10<00:02, 88.74it/s]
+[1ALoading LoRA weights:  78%|███████▊  | 823/1052 [00:10<00:02, 78.51it/s]
+[1ALoading LoRA weights:  79%|███████▉  | 834/1052 [00:10<00:02, 82.93it/s]
+[1ALoading LoRA weights:  80%|████████  | 844/1052 [00:10<00:02, 80.34it/s]
+[1ALoading LoRA weights:  81%|████████  | 854/1052 [00:10<00:02, 83.03it/s]
+[1ALoading LoRA weights:  82%|████████▏ | 866/1052 [00:10<00:02, 88.81it/s]
+[1ALoading LoRA weights:  83%|████████▎ | 875/1052 [00:10<00:02, 78.65it/s]
+[1ALoading LoRA weights:  84%|████████▍ | 886/1052 [00:11<00:01, 83.03it/s]
+[1ALoading LoRA weights:  85%|████████▌ | 896/1052 [00:11<00:01, 80.52it/s]
+[1ALoading LoRA weights:  86%|████████▌ | 906/1052 [00:11<00:01, 83.11it/s]
+[1ALoading LoRA weights:  87%|████████▋ | 918/1052 [00:11<00:01, 88.62it/s]
+[1ALoading LoRA weights:  88%|████████▊ | 927/1052 [00:11<00:01, 78.46it/s]
+[1ALoading LoRA weights:  89%|████████▉ | 938/1052 [00:11<00:01, 82.68it/s]
+[1ALoading LoRA weights:  90%|█████████ | 948/1052 [00:11<00:01, 80.09it/s]
+[1ALoading LoRA weights:  91%|█████████ | 958/1052 [00:11<00:01, 82.77it/s]
+[1ALoading LoRA weights:  92%|█████████▏| 970/1052 [00:12<00:00, 88.35it/s]
+[1ALoading LoRA weights:  93%|█████████▎| 979/1052 [00:12<00:00, 78.23it/s]
+[1ALoading LoRA weights:  94%|█████████▍| 990/1052 [00:12<00:00, 82.46it/s]
+[1ALoading LoRA weights:  95%|█████████▌| 1000/1052 [00:12<00:00, 79.97it/s]
+[1ALoading LoRA weights:  96%|█████████▌| 1010/1052 [00:12<00:00, 82.67it/s]
+[1ALoading LoRA weights:  97%|█████████▋| 1022/1052 [00:12<00:00, 88.22it/s]
+[1ALoading LoRA weights:  98%|█████████▊| 1031/1052 [00:12<00:00, 78.19it/s]
+[1ALoading LoRA weights:  99%|█████████▉| 1045/1052 [00:12<00:00, 89.57it/s]
+[1ALoading LoRA weights: 100%|██████████| 1052/1052 [00:13<00:00, 80.69it/s]
+[32m09:49:12[0m | [36m        wan_lora:102[0m | [1m    INFO[0m | [1mApplied 1052 LoRA weight adjustments[0m
+[32m09:49:12[0m | [36m        wan_lora:49[0m | [1m    INFO[0m | [1mApplied LoRA: Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32 with alpha=1.0[0m
+[2026-12-30 09:49:13,808] INFO: Generating video ...
 ('/tmp/in/job2/presenter.png', '/tmp/in/job2/voice.wav')
 No conversion needed.
 Traceback (most recent call last):
@@ -772,9 +423,9 @@ Traceback (most recent call last):
     assert len(full_audio_embs) == HUMAN_NUMBER, f"Aduio file not exists or length not satisfies frame nums."
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: Aduio file not exists or length not satisfies frame nums.
-job2: FAILED CalledProcessError: Command 'timeout 1200 python generate_infinitetalk.py --ckpt_dir /weights/Wan2.1-I2V-14B-480P --wav2vec_dir /weights/chinese-wav2vec2-base --infinitetalk_dir /weights/InfiniteTalk/single/infinitetalk.safetensors --input_json /tmp/in/job2/job.json --size infinitetalk-480 --mode streaming --motion_frame 9 --offload_model False --lora_dir /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors --lora_scale 1.0 --sample_steps 6 --sample_shift 2 --sample_text_guide_scale 1.0 --sample_audio_guide_scale 2.0 --save_file /tmp/out/job2' returned non-zero exit status 1.
-saved /home/runner/work/fix-my-money/fix-my-money/avatar/work/2026-12-30-reel-pm/presenter.mp4 (0.5 MB)
-saved /home/runner/work/fix-my-money/fix-my-money/avatar/work/2026-12-31-reel-pm/presenter.mp4 (0.5 MB)
 no clip for /home/runner/work/fix-my-money/fix-my-money/avatar/work/2027-01-01-reel-pm/presenter.mp4
+no clip for /home/runner/work/fix-my-money/fix-my-money/avatar/work/2027-01-02-reel-pm/presenter.mp4
+no clip for /home/runner/work/fix-my-money/fix-my-money/avatar/work/2027-01-03-reel-pm/presenter.mp4
+job2: FAILED CalledProcessError: Command 'timeout 1200 python generate_infinitetalk.py --ckpt_dir /weights/Wan2.1-I2V-14B-480P --wav2vec_dir /weights/chinese-wav2vec2-base --infinitetalk_dir /weights/InfiniteTalk/single/infinitetalk.safetensors --input_json /tmp/in/job2/job.json --size infinitetalk-480 --mode streaming --motion_frame 9 --offload_model False --lora_dir /weights/lora/Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors --lora_scale 1.0 --sample_steps 6 --sample_shift 2 --sample_text_guide_scale 1.0 --sample_audio_guide_scale 2.0 --save_file /tmp/out/job2' returned non-zero exit status 1.
 Stopping app - local entrypoint completed.
-✓ App completed. View run at https://modal.com/apps/bhavishyabharara-jpg/main/ap-MMKZwXFCwW7OllcCtcjYY0
+✓ App completed. View run at https://modal.com/apps/bhavishyabharara-jpg/main/ap-W5dAtxUoWnWhDBCEqhGUqZ
