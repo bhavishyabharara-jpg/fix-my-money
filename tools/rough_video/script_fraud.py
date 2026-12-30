@@ -1,8 +1,8 @@
-# (scene, spoken for the offline voice, caption with *stress*, pause after in s, tone note). His own script, 30 Dec 2026, word for word
+# (scene, spoken for the offline voice, caption with *stress*, pause after in s, tone note). His own script, 30 Dec 2026. After the rough video he said: no year, and say the five-day limit for a third party
 L=[
 (1,"If someone steals five lakh rupees from your bank account,","If someone steals *₹5 lakh* from your bank account,",.25,"Plain, not scary"),
 (1,"how much of that money will you get back?","how much of that money will you get *back?*",.7,"Real question, small lift"),
-(2,"From first January, twenty twenty seven, RBI's new rules make it clear.","From *January 1, 2027,* RBI's new rules make it clear.",.4,"Matter of fact"),
+(2,"From first January, RBI's new rules make it clear.","From *1 January,* RBI's new rules make it clear.",.4,"Matter of fact"),
 (2,"It depends on whose fault it was.","It depends on whose *fault* it was.",.4,"Slower. This is the key line"),
 (2,"There are three scenarios.","There are *three* scenarios.",.55,"Light"),
 (3,"First, if your bank was at fault.","*First,* if your bank was at fault.",.35,"New chapter"),
@@ -10,7 +10,7 @@ L=[
 (3,"you get the entire five lakh back.","you get the *entire ₹5 lakh* back.",.6,"Relief"),
 (4,"Second, if a third party was at fault.","*Second,* if a third party was at fault.",.35,"New chapter"),
 (4,"Say a payment app suffered a security breach.","Say a payment app suffered a security breach.",.35,"Example, easy"),
-(4,"If neither you nor your bank was at fault, you can get a full refund.","If neither you nor your bank was at fault, you can get a *full refund.*",.75,"Relief. Leave time to read the 5-day line"),
+(4,"If neither you nor your bank was at fault, you can get a full refund, if you tell your bank within five days.","If neither you nor your bank was at fault, you can get a *full refund,* if you tell your bank within *five days.*",.65,"Relief, then slow on five days"),
 (5,"Third, if you were at fault.","*Third,* if you were at fault.",.35,"Gentle, no blame"),
 (5,"Say you shared your OTP with a fraudster.","Say you shared your *OTP* with a fraudster.",.4,"Factual"),
 (5,"You could lose the entire five lakh.","You could lose the *entire ₹5 lakh.*",.7,"Low and slow. Let it land"),
