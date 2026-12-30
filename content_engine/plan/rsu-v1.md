@@ -1,4 +1,4 @@
-# RSU reel v1, 60 s rough. Status: rough video with the owner, 30 Dec 2026
+# RSU reel. Current script: v2 in tools/rough_video/script_rsu.py (30 Dec 2026, owner order: rule, short example, what to list, how to check, 31 Dec, back to hook). Below: v1 notes and sources.
 Script, pauses and tone: `tools/rough_video/script_rsu.py`. Send to: a colleague with RSUs. Scene 9 (31 Dec window) is a swap: drop it if posted later. The rest holds till 31 Mar 2027.
 | Claim | Source |
 |---|---|
