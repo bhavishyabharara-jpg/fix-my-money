@@ -1,0 +1,23 @@
+# (scene, spoken for the offline voice, caption with *stress*, pause after in s, tone note). His own script, 30 Dec 2026, word for word
+L=[
+(1,"If someone steals five lakh rupees from your bank account,","If someone steals *₹5 lakh* from your bank account,",.25,"Plain, not scary"),
+(1,"how much of that money will you get back?","how much of that money will you get *back?*",.7,"Real question, small lift"),
+(2,"From first January, twenty twenty seven, RBI's new rules make it clear.","From *January 1, 2027,* RBI's new rules make it clear.",.4,"Matter of fact"),
+(2,"It depends on whose fault it was.","It depends on whose *fault* it was.",.4,"Slower. This is the key line"),
+(2,"There are three scenarios.","There are *three* scenarios.",.55,"Light"),
+(3,"First, if your bank was at fault.","*First,* if your bank was at fault.",.35,"New chapter"),
+(3,"If a security failure at your bank led to the fraud,","If a security failure at your bank led to the fraud,",.2,"Explaining to a friend"),
+(3,"you get the entire five lakh back.","you get the *entire ₹5 lakh* back.",.6,"Relief"),
+(4,"Second, if a third party was at fault.","*Second,* if a third party was at fault.",.35,"New chapter"),
+(4,"Say a payment app suffered a security breach.","Say a payment app suffered a security breach.",.35,"Example, easy"),
+(4,"If neither you nor your bank was at fault, you can get a full refund.","If neither you nor your bank was at fault, you can get a *full refund.*",.75,"Relief. Leave time to read the 5-day line"),
+(5,"Third, if you were at fault.","*Third,* if you were at fault.",.35,"Gentle, no blame"),
+(5,"Say you shared your OTP with a fraudster.","Say you shared your *OTP* with a fraudster.",.4,"Factual"),
+(5,"You could lose the entire five lakh.","You could lose the *entire ₹5 lakh.*",.7,"Low and slow. Let it land"),
+(6,"However, for certain eligible frauds of fifty thousand rupees or less,","However, for certain eligible frauds of *₹50,000 or less,*",.3,"Turn, a little warmer"),
+(6,"you can get back eighty five percent of your net loss, up to twenty five thousand.","you can get back 85% of your net loss, *up to ₹25,000.*",.7,"Slow on the number"),
+(7,"To qualify, you must inform your bank within five days,","To qualify, you must inform your bank within *five days,*",.35,"Helpful, unhurried"),
+(7,"and report it through the government's cybercrime helpline, one nine three zero.","and report it through the government's cybercrime helpline, *1930.*",.65,"Say each digit"),
+(8,"As a precaution, open your banking app today,","As a precaution, open your banking app *today,*",.3,"Friendly"),
+(8,"and reduce your daily transaction limits to what you actually need.","and reduce your daily transaction limits to what you *actually need.*",1.1,"Calm. Then stop"),
+]
