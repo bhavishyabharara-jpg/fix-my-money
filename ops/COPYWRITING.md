@@ -2,6 +2,17 @@
 
 **Language: English** (see `content_engine/AUDIENCE.md`). Hindi examples below show the pattern only.
 
+## Rule one: right for the viewer (Bhavishay, 30 Dec 2026)
+This comes before every other rule here, including shares, views and the hook. We make reels only to help the viewer do what is right for them.
+
+- **Honest and ethical, always.** Say nothing wrong, half-true or against the law. Never mis-sell, and never push a product because it suits us.
+- **No clickbait.** A hook may stop the scroll, but the reel must deliver exactly what it promised, and the first line must still be true after the last one. No shock for its own sake, no guilt or worry about family, no "you won't believe", nothing cringy.
+- **Say the limit in the same line as the benefit.** Any cap, deadline, condition or "only once" that changes what the viewer gets is spoken there, not left to the caption. Say "up to ₹25,000", never "₹25,000".
+- **Finish every instruction.** Say what to do, how, when, and what it does for the viewer. "Tell the bank" is not enough: say where to report it. "Save 1930" is not enough: say when to call.
+- If a stronger line and an honest line differ, use the honest line. If the honest version is dull, change the topic.
+
+**Test:** would we say this, in these words, to our own parents, and would they be better off for it?
+
 ## Before writing: four gates
 0. **Audience:** it passes `content_engine/AUDIENCE.md`.
 1. **Receiver:** finish the sentence "___ sends this to ___ because ___". No name, no reel.
