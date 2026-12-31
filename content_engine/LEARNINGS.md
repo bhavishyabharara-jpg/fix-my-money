@@ -2,6 +2,15 @@
 Read before writing any script or opening. One entry a day: what the numbers said, one cause, one change to test.
 **The metric we chase: share of viewers still there at the end.** Beside it, average seconds watched (what Instagram says it counts), then sends per 1,000 views.
 
+## 31 Dec 2026, afternoon: Grok 5 reel, corrections from the owner
+- **House style is the RSU reel.** Only the big circle with his head coming out is gone; a curved split takes its place at the opening, turns and ending. The "31 Dec: new look" note below went too far: a full restyle was made and rejected.
+- Change only what he asks for. Discuss any change of steps, tools or model first.
+- Voice: one take, HeyGen voice "bhavishay bharara -- 5". The default "Voice Clone" is a different voice.
+- Teeth: leave as HeyGen makes them. Darkening them drew more attention.
+- Movement: a custom style text written from his real recording (head still, both hands low and together) worked much better than "No style".
+- Real X posts, taken from the official embed and highlighted in time with the voice, replace redrawn cards when a post is the source.
+- Rendering: 3 processes at most, more ran out of memory and left broken parts.
+
 ## 30 Dec 2026, 09:00: ULIP v4 (DhiYBddCmG1), about 12 hours
 1,098 views, 892 viewers, 93% non-followers, 25 likes, 20 comments (about half our own replies), 7 saves, 3 shares, 18 follows. Page 8 -> 30 followers.
 Earlier two ULIP reels: 205 views at 22 h and 145 in total. Same topic, new opening, voice, edit, profile and early friends' comments: many things changed, so no single cause is proven.
