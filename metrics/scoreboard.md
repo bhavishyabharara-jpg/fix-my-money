@@ -1,6 +1,6 @@
-# Scoreboard — 2026-12-30
+# Scoreboard — 2026-12-31
 
-Followers **12** (+0 vs previous day). Reels tracked: 112. Median views per reel: 50. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 113. Median views per reel: 51. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -67,8 +67,8 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-11-23-reel-pm Mutual fund payout (IDCW) option: NAV falls by exactly the p | contrarian-number | yes | 85 | 0.7× normal | 2.1s (17%) | 0 | 0 | 3 | 0 | 4.7 |
 | 2026-10-09-reel-pm ₹2 lakh holiday: save first or take a loan? | big-question | yes | 141 | 1.2× normal | 3.5s (17%) | 0 | 1 | 2 | 0 | 4.6 |
 | 2026-12-01-reel-pm Money doubling: Kisan Vikas Patra at 7.5% (Oct–Dec 2026) dou | big-question | yes | 98 | 0.8× normal | 2.1s (18%) | 0 | 0 | 0 | 0 | 4.6 |
-| 2026-12-29-reel-pm Bank SMS alerts from 1 Jan 2027: instant SMS mandatory only  | moment-first | yes | 45 | — | 3.6s (10%) | 2 | 0 | 1 | 0 | 4.5 |
 | 2026-10-04-reel Thinking of stopping your SIP? 8 weeks of red | untagged | no | 13 | 0.1× miss | 3.0s (15%) | 0 | 0 | 1 | 0 | 4.5 |
+| 2026-12-29-reel-pm Bank SMS alerts from 1 Jan 2027: instant SMS mandatory only  | moment-first | yes | 51 | — | 3.5s (9%) | 2 | 0 | 1 | 0 | 4.3 |
 | 2026-10-19-reel-mid Locker robbed? The bank pays at most 100× the annual rent, a | contrarian-number | yes | 47 | 0.4× miss | 2.6s (17%) | 0 | 0 | 0 | 0 | 4.3 |
 | 2026-10-15-reel-pm Job switch: PF withdrawn before 5 years isn't tax-free; tran | contrarian-number | yes | 39 | 0.3× miss | 2.6s (17%) | 0 | 0 | 0 | 0 | 4.3 |
 | 2026-11-22-reel-pm Tax harvesting: long-term gains on listed equity / equity fu | contrarian-number | yes | 132 | 1.1× normal | 1.9s (16%) | 0 | 0 | 1 | 0 | 4.2 |
@@ -115,11 +115,12 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-15-reel-mid LPG subsidy: biometric Aadhaar check needed from 1 Oct, or t | news-list | yes | 4 | 0.0× miss | 1.1s (7%) | 0 | 0 | 0 | 0 | 1.7 |
 | 2026-10-17-reel-pm Missed EMIs: can the lender take your car by force? Supreme  | big-question | yes | 7 | 0.1× miss | 1.0s (6%) | 0 | 0 | 0 | 0 | 1.6 |
 | 2026-10-16-reel-pm Got more than ₹50,000 in gifts from friends? When festive gi | big-question | yes | 30 | 0.2× miss | 0.9s (6%) | 0 | 0 | 0 | 0 | 1.5 |
-| 2026-12-28-reel-pm RBI digital-fraud compensation from 1 Jan 2027: individuals  | you-are-owed | yes | 3 | — | 2.0s (6%) | 0 | 0 | 0 | 0 | 1.5 |
+| 2026-12-28-reel-pm RBI digital-fraud compensation from 1 Jan 2027: individuals  | you-are-owed | yes | 3 | 0.0× miss | 2.0s (6%) | 0 | 0 | 0 | 0 | 1.5 |
 | 2026-10-16-reel-mid ₹98,073 crore unclaimed in old bank accounts: how to find an | if-you-have | yes | 5 | 0.0× miss | 0.7s (5%) | 0 | 0 | 0 | 0 | 1.2 |
 | 2026-12-27-reel-pm Home loan prepayment: illustrative ₹50 lakh at 8.5% for 20 y | one-move-saves | yes | 26 | 0.2× miss | 1.5s (5%) | 0 | 0 | 0 | 0 | 1.1 |
 | 2026-10-13-reel-am Loan at "1% a month": why a flat rate is really ~21% a year | contrarian-number | yes | 19 | 0.2× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
 | 2026-10-13-reel-pm One extra EMI a year: how much faster a ₹50 lakh home loan c | small-input-big-number | yes | 12 | 0.1× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
+| 2026-12-30-reel-pm RBI rule from 1 Jan 2027: banks can't make a third-party pro | line-you-have-heard | yes | 3 | — | 1.3s (4%) | 0 | 0 | 0 | 0 | 0.9 |
 
 ## By hook pattern
 
@@ -136,7 +137,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | before-you | 1 | 28 | 20% | 5.0 | test again (low data) |
 | guess-the-number | 7 | 28 | 19% | 4.8 | test again |
 | untagged | 1 | 13 | 15% | 4.5 | test again (low data) |
-| moment-first | 1 | 45 | 10% | 4.5 | test again (low data) |
+| moment-first | 1 | 51 | 9% | 4.3 | keep |
 | rate-list | 1 | 44 | 15% | 3.7 | test again (low data) |
 | news-stakes | 5 | 26 | 13% | 3.5 | test again |
 | big-question | 17 | 20 | 13% | 3.3 | drop |
@@ -151,10 +152,11 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | small-input-big-number | 2 | 29 | 7% | 1.7 | test again |
 | if-you-have | 1 | 5 | 5% | 1.2 | test again (low data) |
 | one-move-saves | 1 | 26 | 5% | 1.1 | test again (low data) |
+| line-you-have-heard | 1 | 3 | 4% | 0.9 | test again (low data) |
 
 Left out of pattern stats (0 views, not distributed — check the post): 2026-10-15-reel-am.
 
-Narrated reels: median views 56, watch 19% — silent reels: 22, 13%.
+Narrated reels: median views 54, watch 19% — silent reels: 22, 13%.
 
 ## Rule for the next batch
 
