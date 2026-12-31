@@ -58,3 +58,9 @@ Owner on v5 voice: pronunciation good, too much stress on 600, 14 and 33, needle
 - Letters in the voice need their own check: "Schedule FA" is typed "Shedyool F-A" and "FAST-DS" is typed "Fast Dee Ess". Check the phonemes before the twin is made, not after.
 - Lay headings at least 40 px clear of cards and phones, and show a source label only once its snippet is on screen.
 - render.py-style commands here take frame numbers (30 fps), not seconds.
+
+## 31 Dec 2026: new look, layouts, covers and sounds
+- One approved photo of him only: office, black shirt, brown chair. No circle with the head coming out.
+- Reference reels: split screen opens the reel for 5-7 s, then full-screen presenter and full-screen visuals take turns. Documents sit above the presenter with the spoken line highlighted.
+- Covers must differ from the previous three. Our first two looked the same.
+- Sounds: `tools/twin_edit/sfx.py`, 8-12 per minute, tied to something seen, none in the first second.
