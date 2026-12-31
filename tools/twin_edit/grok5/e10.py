@@ -159,7 +159,7 @@ def s11(fr,t):
         x=115+(i%26)*34;y=564+(i//26)*42;g=io((t-now-(181-i)*.0045)/.25) if t>now and i>=20 else 0
         cput(fr,box(26,32,ACC if i<20 and t>now else BL,7),x,y,1-.82*g)
     at(fr,'Each block is one day. Musk’s estimate.','Medium',34,DG,540,908,a_(t,T(17,'training')))
-    tweet(fr,'tw20',t,T(17,'training')+.3,960,960,(0,150,1205,430),[((806,218,1130,266),T(18,'twenty')-.1),((36,270,294,318),T(18,'twenty')+.35)],140)
+    tweet(fr,'tw20',t,T(17,'training')+.3,960,960,(0,150,1205,430),[((806,218,1130,266),T(18,'twenty')-.1),((36,270,280,318),T(18,'twenty')+.35)],140)
     at(fr,'Elon Musk on X, 25 December','Medium',34,DG,540,1225,a_(t,T(17,'training')+.6))
     ins(fr,t)
 def s12(fr,t):
