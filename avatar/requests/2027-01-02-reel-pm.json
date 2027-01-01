@@ -1,6 +1,6 @@
 {
   "backend": "presenter",
   "job": "queue/2027-01-02-reel-pm.json",
-  "status": "pending",
-  "attempts": 1
+  "status": "failed",
+  "attempts": 2
 }
