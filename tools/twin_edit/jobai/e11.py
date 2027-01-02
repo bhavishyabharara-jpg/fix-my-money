@@ -131,8 +131,13 @@ def s10(fr,t):
         if g>=.5:at(fr,'You + AI','Bold',46,(20,104,64),845,y,g)
     ins(fr,t)
 def s11(fr,t):
-    lines(fr,t,[[('The calculator is','Light',84,D,T(17))],[('in the comments','Bold',128,D,T(17,'in'))]],205)
-    tweet(fr,'home',t,T(17)-.05,490,820,(8,50,1076,560));split(fr,t,T(17)-.2)
+    c=T(17,'job');d=T(17,'d')
+    at(fr,'Comment','Light',110,D,540,270,a_(t,T(17)-.05))
+    u=a_(t,c-.05)
+    if u>0:bx(fr,540,500,620,300,INK,60,u,.94+.06*u);at(fr,'JOB','Bold',240,AM,540,502,u)
+    v=a_(t,d-.1)
+    lines(fr,t,[[('and I’ll DM you','Light',76,D,d)],[('the calculator','Bold',120,D,T(17,'the'))]],730)
+    if v>0:tweet(fr,'home',t,d,1030,900,(8,50,1076,560),(),90)
 SC=[(0,'p',s0),(T(1,'that')-.05,'p',s1),(T(2)-.2,'p',s2),(T(6)-.2,'k',s3),(T(7)-.2,'p',s4),(T(8)-.2,'k',s5),(T(9)-.2,'p',s6),(T(10)-.2,'p',s7),(T(13)-.2,'k',s8),(T(14)-.2,'p',s9),(T(15)-.2,'p',s10),(T(17)-.2,'p',s11)]
 def scene(i,t):fr=G[SC[i][1]].copy();SC[i][2](fr,t);return fr
 TD=.26

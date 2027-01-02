@@ -79,3 +79,7 @@ Owner on v5 voice: pronunciation good, too much stress on 600, 14 and 33, needle
 - The HeyGen connector now works, so twin videos can be made without Chrome from the next reel.
 - Cover: percentages need a plain label beside them, or they read as the chance of losing the job.
 - Use the calculator's own pages as visuals, with the highlight timed to the spoken word.
+- Sounds he rejected: the generated thuds ("very cringy") and keyboard typing ("not fitting"). Kept: one soft recorded tap on three key moments.
+- New voice, same words: do not make a new twin video. `tools/twin_edit/jobai/resync.py` re-times the existing one word by word. Only the voice costs credits (1).
+- He could not hear a difference between tone tags per line and a wider pitch range, so measurements alone do not prove a better voice. He chose voice 2 (pitch variance 1.35). Next idea: his own phone reading.
+- Ending: "Comment JOB, and I'll DM you the calculator." Links in comments cannot be tapped. Do not make following a condition (Meta spam policy).
