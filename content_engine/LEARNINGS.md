@@ -83,3 +83,5 @@ Owner on v5 voice: pronunciation good, too much stress on 600, 14 and 33, needle
 - New voice, same words: do not make a new twin video. `tools/twin_edit/jobai/resync.py` re-times the existing one word by word. Only the voice costs credits (1).
 - He could not hear a difference between tone tags per line and a wider pitch range, so measurements alone do not prove a better voice. He chose voice 2 (pitch variance 1.35). Next idea: his own phone reading.
 - Ending: "Comment JOB, and I'll DM you the calculator." Links in comments cannot be tapped. Do not make following a condition (Meta spam policy).
+- "Much better" (2 Jan, 12:17): voice at pitch variance 1.35. He then asked for thoughtful pauses, starting with the opening question. Gaps set by meaning, in seconds: opening question 1.0; short question 0.65; surprising number 0.75-0.9; curiosity line 0.75; topic change or limit 0.85-0.9; before the key number 0.5; before the ending 0.85; ordinary 0.4-0.6. 4 s added, 63.5 s to 67.9 s, no credits.
+- From now on: voice and video in one HeyGen call, pauses added in the edit.
