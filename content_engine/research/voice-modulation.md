@@ -24,3 +24,18 @@ Tool: `tools/voice_meter/measure.py file.wav` (pitch, pauses, phrase by phrase).
 - Speaking guides agree on one stressed word a sentence. (Advice, not tests)
 - HeyGen: short bracket tags such as [pause], [softly], [slowly] exist for its voice API; one tag per place, not on every sentence. Not tested in the web app. Mirror Voice copies his own recorded delivery: the best option for natural modulation.
 Limits: 10 reels, two pages for the male match. A strong hint, not proof that the voice caused the views.
+
+## 2 Jan 2027: why the job reel sounded flat, and the fix being tested
+Same voice clone ("-- 5"), same words, first 34 s. Both tests made through the HeyGen connector.
+
+| Take | Pitch spread (sd) | Phrase-to-phrase change | Match to his real voice |
+|---|---|---|---|
+| Job reel as sent (one direction for the whole script) | 2.7 | 1.3 | 0.71 |
+| Directed: one tone tag per line | 3.4 | 2.5 | 0.73 |
+| No tags, pitch variance 1.35 | 4.3 | 2.6 | 0.70 |
+| Girish, closest public match | 3.4-3.9 | - | - |
+
+- Cause: one mood line for the whole script gives the same melody on every sentence.
+- Tags: [serious] [warm] [surprised] [calm] [as if sharing a secret] [pause]. A tag changes what follows it until the next tag.
+- Lock a word with `<pron ipa="/ˈænəlaɪzɪz/">analyses</pron>`: the verb was read as the plural noun.
+- Pending: which take he prefers. Then make it the standard.
