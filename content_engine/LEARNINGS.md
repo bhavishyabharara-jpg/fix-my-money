@@ -73,3 +73,9 @@ Owner on v5 voice: pronunciation good, too much stress on 600, 14 and 33, needle
 - Reference reels: split screen opens the reel for 5-7 s, then full-screen presenter and full-screen visuals take turns. Documents sit above the presenter with the spoken line highlighted.
 - Covers must differ from the previous three. Our first two looked the same.
 - Sounds: `tools/twin_edit/sfx.py`, 8-12 per minute, tied to something seen, none in the first second.
+
+## 2 Jan 2027: "Can AI replace your job?" reel
+- Bhavishay: make the voice inside the video step (type the script there), not as a separate step first.
+- The HeyGen connector now works, so twin videos can be made without Chrome from the next reel.
+- Cover: percentages need a plain label beside them, or they read as the chance of losing the job.
+- Use the calculator's own pages as visuals, with the highlight timed to the spoken word.
