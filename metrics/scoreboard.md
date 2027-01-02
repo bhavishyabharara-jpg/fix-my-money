@@ -1,6 +1,6 @@
-# Scoreboard — 2027-01-01
+# Scoreboard — 2027-01-02
 
-Followers **12** (+0 vs previous day). Reels tracked: 114. Median views per reel: 49. Frozen yardstick: 122 views (multiples read once at 3 days old).
+Followers **12** (+0 vs previous day). Reels tracked: 115. Median views per reel: 47. Frozen yardstick: 122 views (multiples read once at 3 days old).
 
 Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·follows/reach (×100).
 
@@ -116,11 +116,12 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | 2026-10-17-reel-pm Missed EMIs: can the lender take your car by force? Supreme  | big-question | yes | 7 | 0.1× miss | 1.0s (6%) | 0 | 0 | 0 | 0 | 1.6 |
 | 2026-10-16-reel-pm Got more than ₹50,000 in gifts from friends? When festive gi | big-question | yes | 30 | 0.2× miss | 0.9s (6%) | 0 | 0 | 0 | 0 | 1.5 |
 | 2026-12-28-reel-pm RBI digital-fraud compensation from 1 Jan 2027: individuals  | you-are-owed | yes | 3 | 0.0× miss | 2.0s (6%) | 0 | 0 | 0 | 0 | 1.5 |
+| 2027-01-01-reel-pm Investment proofs to HR (Form 124, old regime): no proof mea | you-scenario | yes | 6 | — | 1.7s (5%) | 0 | 0 | 0 | 0 | 1.3 |
 | 2026-10-16-reel-mid ₹98,073 crore unclaimed in old bank accounts: how to find an | if-you-have | yes | 5 | 0.0× miss | 0.7s (5%) | 0 | 0 | 0 | 0 | 1.2 |
 | 2026-12-27-reel-pm Home loan prepayment: illustrative ₹50 lakh at 8.5% for 20 y | one-move-saves | yes | 26 | 0.2× miss | 1.5s (5%) | 0 | 0 | 0 | 0 | 1.1 |
 | 2026-10-13-reel-am Loan at "1% a month": why a flat rate is really ~21% a year | contrarian-number | yes | 19 | 0.2× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
 | 2026-10-13-reel-pm One extra EMI a year: how much faster a ₹50 lakh home loan c | small-input-big-number | yes | 12 | 0.1× miss | 0.8s (4%) | 0 | 0 | 0 | 0 | 1.0 |
-| 2026-12-30-reel-pm RBI rule from 1 Jan 2027: banks can't make a third-party pro | line-you-have-heard | yes | 6 | — | 0.9s (3%) | 0 | 0 | 0 | 0 | 0.7 |
+| 2026-12-30-reel-pm RBI rule from 1 Jan 2027: banks can't make a third-party pro | line-you-have-heard | yes | 6 | 0.0× miss | 0.9s (3%) | 0 | 0 | 0 | 0 | 0.7 |
 | 2026-12-31-reel-pm Unclaimed deposits: accounts/FDs untouched for 10 years move | you-are-owed | yes | 3 | — | 0.9s (3%) | 0 | 0 | 0 | 0 | 0.6 |
 
 ## By hook pattern
@@ -133,7 +134,6 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | group-callout | 10 | 117 | 28% | 7.2 | leading (a hint, not a rule) |
 | bill-reveal | 14 | 120 | 28% | 7.1 | keep |
 | rule-change | 1 | 16 | 27% | 6.7 | test again (low data) |
-| you-scenario | 2 | 92 | 21% | 5.7 | keep |
 | contrarian-number | 29 | 85 | 21% | 5.2 | keep |
 | before-you | 1 | 28 | 20% | 5.0 | test again (low data) |
 | guess-the-number | 7 | 28 | 19% | 4.8 | test again |
@@ -145,6 +145,7 @@ Score = 40·sends/reach + 25·watch% + 15·saves/reach + 10·likes/reach + 10·f
 | myth-buster | 1 | 10 | 12% | 3.0 | test again (low data) |
 | hinglish-hook | 1 | 21 | 11% | 2.7 | test again (low data) |
 | audit | 1 | 14 | 11% | 2.7 | test again (low data) |
+| you-scenario | 3 | 58 | 9% | 2.5 | keep |
 | news-list | 7 | 9 | 10% | 2.5 | drop |
 | pov-relatable | 1 | 29 | 10% | 2.4 | test again (low data) |
 | deadline-stakes | 1 | 92 | 8% | 2.3 | keep |
